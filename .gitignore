@@ -1,0 +1,31 @@
+# ── Segredos e dados (NUNCA versionar) ──────────────────────────────
+# Configuração local com SECRET_KEY e senha do banco. Use backend/.env.example como modelo.
+.env
+*.env
+!.env.example
+# Arquivos enviados pelos usuários (conteúdo de terceiros / dados pessoais)
+backend/uploads/
+# Registros de erro (podem conter dados de requisições)
+backend/logs/
+# Cópias de segurança do banco
+*.dump
+*.sql.gz
+
+# ── Python ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Flutter (complementa frontend/.gitignore) ───────────────────────
+frontend/build/
+frontend/.dart_tool/
+
+# ── Editores e sistema ──────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+.DS_Store

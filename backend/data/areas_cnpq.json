@@ -1,0 +1,9350 @@
+{
+"fonte": "CNPq - Tabela de Áreas do Conhecimento (relatório gerado em 30/06/2025)",
+"areas": [
+{
+"codigo": "10000003",
+"nome": "Ciências Exatas e da Terra",
+"nivel": 1,
+"codigo_pai": null,
+"folha": false
+},
+{
+"codigo": "10100008",
+"nome": "Matemática",
+"nivel": 2,
+"codigo_pai": "10000003",
+"folha": false
+},
+{
+"codigo": "10101004",
+"nome": "Álgebra",
+"nivel": 3,
+"codigo_pai": "10100008",
+"folha": false
+},
+{
+"codigo": "10101012",
+"nome": "Conjuntos",
+"nivel": 4,
+"codigo_pai": "10101004",
+"folha": true
+},
+{
+"codigo": "10101020",
+"nome": "Lógica Matemática",
+"nivel": 4,
+"codigo_pai": "10101004",
+"folha": true
+},
+{
+"codigo": "10101039",
+"nome": "Teoria dos Números",
+"nivel": 4,
+"codigo_pai": "10101004",
+"folha": true
+},
+{
+"codigo": "10101047",
+"nome": "Grupos de Álgebra Não-Comutativa",
+"nivel": 4,
+"codigo_pai": "10101004",
+"folha": true
+},
+{
+"codigo": "10101055",
+"nome": "Álgebra Comutativa",
+"nivel": 4,
+"codigo_pai": "10101004",
+"folha": true
+},
+{
+"codigo": "10101063",
+"nome": "Geometria Algébrica",
+"nivel": 4,
+"codigo_pai": "10101004",
+"folha": true
+},
+{
+"codigo": "10102000",
+"nome": "Análise",
+"nivel": 3,
+"codigo_pai": "10100008",
+"folha": false
+},
+{
+"codigo": "10102019",
+"nome": "Análise Complexa",
+"nivel": 4,
+"codigo_pai": "10102000",
+"folha": true
+},
+{
+"codigo": "10102027",
+"nome": "Análise Funcional",
+"nivel": 4,
+"codigo_pai": "10102000",
+"folha": true
+},
+{
+"codigo": "10102035",
+"nome": "Análise Funcional Não-Linear",
+"nivel": 4,
+"codigo_pai": "10102000",
+"folha": true
+},
+{
+"codigo": "10102043",
+"nome": "Equações Diferenciais Ordinárias",
+"nivel": 4,
+"codigo_pai": "10102000",
+"folha": true
+},
+{
+"codigo": "10102051",
+"nome": "Equações Diferenciais Parciais",
+"nivel": 4,
+"codigo_pai": "10102000",
+"folha": true
+},
+{
+"codigo": "10102060",
+"nome": "Equações Diferenciais Funcionais",
+"nivel": 4,
+"codigo_pai": "10102000",
+"folha": true
+},
+{
+"codigo": "10103007",
+"nome": "Geometria e Topologia",
+"nivel": 3,
+"codigo_pai": "10100008",
+"folha": false
+},
+{
+"codigo": "10103015",
+"nome": "Geometria Diferencial",
+"nivel": 4,
+"codigo_pai": "10103007",
+"folha": true
+},
+{
+"codigo": "10103023",
+"nome": "Topologia Algébrica",
+"nivel": 4,
+"codigo_pai": "10103007",
+"folha": true
+},
+{
+"codigo": "10103031",
+"nome": "Topologia das Variedades",
+"nivel": 4,
+"codigo_pai": "10103007",
+"folha": true
+},
+{
+"codigo": "10103040",
+"nome": "Sistemas Dinâmicos",
+"nivel": 4,
+"codigo_pai": "10103007",
+"folha": true
+},
+{
+"codigo": "10103058",
+"nome": "Teoria das Singularidades e Teoria das Catástrofes",
+"nivel": 4,
+"codigo_pai": "10103007",
+"folha": true
+},
+{
+"codigo": "10103066",
+"nome": "Teoria das Folheações",
+"nivel": 4,
+"codigo_pai": "10103007",
+"folha": true
+},
+{
+"codigo": "10104003",
+"nome": "Matemática Aplicada",
+"nivel": 3,
+"codigo_pai": "10100008",
+"folha": false
+},
+{
+"codigo": "10104011",
+"nome": "Física Matemática",
+"nivel": 4,
+"codigo_pai": "10104003",
+"folha": true
+},
+{
+"codigo": "10104020",
+"nome": "Análise Numérica",
+"nivel": 4,
+"codigo_pai": "10104003",
+"folha": true
+},
+{
+"codigo": "10104038",
+"nome": "Matemática Discreta e Combinatória",
+"nivel": 4,
+"codigo_pai": "10104003",
+"folha": true
+},
+{
+"codigo": "10104046",
+"nome": "Biomatemática",
+"nivel": 4,
+"codigo_pai": "10104003",
+"folha": true
+},
+{
+"codigo": "10200002",
+"nome": "Probabilidade e Estatística",
+"nivel": 2,
+"codigo_pai": "10000003",
+"folha": false
+},
+{
+"codigo": "10201009",
+"nome": "Probabilidade",
+"nivel": 3,
+"codigo_pai": "10200002",
+"folha": false
+},
+{
+"codigo": "10201017",
+"nome": "Teoria Geral e Fundamentos da Probabilidade",
+"nivel": 4,
+"codigo_pai": "10201009",
+"folha": true
+},
+{
+"codigo": "10201025",
+"nome": "Teoria Geral e Processos Estocásticos",
+"nivel": 4,
+"codigo_pai": "10201009",
+"folha": true
+},
+{
+"codigo": "10201033",
+"nome": "Teoremas de Limite",
+"nivel": 4,
+"codigo_pai": "10201009",
+"folha": true
+},
+{
+"codigo": "10201041",
+"nome": "Processos Markovianos",
+"nivel": 4,
+"codigo_pai": "10201009",
+"folha": true
+},
+{
+"codigo": "10201050",
+"nome": "Análise Estocástica",
+"nivel": 4,
+"codigo_pai": "10201009",
+"folha": true
+},
+{
+"codigo": "10201068",
+"nome": "Processos Estocásticos Especiais",
+"nivel": 4,
+"codigo_pai": "10201009",
+"folha": true
+},
+{
+"codigo": "10202005",
+"nome": "Estatística",
+"nivel": 3,
+"codigo_pai": "10200002",
+"folha": false
+},
+{
+"codigo": "10202013",
+"nome": "Fundamentos da Estatística",
+"nivel": 4,
+"codigo_pai": "10202005",
+"folha": true
+},
+{
+"codigo": "10202021",
+"nome": "Inferência Paramétrica",
+"nivel": 4,
+"codigo_pai": "10202005",
+"folha": true
+},
+{
+"codigo": "10202030",
+"nome": "Inferência Não-Paramétrica",
+"nivel": 4,
+"codigo_pai": "10202005",
+"folha": true
+},
+{
+"codigo": "10202048",
+"nome": "Inferência em Processos Estocásticos",
+"nivel": 4,
+"codigo_pai": "10202005",
+"folha": true
+},
+{
+"codigo": "10202056",
+"nome": "Análise Multivariada",
+"nivel": 4,
+"codigo_pai": "10202005",
+"folha": true
+},
+{
+"codigo": "10202064",
+"nome": "Regressão e Correlação",
+"nivel": 4,
+"codigo_pai": "10202005",
+"folha": true
+},
+{
+"codigo": "10202072",
+"nome": "Planejamento de Experimentos",
+"nivel": 4,
+"codigo_pai": "10202005",
+"folha": true
+},
+{
+"codigo": "10202080",
+"nome": "Análise de Dados",
+"nivel": 4,
+"codigo_pai": "10202005",
+"folha": true
+},
+{
+"codigo": "10203001",
+"nome": "Probabilidade e Estatística Aplicadas",
+"nivel": 3,
+"codigo_pai": "10200002",
+"folha": true
+},
+{
+"codigo": "10300007",
+"nome": "Ciência da Computação",
+"nivel": 2,
+"codigo_pai": "10000003",
+"folha": false
+},
+{
+"codigo": "10301003",
+"nome": "Teoria da Computação",
+"nivel": 3,
+"codigo_pai": "10300007",
+"folha": false
+},
+{
+"codigo": "10301011",
+"nome": "Computabilidade e Modelos de Computação",
+"nivel": 4,
+"codigo_pai": "10301003",
+"folha": true
+},
+{
+"codigo": "10301020",
+"nome": "Linguagem Formais e Autômatos",
+"nivel": 4,
+"codigo_pai": "10301003",
+"folha": true
+},
+{
+"codigo": "10301038",
+"nome": "Análise de Algoritmos e Complexidade de Computação",
+"nivel": 4,
+"codigo_pai": "10301003",
+"folha": true
+},
+{
+"codigo": "10301046",
+"nome": "Lógicas e Semântica de Programas",
+"nivel": 4,
+"codigo_pai": "10301003",
+"folha": true
+},
+{
+"codigo": "10302000",
+"nome": "Matemática da Computação",
+"nivel": 3,
+"codigo_pai": "10300007",
+"folha": false
+},
+{
+"codigo": "10302018",
+"nome": "Matemática Simbólica",
+"nivel": 4,
+"codigo_pai": "10302000",
+"folha": true
+},
+{
+"codigo": "10302026",
+"nome": "Modelos Analíticos e de Simulação",
+"nivel": 4,
+"codigo_pai": "10302000",
+"folha": true
+},
+{
+"codigo": "10303006",
+"nome": "Metodologia e Técnicas da Computação",
+"nivel": 3,
+"codigo_pai": "10300007",
+"folha": false
+},
+{
+"codigo": "10303014",
+"nome": "Linguagens de Programação",
+"nivel": 4,
+"codigo_pai": "10303006",
+"folha": true
+},
+{
+"codigo": "10303022",
+"nome": "Engenharia de Software",
+"nivel": 4,
+"codigo_pai": "10303006",
+"folha": true
+},
+{
+"codigo": "10303030",
+"nome": "Banco de Dados",
+"nivel": 4,
+"codigo_pai": "10303006",
+"folha": true
+},
+{
+"codigo": "10303049",
+"nome": "Sistemas de Informação",
+"nivel": 4,
+"codigo_pai": "10303006",
+"folha": true
+},
+{
+"codigo": "10303057",
+"nome": "Processamento Gráfico (Graphics)",
+"nivel": 4,
+"codigo_pai": "10303006",
+"folha": true
+},
+{
+"codigo": "10304002",
+"nome": "Sistemas de Computação",
+"nivel": 3,
+"codigo_pai": "10300007",
+"folha": false
+},
+{
+"codigo": "10304010",
+"nome": "Hardware",
+"nivel": 4,
+"codigo_pai": "10304002",
+"folha": true
+},
+{
+"codigo": "10304029",
+"nome": "Arquitetura de Sistemas de Computação",
+"nivel": 4,
+"codigo_pai": "10304002",
+"folha": true
+},
+{
+"codigo": "10304037",
+"nome": "Software Básico",
+"nivel": 4,
+"codigo_pai": "10304002",
+"folha": true
+},
+{
+"codigo": "10304045",
+"nome": "Teleinformática",
+"nivel": 4,
+"codigo_pai": "10304002",
+"folha": true
+},
+{
+"codigo": "10400001",
+"nome": "Astronomia",
+"nivel": 2,
+"codigo_pai": "10000003",
+"folha": false
+},
+{
+"codigo": "10401008",
+"nome": "Astronomia de Posição e Mecânica Celeste",
+"nivel": 3,
+"codigo_pai": "10400001",
+"folha": false
+},
+{
+"codigo": "10401016",
+"nome": "Astronomia Fundamental",
+"nivel": 4,
+"codigo_pai": "10401008",
+"folha": true
+},
+{
+"codigo": "10401024",
+"nome": "Astronomia Dinâmica",
+"nivel": 4,
+"codigo_pai": "10401008",
+"folha": true
+},
+{
+"codigo": "10402004",
+"nome": "Astrofísica Estelar",
+"nivel": 3,
+"codigo_pai": "10400001",
+"folha": true
+},
+{
+"codigo": "10403000",
+"nome": "Astrofísica do Meio Interestelar",
+"nivel": 3,
+"codigo_pai": "10400001",
+"folha": false
+},
+{
+"codigo": "10403019",
+"nome": "Meio Interestelar",
+"nivel": 4,
+"codigo_pai": "10403000",
+"folha": true
+},
+{
+"codigo": "10403027",
+"nome": "Nebulosa",
+"nivel": 4,
+"codigo_pai": "10403000",
+"folha": true
+},
+{
+"codigo": "10404007",
+"nome": "Astrofísica Extragalactica",
+"nivel": 3,
+"codigo_pai": "10400001",
+"folha": false
+},
+{
+"codigo": "10404015",
+"nome": "Galáxias",
+"nivel": 4,
+"codigo_pai": "10404007",
+"folha": true
+},
+{
+"codigo": "10404023",
+"nome": "Aglomerados de Galáxias",
+"nivel": 4,
+"codigo_pai": "10404007",
+"folha": true
+},
+{
+"codigo": "10404031",
+"nome": "Quasares",
+"nivel": 4,
+"codigo_pai": "10404007",
+"folha": true
+},
+{
+"codigo": "10404040",
+"nome": "Cosmologia",
+"nivel": 4,
+"codigo_pai": "10404007",
+"folha": true
+},
+{
+"codigo": "10405003",
+"nome": "Astrofísica do Sistema Solar",
+"nivel": 3,
+"codigo_pai": "10400001",
+"folha": false
+},
+{
+"codigo": "10405011",
+"nome": "Física Solar",
+"nivel": 4,
+"codigo_pai": "10405003",
+"folha": true
+},
+{
+"codigo": "10405020",
+"nome": "Movimento da Terra",
+"nivel": 4,
+"codigo_pai": "10405003",
+"folha": true
+},
+{
+"codigo": "10405038",
+"nome": "Sistema Planetário",
+"nivel": 4,
+"codigo_pai": "10405003",
+"folha": true
+},
+{
+"codigo": "10406000",
+"nome": "Instrumentação Astronômica",
+"nivel": 3,
+"codigo_pai": "10400001",
+"folha": false
+},
+{
+"codigo": "10406018",
+"nome": "Astronomia Ótica",
+"nivel": 4,
+"codigo_pai": "10406000",
+"folha": true
+},
+{
+"codigo": "10406026",
+"nome": "Radioastronomia",
+"nivel": 4,
+"codigo_pai": "10406000",
+"folha": true
+},
+{
+"codigo": "10406034",
+"nome": "Astronomia Espacial",
+"nivel": 4,
+"codigo_pai": "10406000",
+"folha": true
+},
+{
+"codigo": "10406042",
+"nome": "Processamento de Dados Astronômicos",
+"nivel": 4,
+"codigo_pai": "10406000",
+"folha": true
+},
+{
+"codigo": "10500006",
+"nome": "Física",
+"nivel": 2,
+"codigo_pai": "10000003",
+"folha": false
+},
+{
+"codigo": "10501002",
+"nome": "Física Geral",
+"nivel": 3,
+"codigo_pai": "10500006",
+"folha": false
+},
+{
+"codigo": "10501010",
+"nome": "Métodos Matemáticos da Física",
+"nivel": 4,
+"codigo_pai": "10501002",
+"folha": true
+},
+{
+"codigo": "10501029",
+"nome": "Física Clássica e Física Quântica; Mecânica e Campos",
+"nivel": 4,
+"codigo_pai": "10501002",
+"folha": true
+},
+{
+"codigo": "10501037",
+"nome": "Relatividade e Gravitação",
+"nivel": 4,
+"codigo_pai": "10501002",
+"folha": true
+},
+{
+"codigo": "10501045",
+"nome": "Física Estatística e Termodinâmica",
+"nivel": 4,
+"codigo_pai": "10501002",
+"folha": true
+},
+{
+"codigo": "10501053",
+"nome": "Metrologia, Técnicas Gerais de Laboratório, Sistema de Instrumentação",
+"nivel": 4,
+"codigo_pai": "10501002",
+"folha": true
+},
+{
+"codigo": "10501061",
+"nome": "Instrumentação Específica de Uso Geral em Física",
+"nivel": 4,
+"codigo_pai": "10501002",
+"folha": true
+},
+{
+"codigo": "10502009",
+"nome": "Áreas Clássicas de Fenomenologia e suas Aplicações",
+"nivel": 3,
+"codigo_pai": "10500006",
+"folha": false
+},
+{
+"codigo": "10502017",
+"nome": "Eletricidade e Magnetismo; Campos e Partículas Carregadas",
+"nivel": 4,
+"codigo_pai": "10502009",
+"folha": true
+},
+{
+"codigo": "10502025",
+"nome": "Ótica",
+"nivel": 4,
+"codigo_pai": "10502009",
+"folha": true
+},
+{
+"codigo": "10502033",
+"nome": "Acústica",
+"nivel": 4,
+"codigo_pai": "10502009",
+"folha": true
+},
+{
+"codigo": "10502041",
+"nome": "Transferência de Calor; Processos Térmicos e Termodinâmicos",
+"nivel": 4,
+"codigo_pai": "10502009",
+"folha": true
+},
+{
+"codigo": "10502050",
+"nome": "Mecânica, Elasticidade e Reologia",
+"nivel": 4,
+"codigo_pai": "10502009",
+"folha": true
+},
+{
+"codigo": "10502068",
+"nome": "Dinâmica dos Fluídos",
+"nivel": 4,
+"codigo_pai": "10502009",
+"folha": true
+},
+{
+"codigo": "10503005",
+"nome": "Física das Partículas Elementares e Campos",
+"nivel": 3,
+"codigo_pai": "10500006",
+"folha": false
+},
+{
+"codigo": "10503013",
+"nome": "Teoria Geral de Partículas e Campos",
+"nivel": 4,
+"codigo_pai": "10503005",
+"folha": true
+},
+{
+"codigo": "10503021",
+"nome": "Teorias Específicas e Modelos de Interação; Sistemática de Partículas; Raios Cósmicos",
+"nivel": 4,
+"codigo_pai": "10503005",
+"folha": true
+},
+{
+"codigo": "10503030",
+"nome": "Reações Específicas e Fenomiologia de Partículas",
+"nivel": 4,
+"codigo_pai": "10503005",
+"folha": true
+},
+{
+"codigo": "10503048",
+"nome": "Propriedades de Partículas Específicas e Ressonâncias",
+"nivel": 4,
+"codigo_pai": "10503005",
+"folha": true
+},
+{
+"codigo": "10504001",
+"nome": "Física Nuclear",
+"nivel": 3,
+"codigo_pai": "10500006",
+"folha": false
+},
+{
+"codigo": "10504010",
+"nome": "Estrutura Nuclear",
+"nivel": 4,
+"codigo_pai": "10504001",
+"folha": true
+},
+{
+"codigo": "10504028",
+"nome": "Desintegração Nuclear e Radioatividade",
+"nivel": 4,
+"codigo_pai": "10504001",
+"folha": true
+},
+{
+"codigo": "10504036",
+"nome": "Reações Nucleares e Espalhamento Geral",
+"nivel": 4,
+"codigo_pai": "10504001",
+"folha": true
+},
+{
+"codigo": "10504044",
+"nome": "Reações Nucleares e Espalhamento (Reações Específicas)",
+"nivel": 4,
+"codigo_pai": "10504001",
+"folha": true
+},
+{
+"codigo": "10504052",
+"nome": "Propriedades de Núcleos Específicos",
+"nivel": 4,
+"codigo_pai": "10504001",
+"folha": true
+},
+{
+"codigo": "10504060",
+"nome": "Métodos Experimentais e Instrumentação para Partículas Elementares e Física Nuclear",
+"nivel": 4,
+"codigo_pai": "10504001",
+"folha": true
+},
+{
+"codigo": "10505008",
+"nome": "Física Atômica e Molecular",
+"nivel": 3,
+"codigo_pai": "10500006",
+"folha": false
+},
+{
+"codigo": "10505016",
+"nome": "Estrutura Eletrônica de Átomos e Moléculas; Teoria",
+"nivel": 4,
+"codigo_pai": "10505008",
+"folha": true
+},
+{
+"codigo": "10505024",
+"nome": "Espectros Atômicos e Integração de Fótons",
+"nivel": 4,
+"codigo_pai": "10505008",
+"folha": true
+},
+{
+"codigo": "10505032",
+"nome": "Espectros Moleculares e Interações de Fótons com Moléculas",
+"nivel": 4,
+"codigo_pai": "10505008",
+"folha": true
+},
+{
+"codigo": "10505040",
+"nome": "Processos de Colisão e Interações de Átomos e Moléculas",
+"nivel": 4,
+"codigo_pai": "10505008",
+"folha": true
+},
+{
+"codigo": "10505059",
+"nome": "Inf. sobre Átomos e Moléculas Obtidos Experimentalmente; Instrumentação e Técnicas",
+"nivel": 4,
+"codigo_pai": "10505008",
+"folha": true
+},
+{
+"codigo": "10505067",
+"nome": "Estudos de Átomos e Moléculas Especiais",
+"nivel": 4,
+"codigo_pai": "10505008",
+"folha": true
+},
+{
+"codigo": "10506004",
+"nome": "Física dos Fluídos, Física de Plasmas e Descargas Elétricas",
+"nivel": 3,
+"codigo_pai": "10500006",
+"folha": false
+},
+{
+"codigo": "10506012",
+"nome": "Cinética e Teoria de Transporte de Fluídos; Propriedades Físicas de Gases",
+"nivel": 4,
+"codigo_pai": "10506004",
+"folha": true
+},
+{
+"codigo": "10506020",
+"nome": "Física de Plasmas e Descargas Elétricas",
+"nivel": 4,
+"codigo_pai": "10506004",
+"folha": true
+},
+{
+"codigo": "10507000",
+"nome": "Física da Matéria Condensada",
+"nivel": 3,
+"codigo_pai": "10500006",
+"folha": false
+},
+{
+"codigo": "10507019",
+"nome": "Estrutura de Líquidos e Sólidos; Cristalografia",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507027",
+"nome": "Propriedades Mecânicas e Acústicas da Matéria Condensada",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507035",
+"nome": "Dinâmica da Rede e Estatística de Cristais",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507043",
+"nome": "Equação de Estado, Equilíbrio de Fases e Transições de Fase",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507051",
+"nome": "Propriedades Térmicas da Matéria Condensada",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507060",
+"nome": "Propriedades de Transportes de Matéria Condensada (Não Eletrônica)",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507078",
+"nome": "Campos Quânticos e Sólidos, Hélio, Líquido, Sólido",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507086",
+"nome": "Superfícies e Interfaces; Películas e Filamentos",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507094",
+"nome": "Estados Eletrônicos",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507108",
+"nome": "Transp. Eletrônicos e Prop. Elétricas de Superfícies; Interfaces e Películas",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507116",
+"nome": "Estruturas Eletrônicas e Propriedades Elétricas de Superfícies; Interf. e Partículas",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507124",
+"nome": "Supercondutividade",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507132",
+"nome": "Materiais Magnéticos e Propriedades Magnéticas",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507140",
+"nome": "Ressonância Mag. e Relax. na Mat. Condens; Efeitos Mosbauer; Corr. Ang. Pertubada",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507159",
+"nome": "Materiais Dielétricos e Propriedades Dielétricas",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507167",
+"nome": "Prop. Óticas e Espectrosc. da Mat. Condens; Outras Inter. da Mat. com Rad. e Part.",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10507175",
+"nome": "Emissão Eletrônica e Iônica por Líquidos e Sólidos; Fenômenos de Impacto",
+"nivel": 4,
+"codigo_pai": "10507000",
+"folha": true
+},
+{
+"codigo": "10600000",
+"nome": "Química",
+"nivel": 2,
+"codigo_pai": "10000003",
+"folha": false
+},
+{
+"codigo": "10601007",
+"nome": "Química Orgânica",
+"nivel": 3,
+"codigo_pai": "10600000",
+"folha": false
+},
+{
+"codigo": "10601015",
+"nome": "Estrutura, Conformação e Estereoquímica",
+"nivel": 4,
+"codigo_pai": "10601007",
+"folha": true
+},
+{
+"codigo": "10601023",
+"nome": "Síntese Orgânica",
+"nivel": 4,
+"codigo_pai": "10601007",
+"folha": true
+},
+{
+"codigo": "10601031",
+"nome": "Físico-Química Orgânica",
+"nivel": 4,
+"codigo_pai": "10601007",
+"folha": true
+},
+{
+"codigo": "10601040",
+"nome": "Fotoquímica Orgânica",
+"nivel": 4,
+"codigo_pai": "10601007",
+"folha": true
+},
+{
+"codigo": "10601058",
+"nome": "Química dos Produtos Naturais",
+"nivel": 4,
+"codigo_pai": "10601007",
+"folha": true
+},
+{
+"codigo": "10601066",
+"nome": "Evolução, Sistemática e Ecologia Química",
+"nivel": 4,
+"codigo_pai": "10601007",
+"folha": true
+},
+{
+"codigo": "10601074",
+"nome": "Polímeros e Colóides",
+"nivel": 4,
+"codigo_pai": "10601007",
+"folha": true
+},
+{
+"codigo": "10602003",
+"nome": "Química Inorgânica",
+"nivel": 3,
+"codigo_pai": "10600000",
+"folha": false
+},
+{
+"codigo": "10602011",
+"nome": "Campos de Coordenação",
+"nivel": 4,
+"codigo_pai": "10602003",
+"folha": true
+},
+{
+"codigo": "10602020",
+"nome": "Não-Metais e Seus Compostos",
+"nivel": 4,
+"codigo_pai": "10602003",
+"folha": true
+},
+{
+"codigo": "10602038",
+"nome": "Compostos Organo-Metálicos",
+"nivel": 4,
+"codigo_pai": "10602003",
+"folha": true
+},
+{
+"codigo": "10602046",
+"nome": "Determinação de Estrutura de Compostos Inorgânicos",
+"nivel": 4,
+"codigo_pai": "10602003",
+"folha": true
+},
+{
+"codigo": "10602054",
+"nome": "Foto-Química Inorgânica",
+"nivel": 4,
+"codigo_pai": "10602003",
+"folha": true
+},
+{
+"codigo": "10602062",
+"nome": "Físico Química Inorgânica",
+"nivel": 4,
+"codigo_pai": "10602003",
+"folha": true
+},
+{
+"codigo": "10602070",
+"nome": "Química Bio-Inorgânica",
+"nivel": 4,
+"codigo_pai": "10602003",
+"folha": true
+},
+{
+"codigo": "10603000",
+"nome": "Físico-Química",
+"nivel": 3,
+"codigo_pai": "10600000",
+"folha": false
+},
+{
+"codigo": "10603018",
+"nome": "Cinética Química e Catálise",
+"nivel": 4,
+"codigo_pai": "10603000",
+"folha": true
+},
+{
+"codigo": "10603026",
+"nome": "Eletroquímica",
+"nivel": 4,
+"codigo_pai": "10603000",
+"folha": true
+},
+{
+"codigo": "10603034",
+"nome": "Espectroscopia",
+"nivel": 4,
+"codigo_pai": "10603000",
+"folha": true
+},
+{
+"codigo": "10603042",
+"nome": "Química de Interfaces",
+"nivel": 4,
+"codigo_pai": "10603000",
+"folha": true
+},
+{
+"codigo": "10603050",
+"nome": "Química do Estado Condensado",
+"nivel": 4,
+"codigo_pai": "10603000",
+"folha": true
+},
+{
+"codigo": "10603069",
+"nome": "Química Nuclear e Radioquímica",
+"nivel": 4,
+"codigo_pai": "10603000",
+"folha": true
+},
+{
+"codigo": "10603077",
+"nome": "Química Teórica",
+"nivel": 4,
+"codigo_pai": "10603000",
+"folha": true
+},
+{
+"codigo": "10603085",
+"nome": "Termodinâmica Química",
+"nivel": 4,
+"codigo_pai": "10603000",
+"folha": true
+},
+{
+"codigo": "10604006",
+"nome": "Química Analítica",
+"nivel": 3,
+"codigo_pai": "10600000",
+"folha": false
+},
+{
+"codigo": "10604014",
+"nome": "Separação",
+"nivel": 4,
+"codigo_pai": "10604006",
+"folha": true
+},
+{
+"codigo": "10604022",
+"nome": "Métodos Óticos de Análise",
+"nivel": 4,
+"codigo_pai": "10604006",
+"folha": true
+},
+{
+"codigo": "10604030",
+"nome": "Eletroanalítica",
+"nivel": 4,
+"codigo_pai": "10604006",
+"folha": true
+},
+{
+"codigo": "10604049",
+"nome": "Gravimetria",
+"nivel": 4,
+"codigo_pai": "10604006",
+"folha": true
+},
+{
+"codigo": "10604057",
+"nome": "Titimetria",
+"nivel": 4,
+"codigo_pai": "10604006",
+"folha": true
+},
+{
+"codigo": "10604065",
+"nome": "Instrumentação Analítica",
+"nivel": 4,
+"codigo_pai": "10604006",
+"folha": true
+},
+{
+"codigo": "10604073",
+"nome": "Análise de Traços e Química Ambiental",
+"nivel": 4,
+"codigo_pai": "10604006",
+"folha": true
+},
+{
+"codigo": "10700005",
+"nome": "Geociências",
+"nivel": 2,
+"codigo_pai": "10000003",
+"folha": false
+},
+{
+"codigo": "10701001",
+"nome": "Geologia",
+"nivel": 3,
+"codigo_pai": "10700005",
+"folha": false
+},
+{
+"codigo": "10701010",
+"nome": "Mineralogia",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701028",
+"nome": "Petrologia",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701036",
+"nome": "Geoquímica",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701044",
+"nome": "Geologia Regional",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701052",
+"nome": "Geotectônica",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701060",
+"nome": "Geocronologia",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701079",
+"nome": "Cartografia Geológica",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701087",
+"nome": "Metalogenia",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701095",
+"nome": "Hidrogeologia",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701109",
+"nome": "Prospecção Mineral",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701117",
+"nome": "Sedimentologia",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701125",
+"nome": "Paleontologia Estratigráfica",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701133",
+"nome": "Estratigrafia",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10701141",
+"nome": "Geologia Ambiental",
+"nivel": 4,
+"codigo_pai": "10701001",
+"folha": true
+},
+{
+"codigo": "10702008",
+"nome": "Geofísica",
+"nivel": 3,
+"codigo_pai": "10700005",
+"folha": false
+},
+{
+"codigo": "10702016",
+"nome": "Geomagnetismo",
+"nivel": 4,
+"codigo_pai": "10702008",
+"folha": true
+},
+{
+"codigo": "10702024",
+"nome": "Sismologia",
+"nivel": 4,
+"codigo_pai": "10702008",
+"folha": true
+},
+{
+"codigo": "10702032",
+"nome": "Geotermia e Fluxo Térmico",
+"nivel": 4,
+"codigo_pai": "10702008",
+"folha": true
+},
+{
+"codigo": "10702040",
+"nome": "Propriedades Físicas das Rochas",
+"nivel": 4,
+"codigo_pai": "10702008",
+"folha": true
+},
+{
+"codigo": "10702059",
+"nome": "Geofísica Nuclear",
+"nivel": 4,
+"codigo_pai": "10702008",
+"folha": true
+},
+{
+"codigo": "10702067",
+"nome": "Sensoriamento Remoto",
+"nivel": 4,
+"codigo_pai": "10702008",
+"folha": true
+},
+{
+"codigo": "10702075",
+"nome": "Aeronomia",
+"nivel": 4,
+"codigo_pai": "10702008",
+"folha": true
+},
+{
+"codigo": "10702083",
+"nome": "Desenvolvimento de Instrumentação Geofísica",
+"nivel": 4,
+"codigo_pai": "10702008",
+"folha": true
+},
+{
+"codigo": "10702091",
+"nome": "Geofísica Aplicada",
+"nivel": 4,
+"codigo_pai": "10702008",
+"folha": true
+},
+{
+"codigo": "10702105",
+"nome": "Gravimetria",
+"nivel": 4,
+"codigo_pai": "10702008",
+"folha": true
+},
+{
+"codigo": "10703004",
+"nome": "Meteorologia",
+"nivel": 3,
+"codigo_pai": "10700005",
+"folha": false
+},
+{
+"codigo": "10703012",
+"nome": "Meteorologia Dinâmica",
+"nivel": 4,
+"codigo_pai": "10703004",
+"folha": true
+},
+{
+"codigo": "10703020",
+"nome": "Meteorologia Sinótica",
+"nivel": 4,
+"codigo_pai": "10703004",
+"folha": true
+},
+{
+"codigo": "10703039",
+"nome": "Meteorologia Física",
+"nivel": 4,
+"codigo_pai": "10703004",
+"folha": true
+},
+{
+"codigo": "10703047",
+"nome": "Química da Atmosfera",
+"nivel": 4,
+"codigo_pai": "10703004",
+"folha": true
+},
+{
+"codigo": "10703055",
+"nome": "Instrumentação Meteorológica",
+"nivel": 4,
+"codigo_pai": "10703004",
+"folha": true
+},
+{
+"codigo": "10703063",
+"nome": "Climatologia",
+"nivel": 4,
+"codigo_pai": "10703004",
+"folha": true
+},
+{
+"codigo": "10703071",
+"nome": "Micrometeorologia",
+"nivel": 4,
+"codigo_pai": "10703004",
+"folha": true
+},
+{
+"codigo": "10703080",
+"nome": "Sensoriamento Remoto da Atmosfera",
+"nivel": 4,
+"codigo_pai": "10703004",
+"folha": true
+},
+{
+"codigo": "10703098",
+"nome": "Meteorologia Aplicada",
+"nivel": 4,
+"codigo_pai": "10703004",
+"folha": true
+},
+{
+"codigo": "10704000",
+"nome": "Geodésia",
+"nivel": 3,
+"codigo_pai": "10700005",
+"folha": false
+},
+{
+"codigo": "10704019",
+"nome": "Geodésia Física",
+"nivel": 4,
+"codigo_pai": "10704000",
+"folha": true
+},
+{
+"codigo": "10704027",
+"nome": "Geodésia Geométrica",
+"nivel": 4,
+"codigo_pai": "10704000",
+"folha": true
+},
+{
+"codigo": "10704035",
+"nome": "Geodésia Celeste",
+"nivel": 4,
+"codigo_pai": "10704000",
+"folha": true
+},
+{
+"codigo": "10704043",
+"nome": "Fotogrametria",
+"nivel": 4,
+"codigo_pai": "10704000",
+"folha": true
+},
+{
+"codigo": "10704051",
+"nome": "Cartografia Básica",
+"nivel": 4,
+"codigo_pai": "10704000",
+"folha": true
+},
+{
+"codigo": "10705007",
+"nome": "Geografia Física",
+"nivel": 3,
+"codigo_pai": "10700005",
+"folha": false
+},
+{
+"codigo": "10705015",
+"nome": "Geomorfologia",
+"nivel": 4,
+"codigo_pai": "10705007",
+"folha": true
+},
+{
+"codigo": "10705023",
+"nome": "Climatologia Geográfica",
+"nivel": 4,
+"codigo_pai": "10705007",
+"folha": true
+},
+{
+"codigo": "10705031",
+"nome": "Pedologia",
+"nivel": 4,
+"codigo_pai": "10705007",
+"folha": true
+},
+{
+"codigo": "10705040",
+"nome": "Hidrogeografia",
+"nivel": 4,
+"codigo_pai": "10705007",
+"folha": true
+},
+{
+"codigo": "10705058",
+"nome": "Geoecologia",
+"nivel": 4,
+"codigo_pai": "10705007",
+"folha": true
+},
+{
+"codigo": "10705066",
+"nome": "Fotogeografia (Físico-Ecológica)",
+"nivel": 4,
+"codigo_pai": "10705007",
+"folha": true
+},
+{
+"codigo": "10705074",
+"nome": "Geocartografia",
+"nivel": 4,
+"codigo_pai": "10705007",
+"folha": true
+},
+{
+"codigo": "10800000",
+"nome": "Oceanografia",
+"nivel": 2,
+"codigo_pai": "10000003",
+"folha": false
+},
+{
+"codigo": "10801006",
+"nome": "Oceanografia Biológica",
+"nivel": 3,
+"codigo_pai": "10800000",
+"folha": false
+},
+{
+"codigo": "10801014",
+"nome": "Interação entre os Organismos Marinhos e os Parâmetros Ambientais",
+"nivel": 4,
+"codigo_pai": "10801006",
+"folha": true
+},
+{
+"codigo": "10802002",
+"nome": "Oceanografia Física",
+"nivel": 3,
+"codigo_pai": "10800000",
+"folha": false
+},
+{
+"codigo": "10802010",
+"nome": "Variáveis Físicas da Água do Mar",
+"nivel": 4,
+"codigo_pai": "10802002",
+"folha": true
+},
+{
+"codigo": "10802029",
+"nome": "Movimento da Água do Mar",
+"nivel": 4,
+"codigo_pai": "10802002",
+"folha": true
+},
+{
+"codigo": "10802037",
+"nome": "Origem das Massas de Água",
+"nivel": 4,
+"codigo_pai": "10802002",
+"folha": true
+},
+{
+"codigo": "10802045",
+"nome": "Interação do Oceano com o Leito do Mar",
+"nivel": 4,
+"codigo_pai": "10802002",
+"folha": true
+},
+{
+"codigo": "10802053",
+"nome": "Interação do Oceano com a Atmosfera",
+"nivel": 4,
+"codigo_pai": "10802002",
+"folha": true
+},
+{
+"codigo": "10803009",
+"nome": "Oceanografia Química",
+"nivel": 3,
+"codigo_pai": "10800000",
+"folha": false
+},
+{
+"codigo": "10803017",
+"nome": "Propriedades Químicas da Água do Mar",
+"nivel": 4,
+"codigo_pai": "10803009",
+"folha": true
+},
+{
+"codigo": "10803025",
+"nome": "Interações Químico-Biológicas/Geológicas das Substâncias Químicas da Água do Mar",
+"nivel": 4,
+"codigo_pai": "10803009",
+"folha": true
+},
+{
+"codigo": "10804005",
+"nome": "Oceanografia Geológica",
+"nivel": 3,
+"codigo_pai": "10800000",
+"folha": false
+},
+{
+"codigo": "10804013",
+"nome": "Geomorfologia Submarina",
+"nivel": 4,
+"codigo_pai": "10804005",
+"folha": true
+},
+{
+"codigo": "10804021",
+"nome": "Sedimentologia Marinha",
+"nivel": 4,
+"codigo_pai": "10804005",
+"folha": true
+},
+{
+"codigo": "10804030",
+"nome": "Geofísica Marinha",
+"nivel": 4,
+"codigo_pai": "10804005",
+"folha": true
+},
+{
+"codigo": "10804048",
+"nome": "Geoquímica Marinha",
+"nivel": 4,
+"codigo_pai": "10804005",
+"folha": true
+},
+{
+"codigo": "20000006",
+"nome": "Ciências Biológicas",
+"nivel": 1,
+"codigo_pai": null,
+"folha": false
+},
+{
+"codigo": "20100000",
+"nome": "Biologia Geral",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": true
+},
+{
+"codigo": "20200005",
+"nome": "Genética",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "20201001",
+"nome": "Genética Quantitativa",
+"nivel": 3,
+"codigo_pai": "20200005",
+"folha": true
+},
+{
+"codigo": "20202008",
+"nome": "Genética Molecular e de Microorganismos",
+"nivel": 3,
+"codigo_pai": "20200005",
+"folha": true
+},
+{
+"codigo": "20203004",
+"nome": "Genética Vegetal",
+"nivel": 3,
+"codigo_pai": "20200005",
+"folha": true
+},
+{
+"codigo": "20204000",
+"nome": "Genética Animal",
+"nivel": 3,
+"codigo_pai": "20200005",
+"folha": true
+},
+{
+"codigo": "20205007",
+"nome": "Genética Humana e Médica",
+"nivel": 3,
+"codigo_pai": "20200005",
+"folha": true
+},
+{
+"codigo": "20206003",
+"nome": "Mutagênese",
+"nivel": 3,
+"codigo_pai": "20200005",
+"folha": true
+},
+{
+"codigo": "20300000",
+"nome": "Botânica",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "20301006",
+"nome": "Paleobotânica",
+"nivel": 3,
+"codigo_pai": "20300000",
+"folha": true
+},
+{
+"codigo": "20302002",
+"nome": "Morfologia Vegetal",
+"nivel": 3,
+"codigo_pai": "20300000",
+"folha": false
+},
+{
+"codigo": "20302010",
+"nome": "Morfologia Externa",
+"nivel": 4,
+"codigo_pai": "20302002",
+"folha": true
+},
+{
+"codigo": "20302029",
+"nome": "Citologia Vegetal",
+"nivel": 4,
+"codigo_pai": "20302002",
+"folha": true
+},
+{
+"codigo": "20302037",
+"nome": "Anatomia Vegetal",
+"nivel": 4,
+"codigo_pai": "20302002",
+"folha": true
+},
+{
+"codigo": "20302045",
+"nome": "Palinologia",
+"nivel": 4,
+"codigo_pai": "20302002",
+"folha": true
+},
+{
+"codigo": "20303009",
+"nome": "Fisiologia Vegetal",
+"nivel": 3,
+"codigo_pai": "20300000",
+"folha": false
+},
+{
+"codigo": "20303017",
+"nome": "Nutrição e Crescimento Vegetal",
+"nivel": 4,
+"codigo_pai": "20303009",
+"folha": true
+},
+{
+"codigo": "20303025",
+"nome": "Reprodução Vegetal",
+"nivel": 4,
+"codigo_pai": "20303009",
+"folha": true
+},
+{
+"codigo": "20303033",
+"nome": "Ecofisiologia Vegetal",
+"nivel": 4,
+"codigo_pai": "20303009",
+"folha": true
+},
+{
+"codigo": "20304005",
+"nome": "Taxonomia Vegetal",
+"nivel": 3,
+"codigo_pai": "20300000",
+"folha": false
+},
+{
+"codigo": "20304013",
+"nome": "Taxonomia de Criptógamos",
+"nivel": 4,
+"codigo_pai": "20304005",
+"folha": true
+},
+{
+"codigo": "20304021",
+"nome": "Taxonomia de Fanerógamos",
+"nivel": 4,
+"codigo_pai": "20304005",
+"folha": true
+},
+{
+"codigo": "20305001",
+"nome": "Fitogeografia",
+"nivel": 3,
+"codigo_pai": "20300000",
+"folha": true
+},
+{
+"codigo": "20306008",
+"nome": "Botânica Aplicada",
+"nivel": 3,
+"codigo_pai": "20300000",
+"folha": true
+},
+{
+"codigo": "20400004",
+"nome": "Zoologia",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "20401000",
+"nome": "Paleozoologia",
+"nivel": 3,
+"codigo_pai": "20400004",
+"folha": true
+},
+{
+"codigo": "20402007",
+"nome": "Morfologia dos Grupos Recentes",
+"nivel": 3,
+"codigo_pai": "20400004",
+"folha": true
+},
+{
+"codigo": "20403003",
+"nome": "Fisiologia dos Grupos Recentes",
+"nivel": 3,
+"codigo_pai": "20400004",
+"folha": true
+},
+{
+"codigo": "20404000",
+"nome": "Comportamento Animal",
+"nivel": 3,
+"codigo_pai": "20400004",
+"folha": true
+},
+{
+"codigo": "20405006",
+"nome": "Taxonomia dos Grupos Recentes",
+"nivel": 3,
+"codigo_pai": "20400004",
+"folha": true
+},
+{
+"codigo": "20406002",
+"nome": "Zoologia Aplicada",
+"nivel": 3,
+"codigo_pai": "20400004",
+"folha": false
+},
+{
+"codigo": "20406010",
+"nome": "Conservação das Espécies Animais",
+"nivel": 4,
+"codigo_pai": "20406002",
+"folha": true
+},
+{
+"codigo": "20406029",
+"nome": "Utilização dos Animais",
+"nivel": 4,
+"codigo_pai": "20406002",
+"folha": true
+},
+{
+"codigo": "20406037",
+"nome": "Controle Populacional de Animais",
+"nivel": 4,
+"codigo_pai": "20406002",
+"folha": true
+},
+{
+"codigo": "20500009",
+"nome": "Ecologia",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "20501005",
+"nome": "Ecologia Teórica",
+"nivel": 3,
+"codigo_pai": "20500009",
+"folha": true
+},
+{
+"codigo": "20502001",
+"nome": "Ecologia de Ecossistemas",
+"nivel": 3,
+"codigo_pai": "20500009",
+"folha": true
+},
+{
+"codigo": "20503008",
+"nome": "Ecologia Aplicada",
+"nivel": 3,
+"codigo_pai": "20500009",
+"folha": true
+},
+{
+"codigo": "20600003",
+"nome": "Morfologia",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "20601000",
+"nome": "Citologia e Biologia Celular",
+"nivel": 3,
+"codigo_pai": "20600003",
+"folha": true
+},
+{
+"codigo": "20602006",
+"nome": "Embriologia",
+"nivel": 3,
+"codigo_pai": "20600003",
+"folha": true
+},
+{
+"codigo": "20603002",
+"nome": "Histologia",
+"nivel": 3,
+"codigo_pai": "20600003",
+"folha": true
+},
+{
+"codigo": "20604009",
+"nome": "Anatomia",
+"nivel": 3,
+"codigo_pai": "20600003",
+"folha": false
+},
+{
+"codigo": "20604017",
+"nome": "Anatomia Humana",
+"nivel": 4,
+"codigo_pai": "20604009",
+"folha": true
+},
+{
+"codigo": "20604025",
+"nome": "Anatomia Animal",
+"nivel": 4,
+"codigo_pai": "20604009",
+"folha": true
+},
+{
+"codigo": "20700008",
+"nome": "Fisiologia",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "20701004",
+"nome": "Fisiologia Geral",
+"nivel": 3,
+"codigo_pai": "20700008",
+"folha": true
+},
+{
+"codigo": "20702000",
+"nome": "Fisiologia de Órgãos e Sistemas",
+"nivel": 3,
+"codigo_pai": "20700008",
+"folha": false
+},
+{
+"codigo": "20702019",
+"nome": "Neurofisiologia",
+"nivel": 4,
+"codigo_pai": "20702000",
+"folha": true
+},
+{
+"codigo": "20702027",
+"nome": "Fisiologia Cardiovascular",
+"nivel": 4,
+"codigo_pai": "20702000",
+"folha": true
+},
+{
+"codigo": "20702035",
+"nome": "Fisiologia da Respiração",
+"nivel": 4,
+"codigo_pai": "20702000",
+"folha": true
+},
+{
+"codigo": "20702043",
+"nome": "Fisiologia Renal",
+"nivel": 4,
+"codigo_pai": "20702000",
+"folha": true
+},
+{
+"codigo": "20702051",
+"nome": "Fisiologia Endócrina",
+"nivel": 4,
+"codigo_pai": "20702000",
+"folha": true
+},
+{
+"codigo": "20702060",
+"nome": "Fisiologia da Digestão",
+"nivel": 4,
+"codigo_pai": "20702000",
+"folha": true
+},
+{
+"codigo": "20702078",
+"nome": "Cinesiologia",
+"nivel": 4,
+"codigo_pai": "20702000",
+"folha": true
+},
+{
+"codigo": "20703007",
+"nome": "Fisiologia do Esforço",
+"nivel": 3,
+"codigo_pai": "20700008",
+"folha": true
+},
+{
+"codigo": "20704003",
+"nome": "Fisiologia Comparada",
+"nivel": 3,
+"codigo_pai": "20700008",
+"folha": true
+},
+{
+"codigo": "20800002",
+"nome": "Bioquímica",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "20801009",
+"nome": "Química de Macromoléculas",
+"nivel": 3,
+"codigo_pai": "20800002",
+"folha": false
+},
+{
+"codigo": "20801017",
+"nome": "Proteínas",
+"nivel": 4,
+"codigo_pai": "20801009",
+"folha": true
+},
+{
+"codigo": "20801025",
+"nome": "Lipídeos",
+"nivel": 4,
+"codigo_pai": "20801009",
+"folha": true
+},
+{
+"codigo": "20801033",
+"nome": "Glicídeos",
+"nivel": 4,
+"codigo_pai": "20801009",
+"folha": true
+},
+{
+"codigo": "20802005",
+"nome": "Bioquímica dos Microorganismos",
+"nivel": 3,
+"codigo_pai": "20800002",
+"folha": true
+},
+{
+"codigo": "20803001",
+"nome": "Metabolismo e Bioenergética",
+"nivel": 3,
+"codigo_pai": "20800002",
+"folha": true
+},
+{
+"codigo": "20804008",
+"nome": "Biologia Molecular",
+"nivel": 3,
+"codigo_pai": "20800002",
+"folha": true
+},
+{
+"codigo": "20805004",
+"nome": "Enzimologia",
+"nivel": 3,
+"codigo_pai": "20800002",
+"folha": true
+},
+{
+"codigo": "20900007",
+"nome": "Biofísica",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "20901003",
+"nome": "Biofísica Molecular",
+"nivel": 3,
+"codigo_pai": "20900007",
+"folha": true
+},
+{
+"codigo": "20902000",
+"nome": "Biofísica Celular",
+"nivel": 3,
+"codigo_pai": "20900007",
+"folha": true
+},
+{
+"codigo": "20903006",
+"nome": "Biofísica de Processos e Sistemas",
+"nivel": 3,
+"codigo_pai": "20900007",
+"folha": true
+},
+{
+"codigo": "20904002",
+"nome": "Radiologia e Fotobiologia",
+"nivel": 3,
+"codigo_pai": "20900007",
+"folha": true
+},
+{
+"codigo": "21000000",
+"nome": "Farmacologia",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "21001006",
+"nome": "Farmacologia Geral",
+"nivel": 3,
+"codigo_pai": "21000000",
+"folha": false
+},
+{
+"codigo": "21001014",
+"nome": "Farmacocinética",
+"nivel": 4,
+"codigo_pai": "21001006",
+"folha": true
+},
+{
+"codigo": "21001022",
+"nome": "Biodisponibilidade",
+"nivel": 4,
+"codigo_pai": "21001006",
+"folha": true
+},
+{
+"codigo": "21002002",
+"nome": "Farmacologia Autonômica",
+"nivel": 3,
+"codigo_pai": "21000000",
+"folha": true
+},
+{
+"codigo": "21003009",
+"nome": "Neuropsicofarmacologia",
+"nivel": 3,
+"codigo_pai": "21000000",
+"folha": true
+},
+{
+"codigo": "21004005",
+"nome": "Farmacologia Cardiorenal",
+"nivel": 3,
+"codigo_pai": "21000000",
+"folha": true
+},
+{
+"codigo": "21005001",
+"nome": "Farmacologia Bioquímica e Molecular",
+"nivel": 3,
+"codigo_pai": "21000000",
+"folha": true
+},
+{
+"codigo": "21006008",
+"nome": "Etnofarmacologia",
+"nivel": 3,
+"codigo_pai": "21000000",
+"folha": true
+},
+{
+"codigo": "21007004",
+"nome": "Toxicologia",
+"nivel": 3,
+"codigo_pai": "21000000",
+"folha": true
+},
+{
+"codigo": "21008000",
+"nome": "Farmacologia Clínica",
+"nivel": 3,
+"codigo_pai": "21000000",
+"folha": true
+},
+{
+"codigo": "21100004",
+"nome": "Imunologia",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "21101000",
+"nome": "Imunoquímica",
+"nivel": 3,
+"codigo_pai": "21100004",
+"folha": true
+},
+{
+"codigo": "21102007",
+"nome": "Imunologia Celular",
+"nivel": 3,
+"codigo_pai": "21100004",
+"folha": true
+},
+{
+"codigo": "21103003",
+"nome": "Imunogenética",
+"nivel": 3,
+"codigo_pai": "21100004",
+"folha": true
+},
+{
+"codigo": "21104000",
+"nome": "Imunologia Aplicada",
+"nivel": 3,
+"codigo_pai": "21100004",
+"folha": true
+},
+{
+"codigo": "21200009",
+"nome": "Microbiologia",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "21201005",
+"nome": "Biologia e Fisiologia dos Microorganismos",
+"nivel": 3,
+"codigo_pai": "21200009",
+"folha": false
+},
+{
+"codigo": "21201013",
+"nome": "Virologia",
+"nivel": 4,
+"codigo_pai": "21201005",
+"folha": true
+},
+{
+"codigo": "21201021",
+"nome": "Bacteriologia",
+"nivel": 4,
+"codigo_pai": "21201005",
+"folha": true
+},
+{
+"codigo": "21201030",
+"nome": "Micologia",
+"nivel": 4,
+"codigo_pai": "21201005",
+"folha": true
+},
+{
+"codigo": "21202001",
+"nome": "Microbiologia Aplicada",
+"nivel": 3,
+"codigo_pai": "21200009",
+"folha": false
+},
+{
+"codigo": "21202010",
+"nome": "Microbiologia Médica",
+"nivel": 4,
+"codigo_pai": "21202001",
+"folha": true
+},
+{
+"codigo": "21202028",
+"nome": "Microbiologia Industrial e de Fermentação",
+"nivel": 4,
+"codigo_pai": "21202001",
+"folha": true
+},
+{
+"codigo": "21300003",
+"nome": "Parasitologia",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "21301000",
+"nome": "Protozoologia de Parasitos",
+"nivel": 3,
+"codigo_pai": "21300003",
+"folha": false
+},
+{
+"codigo": "21301018",
+"nome": "Protozoologia Parasitária Humana",
+"nivel": 4,
+"codigo_pai": "21301000",
+"folha": true
+},
+{
+"codigo": "21301026",
+"nome": "Protozoologia Parasitária Animal",
+"nivel": 4,
+"codigo_pai": "21301000",
+"folha": true
+},
+{
+"codigo": "21302006",
+"nome": "Helmintologia de Parasitos",
+"nivel": 3,
+"codigo_pai": "21300003",
+"folha": false
+},
+{
+"codigo": "21302014",
+"nome": "Helmintologia Humana",
+"nivel": 4,
+"codigo_pai": "21302006",
+"folha": true
+},
+{
+"codigo": "21302022",
+"nome": "Helmintologia Animal",
+"nivel": 4,
+"codigo_pai": "21302006",
+"folha": true
+},
+{
+"codigo": "21303002",
+"nome": "Entomologia e Malacologia de Parasitos e Vetores",
+"nivel": 3,
+"codigo_pai": "21300003",
+"folha": true
+},
+{
+"codigo": "21400008",
+"nome": "Biotecnologia",
+"nivel": 2,
+"codigo_pai": "20000006",
+"folha": false
+},
+{
+"codigo": "21401004",
+"nome": "Biotecnologia em Saúde Humana e Animal",
+"nivel": 3,
+"codigo_pai": "21400008",
+"folha": false
+},
+{
+"codigo": "21401012",
+"nome": "Novas Drogas Terapêuticas",
+"nivel": 4,
+"codigo_pai": "21401004",
+"folha": true
+},
+{
+"codigo": "21401020",
+"nome": "Vacinas e Kits para Diagnósticos",
+"nivel": 4,
+"codigo_pai": "21401004",
+"folha": true
+},
+{
+"codigo": "21401039",
+"nome": "Técnicas de Reprodução",
+"nivel": 4,
+"codigo_pai": "21401004",
+"folha": true
+},
+{
+"codigo": "21401047",
+"nome": "Engenharia de Tecidos",
+"nivel": 4,
+"codigo_pai": "21401004",
+"folha": true
+},
+{
+"codigo": "21401055",
+"nome": "Ciências de Animais de Laboratórios",
+"nivel": 4,
+"codigo_pai": "21401004",
+"folha": true
+},
+{
+"codigo": "21401063",
+"nome": "Metodologias Alternativas ao Uso de Animais",
+"nivel": 4,
+"codigo_pai": "21401004",
+"folha": true
+},
+{
+"codigo": "21402000",
+"nome": "Biotecnologia Industrial",
+"nivel": 3,
+"codigo_pai": "21400008",
+"folha": false
+},
+{
+"codigo": "21402019",
+"nome": "Bioprocessos",
+"nivel": 4,
+"codigo_pai": "21402000",
+"folha": true
+},
+{
+"codigo": "21402027",
+"nome": "Biocombustíveis",
+"nivel": 4,
+"codigo_pai": "21402000",
+"folha": true
+},
+{
+"codigo": "21403007",
+"nome": "Biotecnologia Vegetal",
+"nivel": 3,
+"codigo_pai": "21400008",
+"folha": false
+},
+{
+"codigo": "21403015",
+"nome": "Melhoramento de Plantas",
+"nivel": 4,
+"codigo_pai": "21403007",
+"folha": true
+},
+{
+"codigo": "21403023",
+"nome": "Tecnologia de Processos e Produtos",
+"nivel": 4,
+"codigo_pai": "21403007",
+"folha": true
+},
+{
+"codigo": "21403031",
+"nome": "Plantas Transgênicas",
+"nivel": 4,
+"codigo_pai": "21403007",
+"folha": true
+},
+{
+"codigo": "21403040",
+"nome": "Conservação e Multiplicação de Germoplasma",
+"nivel": 4,
+"codigo_pai": "21403007",
+"folha": true
+},
+{
+"codigo": "21404003",
+"nome": "Biotecnologia Ambiental e Recursos Naturais",
+"nivel": 3,
+"codigo_pai": "21400008",
+"folha": false
+},
+{
+"codigo": "21404011",
+"nome": "Bioprospecção",
+"nivel": 4,
+"codigo_pai": "21404003",
+"folha": true
+},
+{
+"codigo": "21404020",
+"nome": "Biodiversidade",
+"nivel": 4,
+"codigo_pai": "21404003",
+"folha": true
+},
+{
+"codigo": "21404038",
+"nome": "Tratamento Biológico de Residuos",
+"nivel": 4,
+"codigo_pai": "21404003",
+"folha": true
+},
+{
+"codigo": "30000009",
+"nome": "Engenharias",
+"nivel": 1,
+"codigo_pai": null,
+"folha": false
+},
+{
+"codigo": "30100003",
+"nome": "Engenharia Civil",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "30101000",
+"nome": "Construção Civil",
+"nivel": 3,
+"codigo_pai": "30100003",
+"folha": false
+},
+{
+"codigo": "30101018",
+"nome": "Materiais e Componentes de Construção",
+"nivel": 4,
+"codigo_pai": "30101000",
+"folha": true
+},
+{
+"codigo": "30101026",
+"nome": "Processos Construtivos",
+"nivel": 4,
+"codigo_pai": "30101000",
+"folha": true
+},
+{
+"codigo": "30101034",
+"nome": "Instalações Prediais",
+"nivel": 4,
+"codigo_pai": "30101000",
+"folha": true
+},
+{
+"codigo": "30102006",
+"nome": "Estruturas",
+"nivel": 3,
+"codigo_pai": "30100003",
+"folha": false
+},
+{
+"codigo": "30102014",
+"nome": "Estruturas de Concreto",
+"nivel": 4,
+"codigo_pai": "30102006",
+"folha": true
+},
+{
+"codigo": "30102022",
+"nome": "Estruturas de Madeiras",
+"nivel": 4,
+"codigo_pai": "30102006",
+"folha": true
+},
+{
+"codigo": "30102030",
+"nome": "Estruturas Metálicas",
+"nivel": 4,
+"codigo_pai": "30102006",
+"folha": true
+},
+{
+"codigo": "30102049",
+"nome": "Mecânica das Estruturas",
+"nivel": 4,
+"codigo_pai": "30102006",
+"folha": true
+},
+{
+"codigo": "30103002",
+"nome": "Geotécnica",
+"nivel": 3,
+"codigo_pai": "30100003",
+"folha": false
+},
+{
+"codigo": "30103010",
+"nome": "Fundações e Escavações",
+"nivel": 4,
+"codigo_pai": "30103002",
+"folha": true
+},
+{
+"codigo": "30103029",
+"nome": "Mecânicas das Rochas",
+"nivel": 4,
+"codigo_pai": "30103002",
+"folha": true
+},
+{
+"codigo": "30103037",
+"nome": "Mecânicas dos Solos",
+"nivel": 4,
+"codigo_pai": "30103002",
+"folha": true
+},
+{
+"codigo": "30103045",
+"nome": "Obras de Terra e Enrocamento",
+"nivel": 4,
+"codigo_pai": "30103002",
+"folha": true
+},
+{
+"codigo": "30103053",
+"nome": "Pavimentos",
+"nivel": 4,
+"codigo_pai": "30103002",
+"folha": true
+},
+{
+"codigo": "30104009",
+"nome": "Engenharia Hidráulica",
+"nivel": 3,
+"codigo_pai": "30100003",
+"folha": false
+},
+{
+"codigo": "30104017",
+"nome": "Hidráulica",
+"nivel": 4,
+"codigo_pai": "30104009",
+"folha": true
+},
+{
+"codigo": "30104025",
+"nome": "Hidrologia",
+"nivel": 4,
+"codigo_pai": "30104009",
+"folha": true
+},
+{
+"codigo": "30105005",
+"nome": "Infra-Estrutura de Transportes",
+"nivel": 3,
+"codigo_pai": "30100003",
+"folha": false
+},
+{
+"codigo": "30105013",
+"nome": "Aeroportos; Projeto e Construção",
+"nivel": 4,
+"codigo_pai": "30105005",
+"folha": true
+},
+{
+"codigo": "30105021",
+"nome": "Ferrovias; Projetos e Construção",
+"nivel": 4,
+"codigo_pai": "30105005",
+"folha": true
+},
+{
+"codigo": "30105030",
+"nome": "Portos e Vias Navegáveis; Projeto e Construção",
+"nivel": 4,
+"codigo_pai": "30105005",
+"folha": true
+},
+{
+"codigo": "30105048",
+"nome": "Rodovias; Projeto e Construção",
+"nivel": 4,
+"codigo_pai": "30105005",
+"folha": true
+},
+{
+"codigo": "30200008",
+"nome": "Engenharia de Minas",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "30201004",
+"nome": "Pesquisa Mineral",
+"nivel": 3,
+"codigo_pai": "30200008",
+"folha": false
+},
+{
+"codigo": "30201012",
+"nome": "Caracterização do Minério",
+"nivel": 4,
+"codigo_pai": "30201004",
+"folha": true
+},
+{
+"codigo": "30201020",
+"nome": "Dimensionamento de Jazidas",
+"nivel": 4,
+"codigo_pai": "30201004",
+"folha": true
+},
+{
+"codigo": "30202000",
+"nome": "Lavra",
+"nivel": 3,
+"codigo_pai": "30200008",
+"folha": false
+},
+{
+"codigo": "30202019",
+"nome": "Lavra a Céu Aberto",
+"nivel": 4,
+"codigo_pai": "30202000",
+"folha": true
+},
+{
+"codigo": "30202027",
+"nome": "Lavra de Mina Subterrânea",
+"nivel": 4,
+"codigo_pai": "30202000",
+"folha": true
+},
+{
+"codigo": "30202035",
+"nome": "Equipamentos de Lavra",
+"nivel": 4,
+"codigo_pai": "30202000",
+"folha": true
+},
+{
+"codigo": "30203007",
+"nome": "Tratamento de Minérios",
+"nivel": 3,
+"codigo_pai": "30200008",
+"folha": false
+},
+{
+"codigo": "30203015",
+"nome": "Métodos de Concentração e Enriquecimento de Minérios",
+"nivel": 4,
+"codigo_pai": "30203007",
+"folha": true
+},
+{
+"codigo": "30203023",
+"nome": "Equipamentos de Beneficiamento de Minérios",
+"nivel": 4,
+"codigo_pai": "30203007",
+"folha": true
+},
+{
+"codigo": "30300002",
+"nome": "Engenharia de Materiais e Metalúrgica",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "30301009",
+"nome": "Instalações e Equipamentos Metalúrgicos",
+"nivel": 3,
+"codigo_pai": "30300002",
+"folha": false
+},
+{
+"codigo": "30301017",
+"nome": "Instalações Metalúrgicas",
+"nivel": 4,
+"codigo_pai": "30301009",
+"folha": true
+},
+{
+"codigo": "30301025",
+"nome": "Equipamentos Metalúrgicos",
+"nivel": 4,
+"codigo_pai": "30301009",
+"folha": true
+},
+{
+"codigo": "30302005",
+"nome": "Metalurgia Extrativa",
+"nivel": 3,
+"codigo_pai": "30300002",
+"folha": false
+},
+{
+"codigo": "30302013",
+"nome": "Aglomeração",
+"nivel": 4,
+"codigo_pai": "30302005",
+"folha": true
+},
+{
+"codigo": "30302021",
+"nome": "Eletrometalurgia",
+"nivel": 4,
+"codigo_pai": "30302005",
+"folha": true
+},
+{
+"codigo": "30302030",
+"nome": "Hidrometalurgia",
+"nivel": 4,
+"codigo_pai": "30302005",
+"folha": true
+},
+{
+"codigo": "30302048",
+"nome": "Pirometalurgia",
+"nivel": 4,
+"codigo_pai": "30302005",
+"folha": true
+},
+{
+"codigo": "30302056",
+"nome": "Tratamento de Minérios",
+"nivel": 4,
+"codigo_pai": "30302005",
+"folha": true
+},
+{
+"codigo": "30303001",
+"nome": "Metalurgia de Transformação",
+"nivel": 3,
+"codigo_pai": "30300002",
+"folha": false
+},
+{
+"codigo": "30303010",
+"nome": "Conformação Mecânica",
+"nivel": 4,
+"codigo_pai": "30303001",
+"folha": true
+},
+{
+"codigo": "30303028",
+"nome": "Fundição",
+"nivel": 4,
+"codigo_pai": "30303001",
+"folha": true
+},
+{
+"codigo": "30303036",
+"nome": "Metalurgia de Pó",
+"nivel": 4,
+"codigo_pai": "30303001",
+"folha": true
+},
+{
+"codigo": "30303044",
+"nome": "Recobrimentos",
+"nivel": 4,
+"codigo_pai": "30303001",
+"folha": true
+},
+{
+"codigo": "30303052",
+"nome": "Soldagem",
+"nivel": 4,
+"codigo_pai": "30303001",
+"folha": true
+},
+{
+"codigo": "30303060",
+"nome": "Tratamentos Térmicos, Mecânicos e Químicos",
+"nivel": 4,
+"codigo_pai": "30303001",
+"folha": true
+},
+{
+"codigo": "30303079",
+"nome": "Usinagem",
+"nivel": 4,
+"codigo_pai": "30303001",
+"folha": true
+},
+{
+"codigo": "30304008",
+"nome": "Metalurgia Física",
+"nivel": 3,
+"codigo_pai": "30300002",
+"folha": false
+},
+{
+"codigo": "30304016",
+"nome": "Estrutura dos Metais e Ligas",
+"nivel": 4,
+"codigo_pai": "30304008",
+"folha": true
+},
+{
+"codigo": "30304024",
+"nome": "Propriedades Físicas dos Metais e Ligas",
+"nivel": 4,
+"codigo_pai": "30304008",
+"folha": true
+},
+{
+"codigo": "30304032",
+"nome": "Propriedades Mecânicas dos Metais e Ligas",
+"nivel": 4,
+"codigo_pai": "30304008",
+"folha": true
+},
+{
+"codigo": "30304040",
+"nome": "Transformação de Fases",
+"nivel": 4,
+"codigo_pai": "30304008",
+"folha": true
+},
+{
+"codigo": "30304059",
+"nome": "Corrosão",
+"nivel": 4,
+"codigo_pai": "30304008",
+"folha": true
+},
+{
+"codigo": "30305004",
+"nome": "Materiais Não-Metálicos",
+"nivel": 3,
+"codigo_pai": "30300002",
+"folha": false
+},
+{
+"codigo": "30305012",
+"nome": "Extração e Transformação de Materiais",
+"nivel": 4,
+"codigo_pai": "30305004",
+"folha": true
+},
+{
+"codigo": "30305020",
+"nome": "Cerâmicos",
+"nivel": 4,
+"codigo_pai": "30305004",
+"folha": true
+},
+{
+"codigo": "30305039",
+"nome": "Materiais Conjugados Não-Metálicos",
+"nivel": 4,
+"codigo_pai": "30305004",
+"folha": true
+},
+{
+"codigo": "30305047",
+"nome": "Polímeros, Aplicações",
+"nivel": 4,
+"codigo_pai": "30305004",
+"folha": true
+},
+{
+"codigo": "30400007",
+"nome": "Engenharia Elétrica",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "30401003",
+"nome": "Materiais Elétricos",
+"nivel": 3,
+"codigo_pai": "30400007",
+"folha": false
+},
+{
+"codigo": "30401011",
+"nome": "Materiais Condutores",
+"nivel": 4,
+"codigo_pai": "30401003",
+"folha": true
+},
+{
+"codigo": "30401020",
+"nome": "Materiais e Componentes Semicondutores",
+"nivel": 4,
+"codigo_pai": "30401003",
+"folha": true
+},
+{
+"codigo": "30401038",
+"nome": "Materiais e Dispositivos Supercondutores",
+"nivel": 4,
+"codigo_pai": "30401003",
+"folha": true
+},
+{
+"codigo": "30401046",
+"nome": "Materiais Dielétricos, Piezoelétricos e Ferroelétricos",
+"nivel": 4,
+"codigo_pai": "30401003",
+"folha": true
+},
+{
+"codigo": "30401054",
+"nome": "Materiais e Componentes Eletroóticos e Magnetoóticos, Materiais Fotoelétricos",
+"nivel": 4,
+"codigo_pai": "30401003",
+"folha": true
+},
+{
+"codigo": "30401062",
+"nome": "Materiais e Dispositivos Magnéticos",
+"nivel": 4,
+"codigo_pai": "30401003",
+"folha": true
+},
+{
+"codigo": "30402000",
+"nome": "Medidas Elétricas, Magnéticas e Eletrônicas; Instrumentação",
+"nivel": 3,
+"codigo_pai": "30400007",
+"folha": false
+},
+{
+"codigo": "30402018",
+"nome": "Medidas Elétricas",
+"nivel": 4,
+"codigo_pai": "30402000",
+"folha": true
+},
+{
+"codigo": "30402026",
+"nome": "Medidas Magnéticas",
+"nivel": 4,
+"codigo_pai": "30402000",
+"folha": true
+},
+{
+"codigo": "30402034",
+"nome": "Instrumentação Eletromecânica",
+"nivel": 4,
+"codigo_pai": "30402000",
+"folha": true
+},
+{
+"codigo": "30402042",
+"nome": "Instrumentação Eletrônica",
+"nivel": 4,
+"codigo_pai": "30402000",
+"folha": true
+},
+{
+"codigo": "30402050",
+"nome": "Sistemas Eletrônicos de Medida e de Controle",
+"nivel": 4,
+"codigo_pai": "30402000",
+"folha": true
+},
+{
+"codigo": "30403006",
+"nome": "Circuitos Elétricos, Magnéticos e Eletrônicos",
+"nivel": 3,
+"codigo_pai": "30400007",
+"folha": false
+},
+{
+"codigo": "30403014",
+"nome": "Teoria Geral dos Circuitos Elétricos",
+"nivel": 4,
+"codigo_pai": "30403006",
+"folha": true
+},
+{
+"codigo": "30403022",
+"nome": "Circuitos Lineares e Não-Lineares",
+"nivel": 4,
+"codigo_pai": "30403006",
+"folha": true
+},
+{
+"codigo": "30403030",
+"nome": "Circuitos Eletrônicos",
+"nivel": 4,
+"codigo_pai": "30403006",
+"folha": true
+},
+{
+"codigo": "30403049",
+"nome": "Circuitos Magnéticos , Magnetismos e Eletromagnetismos",
+"nivel": 4,
+"codigo_pai": "30403006",
+"folha": true
+},
+{
+"codigo": "30404002",
+"nome": "Sistemas Elétricos de Potência",
+"nivel": 3,
+"codigo_pai": "30400007",
+"folha": false
+},
+{
+"codigo": "30404010",
+"nome": "Geração da Energia Elétrica",
+"nivel": 4,
+"codigo_pai": "30404002",
+"folha": true
+},
+{
+"codigo": "30404029",
+"nome": "Transmissão da Energia Elétrica, Distribuição da Energia Elétrica",
+"nivel": 4,
+"codigo_pai": "30404002",
+"folha": true
+},
+{
+"codigo": "30404037",
+"nome": "Conversão e Retificação da Energia Elétrica",
+"nivel": 4,
+"codigo_pai": "30404002",
+"folha": true
+},
+{
+"codigo": "30404045",
+"nome": "Medição, Controle, Correção e Proteção de Sistemas Elétricos de Potência",
+"nivel": 4,
+"codigo_pai": "30404002",
+"folha": true
+},
+{
+"codigo": "30404053",
+"nome": "Máquinas Elétricas e Dispositivos de Potência",
+"nivel": 4,
+"codigo_pai": "30404002",
+"folha": true
+},
+{
+"codigo": "30404061",
+"nome": "Instalações Elétricas e Industriais",
+"nivel": 4,
+"codigo_pai": "30404002",
+"folha": true
+},
+{
+"codigo": "30405009",
+"nome": "Eletrônica Industrial, Sistemas e Controles Eletrônicos",
+"nivel": 3,
+"codigo_pai": "30400007",
+"folha": false
+},
+{
+"codigo": "30405017",
+"nome": "Eletrônica Industrial",
+"nivel": 4,
+"codigo_pai": "30405009",
+"folha": true
+},
+{
+"codigo": "30405025",
+"nome": "Automação Eletrônica de Processos Elétricos e Industriais",
+"nivel": 4,
+"codigo_pai": "30405009",
+"folha": true
+},
+{
+"codigo": "30405033",
+"nome": "Controle de Processos Eletrônicos, Retroalimentação",
+"nivel": 4,
+"codigo_pai": "30405009",
+"folha": true
+},
+{
+"codigo": "30406005",
+"nome": "Telecomunicações",
+"nivel": 3,
+"codigo_pai": "30400007",
+"folha": false
+},
+{
+"codigo": "30406013",
+"nome": "Teoria Eletromagnetica, Microondas, Propagação de Ondas, Antenas",
+"nivel": 4,
+"codigo_pai": "30406005",
+"folha": true
+},
+{
+"codigo": "30406021",
+"nome": "Radionavegação e Radioastronomia",
+"nivel": 4,
+"codigo_pai": "30406005",
+"folha": true
+},
+{
+"codigo": "30406030",
+"nome": "Sistemas de Telecomunicações",
+"nivel": 4,
+"codigo_pai": "30406005",
+"folha": true
+},
+{
+"codigo": "30500001",
+"nome": "Engenharia Mecânica",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "30501008",
+"nome": "Fenômenos de Transporte",
+"nivel": 3,
+"codigo_pai": "30500001",
+"folha": false
+},
+{
+"codigo": "30501016",
+"nome": "Transferência de Calor",
+"nivel": 4,
+"codigo_pai": "30501008",
+"folha": true
+},
+{
+"codigo": "30501024",
+"nome": "Mecânica dos Fluídos",
+"nivel": 4,
+"codigo_pai": "30501008",
+"folha": true
+},
+{
+"codigo": "30501032",
+"nome": "Dinâmica dos Gases",
+"nivel": 4,
+"codigo_pai": "30501008",
+"folha": true
+},
+{
+"codigo": "30501040",
+"nome": "Princípios Variacionais e Métodos Numéricos",
+"nivel": 4,
+"codigo_pai": "30501008",
+"folha": true
+},
+{
+"codigo": "30502004",
+"nome": "Engenharia Térmica",
+"nivel": 3,
+"codigo_pai": "30500001",
+"folha": false
+},
+{
+"codigo": "30502012",
+"nome": "Termodinâmica",
+"nivel": 4,
+"codigo_pai": "30502004",
+"folha": true
+},
+{
+"codigo": "30502020",
+"nome": "Controle Ambiental",
+"nivel": 4,
+"codigo_pai": "30502004",
+"folha": true
+},
+{
+"codigo": "30502039",
+"nome": "Aproveitamento da Energia",
+"nivel": 4,
+"codigo_pai": "30502004",
+"folha": true
+},
+{
+"codigo": "30503000",
+"nome": "Mecânica dos Sólidos",
+"nivel": 3,
+"codigo_pai": "30500001",
+"folha": false
+},
+{
+"codigo": "30503019",
+"nome": "Mecânica dos Corpos Sólidos, Elásticos e Plásticos",
+"nivel": 4,
+"codigo_pai": "30503000",
+"folha": true
+},
+{
+"codigo": "30503027",
+"nome": "Dinâmica dos Corpos Rígidos, Elásticos e Plásticos",
+"nivel": 4,
+"codigo_pai": "30503000",
+"folha": true
+},
+{
+"codigo": "30503035",
+"nome": "Análise de Tensões",
+"nivel": 4,
+"codigo_pai": "30503000",
+"folha": true
+},
+{
+"codigo": "30503043",
+"nome": "Termoelasticidade",
+"nivel": 4,
+"codigo_pai": "30503000",
+"folha": true
+},
+{
+"codigo": "30504007",
+"nome": "Projetos de Máquinas",
+"nivel": 3,
+"codigo_pai": "30500001",
+"folha": false
+},
+{
+"codigo": "30504015",
+"nome": "Teoria dos Mecanismos",
+"nivel": 4,
+"codigo_pai": "30504007",
+"folha": true
+},
+{
+"codigo": "30504023",
+"nome": "Estática e Dinâmica Aplicada",
+"nivel": 4,
+"codigo_pai": "30504007",
+"folha": true
+},
+{
+"codigo": "30504031",
+"nome": "Elementos de Máquinas",
+"nivel": 4,
+"codigo_pai": "30504007",
+"folha": true
+},
+{
+"codigo": "30504040",
+"nome": "Fundamentos Gerais de Projetos das Máquinas",
+"nivel": 4,
+"codigo_pai": "30504007",
+"folha": true
+},
+{
+"codigo": "30504058",
+"nome": "Máquinas, Motores e Equipamentos",
+"nivel": 4,
+"codigo_pai": "30504007",
+"folha": true
+},
+{
+"codigo": "30504066",
+"nome": "Métodos de Síntese e Otimização Aplicados ao Projeto Mecânico",
+"nivel": 4,
+"codigo_pai": "30504007",
+"folha": true
+},
+{
+"codigo": "30504074",
+"nome": "Controle de Sistemas Mecânicos",
+"nivel": 4,
+"codigo_pai": "30504007",
+"folha": true
+},
+{
+"codigo": "30504082",
+"nome": "Aproveitamento de Energia",
+"nivel": 4,
+"codigo_pai": "30504007",
+"folha": true
+},
+{
+"codigo": "30505003",
+"nome": "Processos de Fabricação",
+"nivel": 3,
+"codigo_pai": "30500001",
+"folha": false
+},
+{
+"codigo": "30505011",
+"nome": "Matrizes e Ferramentas",
+"nivel": 4,
+"codigo_pai": "30505003",
+"folha": true
+},
+{
+"codigo": "30505020",
+"nome": "Maquinas de Usinagem e Conformação",
+"nivel": 4,
+"codigo_pai": "30505003",
+"folha": true
+},
+{
+"codigo": "30505038",
+"nome": "Controle Numérico",
+"nivel": 4,
+"codigo_pai": "30505003",
+"folha": true
+},
+{
+"codigo": "30505046",
+"nome": "Robotização",
+"nivel": 4,
+"codigo_pai": "30505003",
+"folha": true
+},
+{
+"codigo": "30505054",
+"nome": "Processos de Fabricação, Seleção Econômica",
+"nivel": 4,
+"codigo_pai": "30505003",
+"folha": true
+},
+{
+"codigo": "30600006",
+"nome": "Engenharia Química",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "30604001",
+"nome": "Engenharia de Reações Químicas e Catálise",
+"nivel": 3,
+"codigo_pai": "30600006",
+"folha": true
+},
+{
+"codigo": "30605008",
+"nome": "Engenharia de Separações e Termodinâmica",
+"nivel": 3,
+"codigo_pai": "30600006",
+"folha": true
+},
+{
+"codigo": "30606004",
+"nome": "Fenômenos de Transporte, Materiais e Particulados",
+"nivel": 3,
+"codigo_pai": "30600006",
+"folha": true
+},
+{
+"codigo": "30607000",
+"nome": "Modelagem, Simulação, Síntese, Otimização e Controle de Processos",
+"nivel": 3,
+"codigo_pai": "30600006",
+"folha": true
+},
+{
+"codigo": "30608007",
+"nome": "Processos Ambientais e Tecnologias Limpas",
+"nivel": 3,
+"codigo_pai": "30600006",
+"folha": true
+},
+{
+"codigo": "30609003",
+"nome": "Processos Biotecnológicos e Alimentos",
+"nivel": 3,
+"codigo_pai": "30600006",
+"folha": true
+},
+{
+"codigo": "30700000",
+"nome": "Engenharia Sanitária",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "30701007",
+"nome": "Recursos Hídricos",
+"nivel": 3,
+"codigo_pai": "30700000",
+"folha": false
+},
+{
+"codigo": "30701015",
+"nome": "Planejamento Integrado dos Recursos Hídricos",
+"nivel": 4,
+"codigo_pai": "30701007",
+"folha": true
+},
+{
+"codigo": "30701023",
+"nome": "Tecnologia e Problemas Sanitários de Irrigação",
+"nivel": 4,
+"codigo_pai": "30701007",
+"folha": true
+},
+{
+"codigo": "30701031",
+"nome": "Águas Subterráneas e Poços Profundos",
+"nivel": 4,
+"codigo_pai": "30701007",
+"folha": true
+},
+{
+"codigo": "30701040",
+"nome": "Controle de Enchentes e de Barragens",
+"nivel": 4,
+"codigo_pai": "30701007",
+"folha": true
+},
+{
+"codigo": "30701058",
+"nome": "Sedimentologia",
+"nivel": 4,
+"codigo_pai": "30701007",
+"folha": true
+},
+{
+"codigo": "30702003",
+"nome": "Tratamento de Águas de Abastecimento e Residuárias",
+"nivel": 3,
+"codigo_pai": "30700000",
+"folha": false
+},
+{
+"codigo": "30702011",
+"nome": "Química Sanitária",
+"nivel": 4,
+"codigo_pai": "30702003",
+"folha": true
+},
+{
+"codigo": "30702020",
+"nome": "Processos Simplificados de Tratamento de Águas",
+"nivel": 4,
+"codigo_pai": "30702003",
+"folha": true
+},
+{
+"codigo": "30702038",
+"nome": "Técnicas Convencionais de Tratamento de Águas",
+"nivel": 4,
+"codigo_pai": "30702003",
+"folha": true
+},
+{
+"codigo": "30702046",
+"nome": "Técnicas Avançadas de Tratamento de Águas",
+"nivel": 4,
+"codigo_pai": "30702003",
+"folha": true
+},
+{
+"codigo": "30702054",
+"nome": "Estudos e Caracterização de Efluentes Industriais",
+"nivel": 4,
+"codigo_pai": "30702003",
+"folha": true
+},
+{
+"codigo": "30702062",
+"nome": "Layout de Processos Industriais",
+"nivel": 4,
+"codigo_pai": "30702003",
+"folha": true
+},
+{
+"codigo": "30702070",
+"nome": "Resíduos Radioativos",
+"nivel": 4,
+"codigo_pai": "30702003",
+"folha": true
+},
+{
+"codigo": "30703000",
+"nome": "Saneamento Básico",
+"nivel": 3,
+"codigo_pai": "30700000",
+"folha": false
+},
+{
+"codigo": "30703018",
+"nome": "Técnicas de Abastecimento da Água",
+"nivel": 4,
+"codigo_pai": "30703000",
+"folha": true
+},
+{
+"codigo": "30703026",
+"nome": "Drenagem de Águas Residuárias",
+"nivel": 4,
+"codigo_pai": "30703000",
+"folha": true
+},
+{
+"codigo": "30703034",
+"nome": "Drenagem Urbana de Águas Pluviais",
+"nivel": 4,
+"codigo_pai": "30703000",
+"folha": true
+},
+{
+"codigo": "30703042",
+"nome": "Resíduos Sólidos, Domésticos e Industriais",
+"nivel": 4,
+"codigo_pai": "30703000",
+"folha": true
+},
+{
+"codigo": "30703050",
+"nome": "Limpeza Pública",
+"nivel": 4,
+"codigo_pai": "30703000",
+"folha": true
+},
+{
+"codigo": "30703069",
+"nome": "Instalações Hidráulico-Sanitárias",
+"nivel": 4,
+"codigo_pai": "30703000",
+"folha": true
+},
+{
+"codigo": "30704006",
+"nome": "Saneamento Ambiental",
+"nivel": 3,
+"codigo_pai": "30700000",
+"folha": false
+},
+{
+"codigo": "30704014",
+"nome": "Ecologia Aplicada a Engenharia Sanitária",
+"nivel": 4,
+"codigo_pai": "30704006",
+"folha": true
+},
+{
+"codigo": "30704022",
+"nome": "Microbiologia Aplicada e Engenharia Sanitária",
+"nivel": 4,
+"codigo_pai": "30704006",
+"folha": true
+},
+{
+"codigo": "30704030",
+"nome": "Parasitologia Aplicada a Engenharia Sanitária",
+"nivel": 4,
+"codigo_pai": "30704006",
+"folha": true
+},
+{
+"codigo": "30704049",
+"nome": "Qualidade do Ar, das Águas e do Solo",
+"nivel": 4,
+"codigo_pai": "30704006",
+"folha": true
+},
+{
+"codigo": "30704057",
+"nome": "Controle da Poluição",
+"nivel": 4,
+"codigo_pai": "30704006",
+"folha": true
+},
+{
+"codigo": "30704065",
+"nome": "Legislação Ambiental",
+"nivel": 4,
+"codigo_pai": "30704006",
+"folha": true
+},
+{
+"codigo": "30800005",
+"nome": "Engenharia de Produção",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "30801001",
+"nome": "Gerência de Produção",
+"nivel": 3,
+"codigo_pai": "30800005",
+"folha": false
+},
+{
+"codigo": "30801010",
+"nome": "Planejamento de Instalações Industriais",
+"nivel": 4,
+"codigo_pai": "30801001",
+"folha": true
+},
+{
+"codigo": "30801028",
+"nome": "Planejamento, Projeto e Controle de Sistemas de Produção",
+"nivel": 4,
+"codigo_pai": "30801001",
+"folha": true
+},
+{
+"codigo": "30801036",
+"nome": "Higiene e Segurança do Trabalho",
+"nivel": 4,
+"codigo_pai": "30801001",
+"folha": true
+},
+{
+"codigo": "30801044",
+"nome": "Suprimentos",
+"nivel": 4,
+"codigo_pai": "30801001",
+"folha": true
+},
+{
+"codigo": "30801052",
+"nome": "Garantia de Controle de Qualidade",
+"nivel": 4,
+"codigo_pai": "30801001",
+"folha": true
+},
+{
+"codigo": "30802008",
+"nome": "Pesquisa Operacional",
+"nivel": 3,
+"codigo_pai": "30800005",
+"folha": false
+},
+{
+"codigo": "30802016",
+"nome": "Processos Estocásticos e Teoria das Filas",
+"nivel": 4,
+"codigo_pai": "30802008",
+"folha": true
+},
+{
+"codigo": "30802024",
+"nome": "Programação Linear, Não-Linear, Mista e Dinâmica",
+"nivel": 4,
+"codigo_pai": "30802008",
+"folha": true
+},
+{
+"codigo": "30802032",
+"nome": "Séries Temporais",
+"nivel": 4,
+"codigo_pai": "30802008",
+"folha": true
+},
+{
+"codigo": "30802040",
+"nome": "Teoria dos Grafos",
+"nivel": 4,
+"codigo_pai": "30802008",
+"folha": true
+},
+{
+"codigo": "30802059",
+"nome": "Teoria dos Jogos",
+"nivel": 4,
+"codigo_pai": "30802008",
+"folha": true
+},
+{
+"codigo": "30803004",
+"nome": "Engenharia do Produto",
+"nivel": 3,
+"codigo_pai": "30800005",
+"folha": false
+},
+{
+"codigo": "30803012",
+"nome": "Ergonomia",
+"nivel": 4,
+"codigo_pai": "30803004",
+"folha": true
+},
+{
+"codigo": "30803020",
+"nome": "Metodologia de Projeto do Produto",
+"nivel": 4,
+"codigo_pai": "30803004",
+"folha": true
+},
+{
+"codigo": "30803039",
+"nome": "Processos de Trabalho",
+"nivel": 4,
+"codigo_pai": "30803004",
+"folha": true
+},
+{
+"codigo": "30803047",
+"nome": "Gerência do Projeto e do Produto",
+"nivel": 4,
+"codigo_pai": "30803004",
+"folha": true
+},
+{
+"codigo": "30803055",
+"nome": "Desenvolvimento de Produto",
+"nivel": 4,
+"codigo_pai": "30803004",
+"folha": true
+},
+{
+"codigo": "30804000",
+"nome": "Engenharia Econômica",
+"nivel": 3,
+"codigo_pai": "30800005",
+"folha": false
+},
+{
+"codigo": "30804019",
+"nome": "Estudo de Mercado",
+"nivel": 4,
+"codigo_pai": "30804000",
+"folha": true
+},
+{
+"codigo": "30804027",
+"nome": "Localização Industrial",
+"nivel": 4,
+"codigo_pai": "30804000",
+"folha": true
+},
+{
+"codigo": "30804035",
+"nome": "Análise de Custos",
+"nivel": 4,
+"codigo_pai": "30804000",
+"folha": true
+},
+{
+"codigo": "30804043",
+"nome": "Economia de Tecnologia",
+"nivel": 4,
+"codigo_pai": "30804000",
+"folha": true
+},
+{
+"codigo": "30804051",
+"nome": "Vida Econômica dos Equipamentos",
+"nivel": 4,
+"codigo_pai": "30804000",
+"folha": true
+},
+{
+"codigo": "30804060",
+"nome": "Avaliação de Projetos",
+"nivel": 4,
+"codigo_pai": "30804000",
+"folha": true
+},
+{
+"codigo": "30900000",
+"nome": "Engenharia Nuclear",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "30901006",
+"nome": "Aplicações de Radioisótopos",
+"nivel": 3,
+"codigo_pai": "30900000",
+"folha": false
+},
+{
+"codigo": "30901014",
+"nome": "Produção de Radioisótopos",
+"nivel": 4,
+"codigo_pai": "30901006",
+"folha": true
+},
+{
+"codigo": "30901022",
+"nome": "Aplicações Industriais de Radioisótopos",
+"nivel": 4,
+"codigo_pai": "30901006",
+"folha": true
+},
+{
+"codigo": "30901030",
+"nome": "Instrumentação para Medida e Controle de Radiação",
+"nivel": 4,
+"codigo_pai": "30901006",
+"folha": true
+},
+{
+"codigo": "30902002",
+"nome": "Fusão Controlada",
+"nivel": 3,
+"codigo_pai": "30900000",
+"folha": false
+},
+{
+"codigo": "30902010",
+"nome": "Processos Industriais da Fusão Controlada",
+"nivel": 4,
+"codigo_pai": "30902002",
+"folha": true
+},
+{
+"codigo": "30902029",
+"nome": "Problemas Tecnológicos da Fusão Controlada",
+"nivel": 4,
+"codigo_pai": "30902002",
+"folha": true
+},
+{
+"codigo": "30903009",
+"nome": "Combustível Nuclear",
+"nivel": 3,
+"codigo_pai": "30900000",
+"folha": false
+},
+{
+"codigo": "30903017",
+"nome": "Extração de Combustível Nuclear",
+"nivel": 4,
+"codigo_pai": "30903009",
+"folha": true
+},
+{
+"codigo": "30903025",
+"nome": "Conversão, Enriquecimento e Fabricação de Combustível Nuclear",
+"nivel": 4,
+"codigo_pai": "30903009",
+"folha": true
+},
+{
+"codigo": "30903033",
+"nome": "Reprocessamento de Combustível Nuclear",
+"nivel": 4,
+"codigo_pai": "30903009",
+"folha": true
+},
+{
+"codigo": "30903041",
+"nome": "Rejeitos de Combustível Nuclear",
+"nivel": 4,
+"codigo_pai": "30903009",
+"folha": true
+},
+{
+"codigo": "30904005",
+"nome": "Tecnologia dos Reatores",
+"nivel": 3,
+"codigo_pai": "30900000",
+"folha": false
+},
+{
+"codigo": "30904013",
+"nome": "Núcleo do Reator",
+"nivel": 4,
+"codigo_pai": "30904005",
+"folha": true
+},
+{
+"codigo": "30904021",
+"nome": "Materiais Nucleares e Blindagem de Reatores",
+"nivel": 4,
+"codigo_pai": "30904005",
+"folha": true
+},
+{
+"codigo": "30904030",
+"nome": "Transferência de Calor em Reatores",
+"nivel": 4,
+"codigo_pai": "30904005",
+"folha": true
+},
+{
+"codigo": "30904048",
+"nome": "Geração e Integração com Sistemas Elétricos em Reatores",
+"nivel": 4,
+"codigo_pai": "30904005",
+"folha": true
+},
+{
+"codigo": "30904056",
+"nome": "Instrumentação para Operação e Controle de Reatores",
+"nivel": 4,
+"codigo_pai": "30904005",
+"folha": true
+},
+{
+"codigo": "30904064",
+"nome": "Segurança, Localização e Licenciamento de Reatores",
+"nivel": 4,
+"codigo_pai": "30904005",
+"folha": true
+},
+{
+"codigo": "30904072",
+"nome": "Aspectos Econômicos de Reatores",
+"nivel": 4,
+"codigo_pai": "30904005",
+"folha": true
+},
+{
+"codigo": "31000002",
+"nome": "Engenharia de Transportes",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "31001009",
+"nome": "Planejamento de Transportes",
+"nivel": 3,
+"codigo_pai": "31000002",
+"folha": false
+},
+{
+"codigo": "31001017",
+"nome": "Planejamento e Organização do Sistema de Transporte",
+"nivel": 4,
+"codigo_pai": "31001009",
+"folha": true
+},
+{
+"codigo": "31001025",
+"nome": "Economia dos Transportes",
+"nivel": 4,
+"codigo_pai": "31001009",
+"folha": true
+},
+{
+"codigo": "31002005",
+"nome": "Veículos e Equipamentos de Controle",
+"nivel": 3,
+"codigo_pai": "31000002",
+"folha": false
+},
+{
+"codigo": "31002013",
+"nome": "Vias de Transporte",
+"nivel": 4,
+"codigo_pai": "31002005",
+"folha": true
+},
+{
+"codigo": "31002021",
+"nome": "Veículos de Transportes",
+"nivel": 4,
+"codigo_pai": "31002005",
+"folha": true
+},
+{
+"codigo": "31002030",
+"nome": "Estação de Transporte",
+"nivel": 4,
+"codigo_pai": "31002005",
+"folha": true
+},
+{
+"codigo": "31002048",
+"nome": "Equipamentos Auxiliares e Controles",
+"nivel": 4,
+"codigo_pai": "31002005",
+"folha": true
+},
+{
+"codigo": "31003001",
+"nome": "Operações de Transportes",
+"nivel": 3,
+"codigo_pai": "31000002",
+"folha": false
+},
+{
+"codigo": "31003010",
+"nome": "Engenharia de Tráfego",
+"nivel": 4,
+"codigo_pai": "31003001",
+"folha": true
+},
+{
+"codigo": "31003028",
+"nome": "Capacidade de Vias de Transporte",
+"nivel": 4,
+"codigo_pai": "31003001",
+"folha": true
+},
+{
+"codigo": "31003036",
+"nome": "Operação de Sistemas de Transporte",
+"nivel": 4,
+"codigo_pai": "31003001",
+"folha": true
+},
+{
+"codigo": "31100007",
+"nome": "Engenharia Naval e Oceânica",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "31101003",
+"nome": "Hidrodinâmica de Navios e Sistemas Oceânicos",
+"nivel": 3,
+"codigo_pai": "31100007",
+"folha": false
+},
+{
+"codigo": "31101011",
+"nome": "Resistência Hidrodinâmica",
+"nivel": 4,
+"codigo_pai": "31101003",
+"folha": true
+},
+{
+"codigo": "31101020",
+"nome": "Propulsão de Navios",
+"nivel": 4,
+"codigo_pai": "31101003",
+"folha": true
+},
+{
+"codigo": "31102000",
+"nome": "Estruturas Navais e Oceânicas",
+"nivel": 3,
+"codigo_pai": "31100007",
+"folha": false
+},
+{
+"codigo": "31102018",
+"nome": "Análise Teórica e Experimental de Estrutura",
+"nivel": 4,
+"codigo_pai": "31102000",
+"folha": true
+},
+{
+"codigo": "31102026",
+"nome": "Dinâmica Estrutural Naval e Oceânica",
+"nivel": 4,
+"codigo_pai": "31102000",
+"folha": true
+},
+{
+"codigo": "31102034",
+"nome": "Síntese Estrutural Naval e Oceânica",
+"nivel": 4,
+"codigo_pai": "31102000",
+"folha": true
+},
+{
+"codigo": "31103006",
+"nome": "Máquinas Marítimas",
+"nivel": 3,
+"codigo_pai": "31100007",
+"folha": false
+},
+{
+"codigo": "31103014",
+"nome": "Análise de Sistemas Propulsores",
+"nivel": 4,
+"codigo_pai": "31103006",
+"folha": true
+},
+{
+"codigo": "31103022",
+"nome": "Controle e Automação de Sistemas Propulsores",
+"nivel": 4,
+"codigo_pai": "31103006",
+"folha": true
+},
+{
+"codigo": "31103030",
+"nome": "Equipamentos Auxiliares do Sistema Propulsivo",
+"nivel": 4,
+"codigo_pai": "31103006",
+"folha": true
+},
+{
+"codigo": "31103049",
+"nome": "Motor de Propulsão",
+"nivel": 4,
+"codigo_pai": "31103006",
+"folha": true
+},
+{
+"codigo": "31104002",
+"nome": "Projeto de Navios e de Sistemas Oceânicos",
+"nivel": 3,
+"codigo_pai": "31100007",
+"folha": false
+},
+{
+"codigo": "31104010",
+"nome": "Projetos de Navios",
+"nivel": 4,
+"codigo_pai": "31104002",
+"folha": true
+},
+{
+"codigo": "31104029",
+"nome": "Projetos de Sistemas Oceânicos Fixos e Semi-Fixos",
+"nivel": 4,
+"codigo_pai": "31104002",
+"folha": true
+},
+{
+"codigo": "31104037",
+"nome": "Projetos de Embarcações Não-Convencionais",
+"nivel": 4,
+"codigo_pai": "31104002",
+"folha": true
+},
+{
+"codigo": "31105009",
+"nome": "Tecnologia de Construção Naval e de Sistemas Oceânicos",
+"nivel": 3,
+"codigo_pai": "31100007",
+"folha": false
+},
+{
+"codigo": "31105017",
+"nome": "Métodos de Fabricação de Navios e Sistemas Oceânicos",
+"nivel": 4,
+"codigo_pai": "31105009",
+"folha": true
+},
+{
+"codigo": "31105025",
+"nome": "Soldagem de Estruturas Navais e Oceânicos",
+"nivel": 4,
+"codigo_pai": "31105009",
+"folha": true
+},
+{
+"codigo": "31105033",
+"nome": "Custos de Construção Naval",
+"nivel": 4,
+"codigo_pai": "31105009",
+"folha": true
+},
+{
+"codigo": "31105041",
+"nome": "Normatização e Certificação de Qualidade de Navios",
+"nivel": 4,
+"codigo_pai": "31105009",
+"folha": true
+},
+{
+"codigo": "31200001",
+"nome": "Engenharia Aeroespacial",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "31201008",
+"nome": "Aerodinâmica",
+"nivel": 3,
+"codigo_pai": "31200001",
+"folha": false
+},
+{
+"codigo": "31201016",
+"nome": "Aerodinâmica de Aeronaves Espaciais",
+"nivel": 4,
+"codigo_pai": "31201008",
+"folha": true
+},
+{
+"codigo": "31201024",
+"nome": "Aerodinâmica dos Processos Geofísicos e Interplanetários",
+"nivel": 4,
+"codigo_pai": "31201008",
+"folha": true
+},
+{
+"codigo": "31202004",
+"nome": "Dinâmica de Voo",
+"nivel": 3,
+"codigo_pai": "31200001",
+"folha": false
+},
+{
+"codigo": "31202012",
+"nome": "Trajetórias e Órbitas",
+"nivel": 4,
+"codigo_pai": "31202004",
+"folha": true
+},
+{
+"codigo": "31202020",
+"nome": "Estabilidade e Controle",
+"nivel": 4,
+"codigo_pai": "31202004",
+"folha": true
+},
+{
+"codigo": "31203000",
+"nome": "Estruturas Aeroespaciais",
+"nivel": 3,
+"codigo_pai": "31200001",
+"folha": false
+},
+{
+"codigo": "31203019",
+"nome": "Aeroelasticicidade",
+"nivel": 4,
+"codigo_pai": "31203000",
+"folha": true
+},
+{
+"codigo": "31203027",
+"nome": "Fadiga",
+"nivel": 4,
+"codigo_pai": "31203000",
+"folha": true
+},
+{
+"codigo": "31203035",
+"nome": "Projeto de Estruturas Aeroespaciais",
+"nivel": 4,
+"codigo_pai": "31203000",
+"folha": true
+},
+{
+"codigo": "31204007",
+"nome": "Materiais e Processos para Engenharia Aeronáutica e Aeroespacial",
+"nivel": 3,
+"codigo_pai": "31200001",
+"folha": true
+},
+{
+"codigo": "31205003",
+"nome": "Propulsão Aeroespacial",
+"nivel": 3,
+"codigo_pai": "31200001",
+"folha": false
+},
+{
+"codigo": "31205011",
+"nome": "Combustão e Escoamento com Reações Químicas",
+"nivel": 4,
+"codigo_pai": "31205003",
+"folha": true
+},
+{
+"codigo": "31205020",
+"nome": "Propulsão de Foguetes",
+"nivel": 4,
+"codigo_pai": "31205003",
+"folha": true
+},
+{
+"codigo": "31205038",
+"nome": "Máquinas de Fluxo",
+"nivel": 4,
+"codigo_pai": "31205003",
+"folha": true
+},
+{
+"codigo": "31205046",
+"nome": "Motores Alternativos",
+"nivel": 4,
+"codigo_pai": "31205003",
+"folha": true
+},
+{
+"codigo": "31206000",
+"nome": "Sistemas Aeroespaciais",
+"nivel": 3,
+"codigo_pai": "31200001",
+"folha": false
+},
+{
+"codigo": "31206018",
+"nome": "Aviões",
+"nivel": 4,
+"codigo_pai": "31206000",
+"folha": true
+},
+{
+"codigo": "31206026",
+"nome": "Foguetes",
+"nivel": 4,
+"codigo_pai": "31206000",
+"folha": true
+},
+{
+"codigo": "31206034",
+"nome": "Helicópteros",
+"nivel": 4,
+"codigo_pai": "31206000",
+"folha": true
+},
+{
+"codigo": "31206042",
+"nome": "Hovercraft",
+"nivel": 4,
+"codigo_pai": "31206000",
+"folha": true
+},
+{
+"codigo": "31206050",
+"nome": "Satélites e Outros Dispositivos Aeroespaciais",
+"nivel": 4,
+"codigo_pai": "31206000",
+"folha": true
+},
+{
+"codigo": "31206069",
+"nome": "Normatização e Certificação de Qualidade de Aeronaves e Componentes",
+"nivel": 4,
+"codigo_pai": "31206000",
+"folha": true
+},
+{
+"codigo": "31206077",
+"nome": "Manutenção de Sistemas Aeroespaciais",
+"nivel": 4,
+"codigo_pai": "31206000",
+"folha": true
+},
+{
+"codigo": "31300006",
+"nome": "Engenharia Biomédica",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "31301002",
+"nome": "Bioengenharia",
+"nivel": 3,
+"codigo_pai": "31300006",
+"folha": false
+},
+{
+"codigo": "31301010",
+"nome": "Processamento de Sinais Biológicos",
+"nivel": 4,
+"codigo_pai": "31301002",
+"folha": true
+},
+{
+"codigo": "31301029",
+"nome": "Modelagem de Fenômenos Biológicos",
+"nivel": 4,
+"codigo_pai": "31301002",
+"folha": true
+},
+{
+"codigo": "31301037",
+"nome": "Modelagem de Sistemas Biológicos",
+"nivel": 4,
+"codigo_pai": "31301002",
+"folha": true
+},
+{
+"codigo": "31302009",
+"nome": "Engenharia Médica",
+"nivel": 3,
+"codigo_pai": "31300006",
+"folha": false
+},
+{
+"codigo": "31302017",
+"nome": "Biomateriais e Materiais Biocompatíveis",
+"nivel": 4,
+"codigo_pai": "31302009",
+"folha": true
+},
+{
+"codigo": "31302025",
+"nome": "Transdutores para Aplicações Biomédicas",
+"nivel": 4,
+"codigo_pai": "31302009",
+"folha": true
+},
+{
+"codigo": "31302033",
+"nome": "Instrumentação Odontológica e Médico-Hospitalar",
+"nivel": 4,
+"codigo_pai": "31302009",
+"folha": true
+},
+{
+"codigo": "31302041",
+"nome": "Tecnologia de Próteses",
+"nivel": 4,
+"codigo_pai": "31302009",
+"folha": true
+},
+{
+"codigo": "31400000",
+"nome": "Engenharia de Energia",
+"nivel": 2,
+"codigo_pai": "30000009",
+"folha": false
+},
+{
+"codigo": "31401007",
+"nome": "Planejamento Energético",
+"nivel": 3,
+"codigo_pai": "31400000",
+"folha": false
+},
+{
+"codigo": "31401015",
+"nome": "Sistemas Energéticos",
+"nivel": 4,
+"codigo_pai": "31401007",
+"folha": true
+},
+{
+"codigo": "31401023",
+"nome": "Política Energética Regional e Nacional",
+"nivel": 4,
+"codigo_pai": "31401007",
+"folha": true
+},
+{
+"codigo": "31401031",
+"nome": "Uso Eficiente de Energia",
+"nivel": 4,
+"codigo_pai": "31401007",
+"folha": true
+},
+{
+"codigo": "31401040",
+"nome": "Análise de Impactos Produzidos por Sistemas Energéticos",
+"nivel": 4,
+"codigo_pai": "31401007",
+"folha": true
+},
+{
+"codigo": "31402003",
+"nome": "Fontes Renováveis de Energia",
+"nivel": 3,
+"codigo_pai": "31400000",
+"folha": false
+},
+{
+"codigo": "31402011",
+"nome": "Energia Solar Térmica",
+"nivel": 4,
+"codigo_pai": "31402003",
+"folha": true
+},
+{
+"codigo": "31402020",
+"nome": "Energia Solar Fotovoltáica",
+"nivel": 4,
+"codigo_pai": "31402003",
+"folha": true
+},
+{
+"codigo": "31402038",
+"nome": "Energia Eólica",
+"nivel": 4,
+"codigo_pai": "31402003",
+"folha": true
+},
+{
+"codigo": "31402046",
+"nome": "Micro-centrais Hidrelétricas",
+"nivel": 4,
+"codigo_pai": "31402003",
+"folha": true
+},
+{
+"codigo": "31402054",
+"nome": "Energia das Ondas e Marés",
+"nivel": 4,
+"codigo_pai": "31402003",
+"folha": true
+},
+{
+"codigo": "31402062",
+"nome": "Energia de Biomassa",
+"nivel": 4,
+"codigo_pai": "31402003",
+"folha": true
+},
+{
+"codigo": "31402070",
+"nome": "Sistemas Híbridos e Sistemas Não-convencionais de Armazenagem de Energia",
+"nivel": 4,
+"codigo_pai": "31402003",
+"folha": true
+},
+{
+"codigo": "40000001",
+"nome": "Ciências da Saúde",
+"nivel": 1,
+"codigo_pai": null,
+"folha": false
+},
+{
+"codigo": "40100006",
+"nome": "Medicina",
+"nivel": 2,
+"codigo_pai": "40000001",
+"folha": false
+},
+{
+"codigo": "40101002",
+"nome": "Clínica Médica",
+"nivel": 3,
+"codigo_pai": "40100006",
+"folha": false
+},
+{
+"codigo": "40101010",
+"nome": "Angiologia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101029",
+"nome": "Dermatologia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101037",
+"nome": "Alergologia e Imunologia Clínica",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101045",
+"nome": "Cancerologia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101053",
+"nome": "Hematologia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101061",
+"nome": "Endocrinologia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101070",
+"nome": "Neurologia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101088",
+"nome": "Pediatria",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101096",
+"nome": "Doenças Infecciosas e Parasitárias",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101100",
+"nome": "Cardiologia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101118",
+"nome": "Gastroenterologia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101126",
+"nome": "Pneumologia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101134",
+"nome": "Nefrologia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101142",
+"nome": "Reumatologia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101150",
+"nome": "Ginecologia e Obstetrícia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101169",
+"nome": "Fisiatria",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101177",
+"nome": "Oftalmologia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40101186",
+"nome": "Ortopedia",
+"nivel": 4,
+"codigo_pai": "40101002",
+"folha": true
+},
+{
+"codigo": "40102009",
+"nome": "Cirurgia",
+"nivel": 3,
+"codigo_pai": "40100006",
+"folha": false
+},
+{
+"codigo": "40102017",
+"nome": "Cirurgia Plástica e Restauradora",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102025",
+"nome": "Cirurgia Otorrinolaringológica",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102033",
+"nome": "Cirurgia Oftalmológica",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102041",
+"nome": "Cirurgia Cardiovascular",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102050",
+"nome": "Cirurgia Toráxica",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102068",
+"nome": "Cirurgia Gastroenterologia",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102076",
+"nome": "Cirurgia Pediátrica",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102084",
+"nome": "Neurocirurgia",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102092",
+"nome": "Cirurgia Urológica",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102106",
+"nome": "Cirurgia Proctológica",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102114",
+"nome": "Cirurgia Ortopédica",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102122",
+"nome": "Cirurgia Traumatológica",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102130",
+"nome": "Anestesiologia",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40102149",
+"nome": "Cirurgia Experimental",
+"nivel": 4,
+"codigo_pai": "40102009",
+"folha": true
+},
+{
+"codigo": "40103005",
+"nome": "Saúde Materno-Infantil",
+"nivel": 3,
+"codigo_pai": "40100006",
+"folha": true
+},
+{
+"codigo": "40104001",
+"nome": "Psiquiatria",
+"nivel": 3,
+"codigo_pai": "40100006",
+"folha": true
+},
+{
+"codigo": "40105008",
+"nome": "Anatomia Patológica e Patologia Clínica",
+"nivel": 3,
+"codigo_pai": "40100006",
+"folha": true
+},
+{
+"codigo": "40106004",
+"nome": "Radiologia Médica",
+"nivel": 3,
+"codigo_pai": "40100006",
+"folha": true
+},
+{
+"codigo": "40107000",
+"nome": "Medicina Legal e Deontologia",
+"nivel": 3,
+"codigo_pai": "40100006",
+"folha": true
+},
+{
+"codigo": "40200000",
+"nome": "Odontologia",
+"nivel": 2,
+"codigo_pai": "40000001",
+"folha": false
+},
+{
+"codigo": "40201007",
+"nome": "Clínica Odontológica",
+"nivel": 3,
+"codigo_pai": "40200000",
+"folha": true
+},
+{
+"codigo": "40202003",
+"nome": "Cirurgia Buco-Maxilo-Facial",
+"nivel": 3,
+"codigo_pai": "40200000",
+"folha": true
+},
+{
+"codigo": "40203000",
+"nome": "Ortodontia",
+"nivel": 3,
+"codigo_pai": "40200000",
+"folha": true
+},
+{
+"codigo": "40204006",
+"nome": "Odontopediatria",
+"nivel": 3,
+"codigo_pai": "40200000",
+"folha": true
+},
+{
+"codigo": "40205002",
+"nome": "Periodontia",
+"nivel": 3,
+"codigo_pai": "40200000",
+"folha": true
+},
+{
+"codigo": "40206009",
+"nome": "Endodontia",
+"nivel": 3,
+"codigo_pai": "40200000",
+"folha": true
+},
+{
+"codigo": "40207005",
+"nome": "Radiologia Odontológica",
+"nivel": 3,
+"codigo_pai": "40200000",
+"folha": true
+},
+{
+"codigo": "40208001",
+"nome": "Odontologia Social e Preventiva",
+"nivel": 3,
+"codigo_pai": "40200000",
+"folha": true
+},
+{
+"codigo": "40209008",
+"nome": "Materiais Odontológicos",
+"nivel": 3,
+"codigo_pai": "40200000",
+"folha": true
+},
+{
+"codigo": "40300005",
+"nome": "Farmácia",
+"nivel": 2,
+"codigo_pai": "40000001",
+"folha": false
+},
+{
+"codigo": "40301001",
+"nome": "Farmacotécnica e tecnologia farmacêutica",
+"nivel": 3,
+"codigo_pai": "40300005",
+"folha": true
+},
+{
+"codigo": "40302008",
+"nome": "Farmacognosia",
+"nivel": 3,
+"codigo_pai": "40300005",
+"folha": true
+},
+{
+"codigo": "40303004",
+"nome": "Avaliação e analises toxicológicas",
+"nivel": 3,
+"codigo_pai": "40300005",
+"folha": true
+},
+{
+"codigo": "40304000",
+"nome": "Garantia e controle de qualidade farmacêuticos",
+"nivel": 3,
+"codigo_pai": "40300005",
+"folha": true
+},
+{
+"codigo": "40306003",
+"nome": "Fisiopatologia e diagnóstico laboratorial",
+"nivel": 3,
+"codigo_pai": "40300005",
+"folha": true
+},
+{
+"codigo": "40307000",
+"nome": "Farmácia clínica, assistência e atenção farmacêuticas",
+"nivel": 3,
+"codigo_pai": "40300005",
+"folha": true
+},
+{
+"codigo": "40308006",
+"nome": "Química Farmacêutica Medicinal",
+"nivel": 3,
+"codigo_pai": "40300005",
+"folha": true
+},
+{
+"codigo": "40400000",
+"nome": "Enfermagem",
+"nivel": 2,
+"codigo_pai": "40000001",
+"folha": false
+},
+{
+"codigo": "40401006",
+"nome": "Enfermagem em Saúde do Adulto e do Idoso",
+"nivel": 3,
+"codigo_pai": "40400000",
+"folha": true
+},
+{
+"codigo": "40402002",
+"nome": "Enfermagem em Saúde da Mulher",
+"nivel": 3,
+"codigo_pai": "40400000",
+"folha": true
+},
+{
+"codigo": "40403009",
+"nome": "Enfermagem em Saúde da Criança e do Adolescente",
+"nivel": 3,
+"codigo_pai": "40400000",
+"folha": true
+},
+{
+"codigo": "40404005",
+"nome": "Enfermagem em Saúde Mental",
+"nivel": 3,
+"codigo_pai": "40400000",
+"folha": true
+},
+{
+"codigo": "40405001",
+"nome": "Enfermagem em Doenças Emergentes, Reemergentes e Negligenciadas",
+"nivel": 3,
+"codigo_pai": "40400000",
+"folha": true
+},
+{
+"codigo": "40406008",
+"nome": "Enfermagem em Saúde Coletiva",
+"nivel": 3,
+"codigo_pai": "40400000",
+"folha": true
+},
+{
+"codigo": "40407004",
+"nome": "Enfermagem Fundamental",
+"nivel": 3,
+"codigo_pai": "40400000",
+"folha": true
+},
+{
+"codigo": "40408000",
+"nome": "Enfermagem na Gestão e Gerenciamento",
+"nivel": 3,
+"codigo_pai": "40400000",
+"folha": true
+},
+{
+"codigo": "40500004",
+"nome": "Nutrição",
+"nivel": 2,
+"codigo_pai": "40000001",
+"folha": false
+},
+{
+"codigo": "40505006",
+"nome": "Alimentos e alimentação coletiva",
+"nivel": 3,
+"codigo_pai": "40500004",
+"folha": true
+},
+{
+"codigo": "40506002",
+"nome": "Ciências humanas e sociais em alimentação e nutrição",
+"nivel": 3,
+"codigo_pai": "40500004",
+"folha": true
+},
+{
+"codigo": "40507009",
+"nome": "Epidemiologia e políticas de alimentação e nutrição",
+"nivel": 3,
+"codigo_pai": "40500004",
+"folha": true
+},
+{
+"codigo": "40508005",
+"nome": "Nutrição básica e experimental",
+"nivel": 3,
+"codigo_pai": "40500004",
+"folha": true
+},
+{
+"codigo": "40509001",
+"nome": "Nutrição clínica",
+"nivel": 3,
+"codigo_pai": "40500004",
+"folha": true
+},
+{
+"codigo": "40600009",
+"nome": "Saúde Coletiva",
+"nivel": 2,
+"codigo_pai": "40000001",
+"folha": false
+},
+{
+"codigo": "40601005",
+"nome": "Epidemiologia",
+"nivel": 3,
+"codigo_pai": "40600009",
+"folha": true
+},
+{
+"codigo": "40604004",
+"nome": "Ciências Sociais e Humanidades em Saúde",
+"nivel": 3,
+"codigo_pai": "40600009",
+"folha": true
+},
+{
+"codigo": "40605000",
+"nome": "Política, Planejamento, Gestão e Avaliação",
+"nivel": 3,
+"codigo_pai": "40600009",
+"folha": true
+},
+{
+"codigo": "40700003",
+"nome": "Fonoaudiologia",
+"nivel": 2,
+"codigo_pai": "40000001",
+"folha": true
+},
+{
+"codigo": "40800008",
+"nome": "Fisioterapia e Terapia Ocupacional",
+"nivel": 2,
+"codigo_pai": "40000001",
+"folha": true
+},
+{
+"codigo": "40900002",
+"nome": "Educação Física",
+"nivel": 2,
+"codigo_pai": "40000001",
+"folha": true
+},
+{
+"codigo": "50000004",
+"nome": "Ciências Agrárias",
+"nivel": 1,
+"codigo_pai": null,
+"folha": false
+},
+{
+"codigo": "50100009",
+"nome": "Agronomia",
+"nivel": 2,
+"codigo_pai": "50000004",
+"folha": false
+},
+{
+"codigo": "50101005",
+"nome": "Ciência do Solo",
+"nivel": 3,
+"codigo_pai": "50100009",
+"folha": false
+},
+{
+"codigo": "50101013",
+"nome": "Gênese, Morfologia e Classificação dos Solos",
+"nivel": 4,
+"codigo_pai": "50101005",
+"folha": true
+},
+{
+"codigo": "50101021",
+"nome": "Física do Solo",
+"nivel": 4,
+"codigo_pai": "50101005",
+"folha": true
+},
+{
+"codigo": "50101030",
+"nome": "Química do Solo",
+"nivel": 4,
+"codigo_pai": "50101005",
+"folha": true
+},
+{
+"codigo": "50101048",
+"nome": "Microbiologia e Bioquímica do Solo",
+"nivel": 4,
+"codigo_pai": "50101005",
+"folha": true
+},
+{
+"codigo": "50101056",
+"nome": "Fertilidade do Solo e Adubação",
+"nivel": 4,
+"codigo_pai": "50101005",
+"folha": true
+},
+{
+"codigo": "50101064",
+"nome": "Manejo e Conservação do Solo",
+"nivel": 4,
+"codigo_pai": "50101005",
+"folha": true
+},
+{
+"codigo": "50102001",
+"nome": "Fitossanidade",
+"nivel": 3,
+"codigo_pai": "50100009",
+"folha": false
+},
+{
+"codigo": "50102010",
+"nome": "Fitopatologia",
+"nivel": 4,
+"codigo_pai": "50102001",
+"folha": true
+},
+{
+"codigo": "50102028",
+"nome": "Entomologia Agrícola",
+"nivel": 4,
+"codigo_pai": "50102001",
+"folha": true
+},
+{
+"codigo": "50102036",
+"nome": "Parasitologia Agrícola",
+"nivel": 4,
+"codigo_pai": "50102001",
+"folha": true
+},
+{
+"codigo": "50102044",
+"nome": "Microbiologia Agrícola",
+"nivel": 4,
+"codigo_pai": "50102001",
+"folha": true
+},
+{
+"codigo": "50102052",
+"nome": "Defesa Fitossanitária",
+"nivel": 4,
+"codigo_pai": "50102001",
+"folha": true
+},
+{
+"codigo": "50103008",
+"nome": "Fitotecnia",
+"nivel": 3,
+"codigo_pai": "50100009",
+"folha": false
+},
+{
+"codigo": "50103016",
+"nome": "Manejo e Tratos Culturais",
+"nivel": 4,
+"codigo_pai": "50103008",
+"folha": true
+},
+{
+"codigo": "50103024",
+"nome": "Mecanização Agrícola",
+"nivel": 4,
+"codigo_pai": "50103008",
+"folha": true
+},
+{
+"codigo": "50103032",
+"nome": "Produção e Beneficiamento de Sementes",
+"nivel": 4,
+"codigo_pai": "50103008",
+"folha": true
+},
+{
+"codigo": "50103040",
+"nome": "Produção de Mudas",
+"nivel": 4,
+"codigo_pai": "50103008",
+"folha": true
+},
+{
+"codigo": "50103059",
+"nome": "Melhoramento Vegetal",
+"nivel": 4,
+"codigo_pai": "50103008",
+"folha": true
+},
+{
+"codigo": "50103067",
+"nome": "Fisiologia de Plantas Cultivadas",
+"nivel": 4,
+"codigo_pai": "50103008",
+"folha": true
+},
+{
+"codigo": "50103075",
+"nome": "Matologia",
+"nivel": 4,
+"codigo_pai": "50103008",
+"folha": true
+},
+{
+"codigo": "50104004",
+"nome": "Floricultura, Parques e Jardins",
+"nivel": 3,
+"codigo_pai": "50100009",
+"folha": false
+},
+{
+"codigo": "50104012",
+"nome": "Floricultura",
+"nivel": 4,
+"codigo_pai": "50104004",
+"folha": true
+},
+{
+"codigo": "50104020",
+"nome": "Parques e Jardins",
+"nivel": 4,
+"codigo_pai": "50104004",
+"folha": true
+},
+{
+"codigo": "50104039",
+"nome": "Arborização de Vias Públicas",
+"nivel": 4,
+"codigo_pai": "50104004",
+"folha": true
+},
+{
+"codigo": "50105000",
+"nome": "Agrometeorologia",
+"nivel": 3,
+"codigo_pai": "50100009",
+"folha": true
+},
+{
+"codigo": "50106007",
+"nome": "Extensão Rural",
+"nivel": 3,
+"codigo_pai": "50100009",
+"folha": true
+},
+{
+"codigo": "50200003",
+"nome": "Recursos Florestais e Engenharia Florestal",
+"nivel": 2,
+"codigo_pai": "50000004",
+"folha": false
+},
+{
+"codigo": "50201000",
+"nome": "Silvicultura",
+"nivel": 3,
+"codigo_pai": "50200003",
+"folha": false
+},
+{
+"codigo": "50201018",
+"nome": "Dendrologia",
+"nivel": 4,
+"codigo_pai": "50201000",
+"folha": true
+},
+{
+"codigo": "50201026",
+"nome": "Florestamento e Reflorestamento",
+"nivel": 4,
+"codigo_pai": "50201000",
+"folha": true
+},
+{
+"codigo": "50201034",
+"nome": "Genética e Melhoramento Florestal",
+"nivel": 4,
+"codigo_pai": "50201000",
+"folha": true
+},
+{
+"codigo": "50201042",
+"nome": "Sementes Florestais",
+"nivel": 4,
+"codigo_pai": "50201000",
+"folha": true
+},
+{
+"codigo": "50201050",
+"nome": "Nutrição Florestal",
+"nivel": 4,
+"codigo_pai": "50201000",
+"folha": true
+},
+{
+"codigo": "50201069",
+"nome": "Fisiologia Florestal",
+"nivel": 4,
+"codigo_pai": "50201000",
+"folha": true
+},
+{
+"codigo": "50201077",
+"nome": "Solos Florestais",
+"nivel": 4,
+"codigo_pai": "50201000",
+"folha": true
+},
+{
+"codigo": "50201085",
+"nome": "Proteção Florestal",
+"nivel": 4,
+"codigo_pai": "50201000",
+"folha": true
+},
+{
+"codigo": "50202006",
+"nome": "Manejo Florestal",
+"nivel": 3,
+"codigo_pai": "50200003",
+"folha": false
+},
+{
+"codigo": "50202014",
+"nome": "Economia Florestal",
+"nivel": 4,
+"codigo_pai": "50202006",
+"folha": true
+},
+{
+"codigo": "50202022",
+"nome": "Política e Legislação Florestal",
+"nivel": 4,
+"codigo_pai": "50202006",
+"folha": true
+},
+{
+"codigo": "50202030",
+"nome": "Administração Florestal",
+"nivel": 4,
+"codigo_pai": "50202006",
+"folha": true
+},
+{
+"codigo": "50202049",
+"nome": "Dendrometria e Inventário Florestal",
+"nivel": 4,
+"codigo_pai": "50202006",
+"folha": true
+},
+{
+"codigo": "50202057",
+"nome": "Fotointerpretação Florestal",
+"nivel": 4,
+"codigo_pai": "50202006",
+"folha": true
+},
+{
+"codigo": "50202065",
+"nome": "Ordenamento Florestal",
+"nivel": 4,
+"codigo_pai": "50202006",
+"folha": true
+},
+{
+"codigo": "50203002",
+"nome": "Técnicas e Operações Florestais",
+"nivel": 3,
+"codigo_pai": "50200003",
+"folha": false
+},
+{
+"codigo": "50203010",
+"nome": "Exploração Florestal",
+"nivel": 4,
+"codigo_pai": "50203002",
+"folha": true
+},
+{
+"codigo": "50203029",
+"nome": "Mecanização Florestal",
+"nivel": 4,
+"codigo_pai": "50203002",
+"folha": true
+},
+{
+"codigo": "50204009",
+"nome": "Tecnologia e Utilização de Produtos Florestais",
+"nivel": 3,
+"codigo_pai": "50200003",
+"folha": false
+},
+{
+"codigo": "50204017",
+"nome": "Anatomia e Identificação de Produtos Florestais",
+"nivel": 4,
+"codigo_pai": "50204009",
+"folha": true
+},
+{
+"codigo": "50204025",
+"nome": "Propriedades Fisico-Mecânicas da Madeira",
+"nivel": 4,
+"codigo_pai": "50204009",
+"folha": true
+},
+{
+"codigo": "50204033",
+"nome": "Relações Água-Madeira e Secagem",
+"nivel": 4,
+"codigo_pai": "50204009",
+"folha": true
+},
+{
+"codigo": "50204041",
+"nome": "Tratamento da Madeira",
+"nivel": 4,
+"codigo_pai": "50204009",
+"folha": true
+},
+{
+"codigo": "50204050",
+"nome": "Processamento Mecânico da Madeira",
+"nivel": 4,
+"codigo_pai": "50204009",
+"folha": true
+},
+{
+"codigo": "50204068",
+"nome": "Química da Madeira",
+"nivel": 4,
+"codigo_pai": "50204009",
+"folha": true
+},
+{
+"codigo": "50204076",
+"nome": "Resinas de Madeiras",
+"nivel": 4,
+"codigo_pai": "50204009",
+"folha": true
+},
+{
+"codigo": "50204084",
+"nome": "Tecnologia de Celulose e Papel",
+"nivel": 4,
+"codigo_pai": "50204009",
+"folha": true
+},
+{
+"codigo": "50204092",
+"nome": "Tecnologia de Chapas",
+"nivel": 4,
+"codigo_pai": "50204009",
+"folha": true
+},
+{
+"codigo": "50205005",
+"nome": "Conservação da Natureza",
+"nivel": 3,
+"codigo_pai": "50200003",
+"folha": false
+},
+{
+"codigo": "50205013",
+"nome": "Hidrologia Florestal",
+"nivel": 4,
+"codigo_pai": "50205005",
+"folha": true
+},
+{
+"codigo": "50205021",
+"nome": "Conservação de Áreas Silvestres",
+"nivel": 4,
+"codigo_pai": "50205005",
+"folha": true
+},
+{
+"codigo": "50205030",
+"nome": "Conservação de Bacias Hidrográficas",
+"nivel": 4,
+"codigo_pai": "50205005",
+"folha": true
+},
+{
+"codigo": "50205048",
+"nome": "Recuperação de Areas Degradadas",
+"nivel": 4,
+"codigo_pai": "50205005",
+"folha": true
+},
+{
+"codigo": "50206001",
+"nome": "Energia de Biomassa Florestal",
+"nivel": 3,
+"codigo_pai": "50200003",
+"folha": true
+},
+{
+"codigo": "50300008",
+"nome": "Engenharia Agrícola",
+"nivel": 2,
+"codigo_pai": "50000004",
+"folha": false
+},
+{
+"codigo": "50301004",
+"nome": "Máquinas e Implementos Agrícolas",
+"nivel": 3,
+"codigo_pai": "50300008",
+"folha": true
+},
+{
+"codigo": "50302000",
+"nome": "Engenharia de Água e Solo",
+"nivel": 3,
+"codigo_pai": "50300008",
+"folha": false
+},
+{
+"codigo": "50302019",
+"nome": "Irrigação e Drenagem",
+"nivel": 4,
+"codigo_pai": "50302000",
+"folha": true
+},
+{
+"codigo": "50302027",
+"nome": "Conservação de Solo e Água",
+"nivel": 4,
+"codigo_pai": "50302000",
+"folha": true
+},
+{
+"codigo": "50303007",
+"nome": "Engenharia de Processamento de Produtos Agrícolas",
+"nivel": 3,
+"codigo_pai": "50300008",
+"folha": false
+},
+{
+"codigo": "50303015",
+"nome": "Pré-Processamento de Produtos Agrícolas",
+"nivel": 4,
+"codigo_pai": "50303007",
+"folha": true
+},
+{
+"codigo": "50303023",
+"nome": "Armazenamento de Produtos Agrícolas",
+"nivel": 4,
+"codigo_pai": "50303007",
+"folha": true
+},
+{
+"codigo": "50303031",
+"nome": "Transferência de Produtos Agrícolas",
+"nivel": 4,
+"codigo_pai": "50303007",
+"folha": true
+},
+{
+"codigo": "50304003",
+"nome": "Construções Rurais e Ambiência",
+"nivel": 3,
+"codigo_pai": "50300008",
+"folha": false
+},
+{
+"codigo": "50304011",
+"nome": "Assentamento Rural",
+"nivel": 4,
+"codigo_pai": "50304003",
+"folha": true
+},
+{
+"codigo": "50304020",
+"nome": "Engenharia de Construções Rurais",
+"nivel": 4,
+"codigo_pai": "50304003",
+"folha": true
+},
+{
+"codigo": "50304038",
+"nome": "Saneamento Rural",
+"nivel": 4,
+"codigo_pai": "50304003",
+"folha": true
+},
+{
+"codigo": "50305000",
+"nome": "Energização Rural",
+"nivel": 3,
+"codigo_pai": "50300008",
+"folha": true
+},
+{
+"codigo": "50400002",
+"nome": "Zootecnia",
+"nivel": 2,
+"codigo_pai": "50000004",
+"folha": false
+},
+{
+"codigo": "50401009",
+"nome": "Ecologia dos Animais Domésticos e Etologia",
+"nivel": 3,
+"codigo_pai": "50400002",
+"folha": true
+},
+{
+"codigo": "50402005",
+"nome": "Genética e Melhoramento dos Animais Domésticos",
+"nivel": 3,
+"codigo_pai": "50400002",
+"folha": true
+},
+{
+"codigo": "50403001",
+"nome": "Nutrição e Alimentação Animal",
+"nivel": 3,
+"codigo_pai": "50400002",
+"folha": false
+},
+{
+"codigo": "50403010",
+"nome": "Exigências Nutricionais dos Animais",
+"nivel": 4,
+"codigo_pai": "50403001",
+"folha": true
+},
+{
+"codigo": "50403028",
+"nome": "Avaliação de Alimentos para Animais",
+"nivel": 4,
+"codigo_pai": "50403001",
+"folha": true
+},
+{
+"codigo": "50403036",
+"nome": "Conservação de Alimentos para Animais",
+"nivel": 4,
+"codigo_pai": "50403001",
+"folha": true
+},
+{
+"codigo": "50404008",
+"nome": "Pastagem e Forragicultura",
+"nivel": 3,
+"codigo_pai": "50400002",
+"folha": false
+},
+{
+"codigo": "50404016",
+"nome": "Avaliação, Produção e Conservação de Forragens",
+"nivel": 4,
+"codigo_pai": "50404008",
+"folha": true
+},
+{
+"codigo": "50404024",
+"nome": "Manejo e Conservação de Pastagens",
+"nivel": 4,
+"codigo_pai": "50404008",
+"folha": true
+},
+{
+"codigo": "50404032",
+"nome": "Fisiologia de Plantas Forrageiras",
+"nivel": 4,
+"codigo_pai": "50404008",
+"folha": true
+},
+{
+"codigo": "50404040",
+"nome": "Melhoramento de Plantas Forrageiras e Produção de Sementes",
+"nivel": 4,
+"codigo_pai": "50404008",
+"folha": true
+},
+{
+"codigo": "50404059",
+"nome": "Toxicologia e Plantas Tóxicas",
+"nivel": 4,
+"codigo_pai": "50404008",
+"folha": true
+},
+{
+"codigo": "50405004",
+"nome": "Produção Animal",
+"nivel": 3,
+"codigo_pai": "50400002",
+"folha": false
+},
+{
+"codigo": "50405012",
+"nome": "Criação de Animais",
+"nivel": 4,
+"codigo_pai": "50405004",
+"folha": true
+},
+{
+"codigo": "50405020",
+"nome": "Manejo de Animais",
+"nivel": 4,
+"codigo_pai": "50405004",
+"folha": true
+},
+{
+"codigo": "50405039",
+"nome": "Instalações para Produção Animal",
+"nivel": 4,
+"codigo_pai": "50405004",
+"folha": true
+},
+{
+"codigo": "50500007",
+"nome": "Medicina Veterinária",
+"nivel": 2,
+"codigo_pai": "50000004",
+"folha": false
+},
+{
+"codigo": "50501003",
+"nome": "Clínica e Cirurgia Animal",
+"nivel": 3,
+"codigo_pai": "50500007",
+"folha": false
+},
+{
+"codigo": "50501011",
+"nome": "Anestesiologia Animal",
+"nivel": 4,
+"codigo_pai": "50501003",
+"folha": true
+},
+{
+"codigo": "50501020",
+"nome": "Técnica Cirúrgica Animal",
+"nivel": 4,
+"codigo_pai": "50501003",
+"folha": true
+},
+{
+"codigo": "50501038",
+"nome": "Radiologia de Animais",
+"nivel": 4,
+"codigo_pai": "50501003",
+"folha": true
+},
+{
+"codigo": "50501046",
+"nome": "Farmacologia e Terapêutica Animal",
+"nivel": 4,
+"codigo_pai": "50501003",
+"folha": true
+},
+{
+"codigo": "50501054",
+"nome": "Obstetrícia Animal",
+"nivel": 4,
+"codigo_pai": "50501003",
+"folha": true
+},
+{
+"codigo": "50501062",
+"nome": "Clínica Veterinária",
+"nivel": 4,
+"codigo_pai": "50501003",
+"folha": true
+},
+{
+"codigo": "50501070",
+"nome": "Clínica Cirúrgica Animal",
+"nivel": 4,
+"codigo_pai": "50501003",
+"folha": true
+},
+{
+"codigo": "50501089",
+"nome": "Toxicologia Animal",
+"nivel": 4,
+"codigo_pai": "50501003",
+"folha": true
+},
+{
+"codigo": "50502000",
+"nome": "Medicina Veterinária Preventiva",
+"nivel": 3,
+"codigo_pai": "50500007",
+"folha": false
+},
+{
+"codigo": "50502018",
+"nome": "Epidemiologia Animal",
+"nivel": 4,
+"codigo_pai": "50502000",
+"folha": true
+},
+{
+"codigo": "50502026",
+"nome": "Saneamento Aplicado a Saúde do Homem",
+"nivel": 4,
+"codigo_pai": "50502000",
+"folha": true
+},
+{
+"codigo": "50502034",
+"nome": "Doenças Infecciosas de Animais",
+"nivel": 4,
+"codigo_pai": "50502000",
+"folha": true
+},
+{
+"codigo": "50502042",
+"nome": "Doenças Parasitárias de Animais",
+"nivel": 4,
+"codigo_pai": "50502000",
+"folha": true
+},
+{
+"codigo": "50502050",
+"nome": "Saúde Animal (Programas Sanitários)",
+"nivel": 4,
+"codigo_pai": "50502000",
+"folha": true
+},
+{
+"codigo": "50503006",
+"nome": "Patologia Animal",
+"nivel": 3,
+"codigo_pai": "50500007",
+"folha": false
+},
+{
+"codigo": "50503014",
+"nome": "Patologia Aviária",
+"nivel": 4,
+"codigo_pai": "50503006",
+"folha": true
+},
+{
+"codigo": "50503022",
+"nome": "Anatomia Patologia Animal",
+"nivel": 4,
+"codigo_pai": "50503006",
+"folha": true
+},
+{
+"codigo": "50503030",
+"nome": "Patologia Clínica Animal",
+"nivel": 4,
+"codigo_pai": "50503006",
+"folha": true
+},
+{
+"codigo": "50504002",
+"nome": "Reprodução Animal",
+"nivel": 3,
+"codigo_pai": "50500007",
+"folha": false
+},
+{
+"codigo": "50504010",
+"nome": "Ginecologia e Andrologia Animal",
+"nivel": 4,
+"codigo_pai": "50504002",
+"folha": true
+},
+{
+"codigo": "50504029",
+"nome": "Inseminação Artificial Animal",
+"nivel": 4,
+"codigo_pai": "50504002",
+"folha": true
+},
+{
+"codigo": "50504037",
+"nome": "Fisiopatologia da Reprodução Animal",
+"nivel": 4,
+"codigo_pai": "50504002",
+"folha": true
+},
+{
+"codigo": "50505009",
+"nome": "Inspeção de Produtos de Origem Animal",
+"nivel": 3,
+"codigo_pai": "50500007",
+"folha": true
+},
+{
+"codigo": "50600001",
+"nome": "Recursos Pesqueiros e Engenharia de Pesca",
+"nivel": 2,
+"codigo_pai": "50000004",
+"folha": false
+},
+{
+"codigo": "50601008",
+"nome": "Recursos Pesqueiros Marinhos",
+"nivel": 3,
+"codigo_pai": "50600001",
+"folha": false
+},
+{
+"codigo": "50601016",
+"nome": "Fatores Abióticos do Mar",
+"nivel": 4,
+"codigo_pai": "50601008",
+"folha": true
+},
+{
+"codigo": "50601024",
+"nome": "Avaliação de Estoques Pesqueiros Marinhos",
+"nivel": 4,
+"codigo_pai": "50601008",
+"folha": true
+},
+{
+"codigo": "50601032",
+"nome": "Exploração Pesqueira Marinha",
+"nivel": 4,
+"codigo_pai": "50601008",
+"folha": true
+},
+{
+"codigo": "50601040",
+"nome": "Manejo e Conservação de Recursos Pesqueiros Marinhos",
+"nivel": 4,
+"codigo_pai": "50601008",
+"folha": true
+},
+{
+"codigo": "50602004",
+"nome": "Recursos Pesqueiros de Águas Interiores",
+"nivel": 3,
+"codigo_pai": "50600001",
+"folha": false
+},
+{
+"codigo": "50602012",
+"nome": "Fatores Abióticos de Águas Interiores",
+"nivel": 4,
+"codigo_pai": "50602004",
+"folha": true
+},
+{
+"codigo": "50602020",
+"nome": "Avaliação de Estoques Pesqueiros de Águas Interiores",
+"nivel": 4,
+"codigo_pai": "50602004",
+"folha": true
+},
+{
+"codigo": "50602039",
+"nome": "Explotação Pesqueira de Águas Interiores",
+"nivel": 4,
+"codigo_pai": "50602004",
+"folha": true
+},
+{
+"codigo": "50602047",
+"nome": "Manejo e Conservação de Recursos Pesqueiros de Águas Interiores",
+"nivel": 4,
+"codigo_pai": "50602004",
+"folha": true
+},
+{
+"codigo": "50603000",
+"nome": "Aqüicultura",
+"nivel": 3,
+"codigo_pai": "50600001",
+"folha": false
+},
+{
+"codigo": "50603019",
+"nome": "Maricultura",
+"nivel": 4,
+"codigo_pai": "50603000",
+"folha": true
+},
+{
+"codigo": "50603027",
+"nome": "Carcinocultura",
+"nivel": 4,
+"codigo_pai": "50603000",
+"folha": true
+},
+{
+"codigo": "50603035",
+"nome": "Ostreicultura",
+"nivel": 4,
+"codigo_pai": "50603000",
+"folha": true
+},
+{
+"codigo": "50603043",
+"nome": "Piscicultura",
+"nivel": 4,
+"codigo_pai": "50603000",
+"folha": true
+},
+{
+"codigo": "50604007",
+"nome": "Engenharia de Pesca",
+"nivel": 3,
+"codigo_pai": "50600001",
+"folha": true
+},
+{
+"codigo": "50700006",
+"nome": "Ciência e Tecnologia de Alimentos",
+"nivel": 2,
+"codigo_pai": "50000004",
+"folha": false
+},
+{
+"codigo": "50701002",
+"nome": "Ciência de Alimentos",
+"nivel": 3,
+"codigo_pai": "50700006",
+"folha": false
+},
+{
+"codigo": "50701010",
+"nome": "Valor Nutritivo de Alimentos",
+"nivel": 4,
+"codigo_pai": "50701002",
+"folha": true
+},
+{
+"codigo": "50701029",
+"nome": "Química, Física, Fisico-Química e Bioquímica dos Alim. e das Mat-Primas Alimentares",
+"nivel": 4,
+"codigo_pai": "50701002",
+"folha": true
+},
+{
+"codigo": "50701037",
+"nome": "Microbiologia de Alimentos",
+"nivel": 4,
+"codigo_pai": "50701002",
+"folha": true
+},
+{
+"codigo": "50701045",
+"nome": "Fisiologia Pós-Colheita",
+"nivel": 4,
+"codigo_pai": "50701002",
+"folha": true
+},
+{
+"codigo": "50701053",
+"nome": "Toxicidade e Resíduos de Pesticidas em Alimentos",
+"nivel": 4,
+"codigo_pai": "50701002",
+"folha": true
+},
+{
+"codigo": "50701061",
+"nome": "Avaliação e Controle de Qualidade de Alimentos",
+"nivel": 4,
+"codigo_pai": "50701002",
+"folha": true
+},
+{
+"codigo": "50701070",
+"nome": "Padrões, Legislação e Fiscalização de Alimentos",
+"nivel": 4,
+"codigo_pai": "50701002",
+"folha": true
+},
+{
+"codigo": "50702009",
+"nome": "Tecnologia de Alimentos",
+"nivel": 3,
+"codigo_pai": "50700006",
+"folha": false
+},
+{
+"codigo": "50702017",
+"nome": "Tecnologia de Produtos de Origem Animal",
+"nivel": 4,
+"codigo_pai": "50702009",
+"folha": true
+},
+{
+"codigo": "50702025",
+"nome": "Tecnologia de Produtos de Origem Vegetal",
+"nivel": 4,
+"codigo_pai": "50702009",
+"folha": true
+},
+{
+"codigo": "50702033",
+"nome": "Tecnologia das Bebidas",
+"nivel": 4,
+"codigo_pai": "50702009",
+"folha": true
+},
+{
+"codigo": "50702041",
+"nome": "Tecnologia de Alimentos Dietéticos e Nutricionais",
+"nivel": 4,
+"codigo_pai": "50702009",
+"folha": true
+},
+{
+"codigo": "50702050",
+"nome": "Aproveitamento de Subprodutos",
+"nivel": 4,
+"codigo_pai": "50702009",
+"folha": true
+},
+{
+"codigo": "50702068",
+"nome": "Embalagens de Produtos Alimentares",
+"nivel": 4,
+"codigo_pai": "50702009",
+"folha": true
+},
+{
+"codigo": "50703005",
+"nome": "Engenharia de Alimentos",
+"nivel": 3,
+"codigo_pai": "50700006",
+"folha": false
+},
+{
+"codigo": "50703013",
+"nome": "Instalações Industriais de Produção de Alimentos",
+"nivel": 4,
+"codigo_pai": "50703005",
+"folha": true
+},
+{
+"codigo": "50703021",
+"nome": "Armazenamento de Alimentos",
+"nivel": 4,
+"codigo_pai": "50703005",
+"folha": true
+},
+{
+"codigo": "60000007",
+"nome": "Ciências Sociais Aplicadas",
+"nivel": 1,
+"codigo_pai": null,
+"folha": false
+},
+{
+"codigo": "60100001",
+"nome": "Direito",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": false
+},
+{
+"codigo": "60101008",
+"nome": "Teoria do Direito",
+"nivel": 3,
+"codigo_pai": "60100001",
+"folha": false
+},
+{
+"codigo": "60101016",
+"nome": "Teoria Geral do Direito",
+"nivel": 4,
+"codigo_pai": "60101008",
+"folha": true
+},
+{
+"codigo": "60101024",
+"nome": "Teoria Geral do Processo",
+"nivel": 4,
+"codigo_pai": "60101008",
+"folha": true
+},
+{
+"codigo": "60101032",
+"nome": "Teoria do Estado",
+"nivel": 4,
+"codigo_pai": "60101008",
+"folha": true
+},
+{
+"codigo": "60101040",
+"nome": "História do Direito",
+"nivel": 4,
+"codigo_pai": "60101008",
+"folha": true
+},
+{
+"codigo": "60101059",
+"nome": "Filosofia do Direito",
+"nivel": 4,
+"codigo_pai": "60101008",
+"folha": true
+},
+{
+"codigo": "60101067",
+"nome": "Lógica Jurídica",
+"nivel": 4,
+"codigo_pai": "60101008",
+"folha": true
+},
+{
+"codigo": "60101075",
+"nome": "Sociologia Jurídica",
+"nivel": 4,
+"codigo_pai": "60101008",
+"folha": true
+},
+{
+"codigo": "60101083",
+"nome": "Antropologia Jurídica",
+"nivel": 4,
+"codigo_pai": "60101008",
+"folha": true
+},
+{
+"codigo": "60102004",
+"nome": "Direito Público",
+"nivel": 3,
+"codigo_pai": "60100001",
+"folha": false
+},
+{
+"codigo": "60102012",
+"nome": "Direito Tributário",
+"nivel": 4,
+"codigo_pai": "60102004",
+"folha": true
+},
+{
+"codigo": "60102020",
+"nome": "Direito Penal",
+"nivel": 4,
+"codigo_pai": "60102004",
+"folha": true
+},
+{
+"codigo": "60102039",
+"nome": "Direito Processual Penal",
+"nivel": 4,
+"codigo_pai": "60102004",
+"folha": true
+},
+{
+"codigo": "60102047",
+"nome": "Direito Processual Civil",
+"nivel": 4,
+"codigo_pai": "60102004",
+"folha": true
+},
+{
+"codigo": "60102055",
+"nome": "Direito Constitucional",
+"nivel": 4,
+"codigo_pai": "60102004",
+"folha": true
+},
+{
+"codigo": "60102063",
+"nome": "Direito Administrativo",
+"nivel": 4,
+"codigo_pai": "60102004",
+"folha": true
+},
+{
+"codigo": "60102071",
+"nome": "Direito Internacional Público",
+"nivel": 4,
+"codigo_pai": "60102004",
+"folha": true
+},
+{
+"codigo": "60103000",
+"nome": "Direito Privado",
+"nivel": 3,
+"codigo_pai": "60100001",
+"folha": false
+},
+{
+"codigo": "60103019",
+"nome": "Direito Civil",
+"nivel": 4,
+"codigo_pai": "60103000",
+"folha": true
+},
+{
+"codigo": "60103027",
+"nome": "Direito Comercial",
+"nivel": 4,
+"codigo_pai": "60103000",
+"folha": true
+},
+{
+"codigo": "60103035",
+"nome": "Direito do Trabalho",
+"nivel": 4,
+"codigo_pai": "60103000",
+"folha": true
+},
+{
+"codigo": "60103043",
+"nome": "Direito Internacional Privado",
+"nivel": 4,
+"codigo_pai": "60103000",
+"folha": true
+},
+{
+"codigo": "60104007",
+"nome": "Direitos Especiais",
+"nivel": 3,
+"codigo_pai": "60100001",
+"folha": true
+},
+{
+"codigo": "60200006",
+"nome": "Administração",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": false
+},
+{
+"codigo": "60201002",
+"nome": "Administração de Empresas",
+"nivel": 3,
+"codigo_pai": "60200006",
+"folha": false
+},
+{
+"codigo": "60201010",
+"nome": "Administração da Produção",
+"nivel": 4,
+"codigo_pai": "60201002",
+"folha": true
+},
+{
+"codigo": "60201029",
+"nome": "Administração Financeira",
+"nivel": 4,
+"codigo_pai": "60201002",
+"folha": true
+},
+{
+"codigo": "60201037",
+"nome": "Mercadologia",
+"nivel": 4,
+"codigo_pai": "60201002",
+"folha": true
+},
+{
+"codigo": "60201045",
+"nome": "Negócios Internacionais",
+"nivel": 4,
+"codigo_pai": "60201002",
+"folha": true
+},
+{
+"codigo": "60201053",
+"nome": "Administração de Recursos Humanos",
+"nivel": 4,
+"codigo_pai": "60201002",
+"folha": true
+},
+{
+"codigo": "60202009",
+"nome": "Administração Pública",
+"nivel": 3,
+"codigo_pai": "60200006",
+"folha": false
+},
+{
+"codigo": "60202017",
+"nome": "Contabilidade e Finanças Públicas",
+"nivel": 4,
+"codigo_pai": "60202009",
+"folha": true
+},
+{
+"codigo": "60202025",
+"nome": "Organizações Públicas",
+"nivel": 4,
+"codigo_pai": "60202009",
+"folha": true
+},
+{
+"codigo": "60202033",
+"nome": "Política e Planejamento Governamentais",
+"nivel": 4,
+"codigo_pai": "60202009",
+"folha": true
+},
+{
+"codigo": "60202041",
+"nome": "Administração de Pessoal",
+"nivel": 4,
+"codigo_pai": "60202009",
+"folha": true
+},
+{
+"codigo": "60202051",
+"nome": "Planejamento em Ciência e Tecnologia",
+"nivel": 4,
+"codigo_pai": "60202009",
+"folha": true
+},
+{
+"codigo": "60203005",
+"nome": "Administração de Setores Específicos",
+"nivel": 3,
+"codigo_pai": "60200006",
+"folha": true
+},
+{
+"codigo": "60204001",
+"nome": "Ciências Contábeis",
+"nivel": 3,
+"codigo_pai": "60200006",
+"folha": true
+},
+{
+"codigo": "60300000",
+"nome": "Economia",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": false
+},
+{
+"codigo": "60301007",
+"nome": "Teoria Econômica",
+"nivel": 3,
+"codigo_pai": "60300000",
+"folha": false
+},
+{
+"codigo": "60301015",
+"nome": "Economia Geral",
+"nivel": 4,
+"codigo_pai": "60301007",
+"folha": true
+},
+{
+"codigo": "60301023",
+"nome": "Teoria Geral da Economia",
+"nivel": 4,
+"codigo_pai": "60301007",
+"folha": true
+},
+{
+"codigo": "60301031",
+"nome": "História do Pensamento Econômico",
+"nivel": 4,
+"codigo_pai": "60301007",
+"folha": true
+},
+{
+"codigo": "60301040",
+"nome": "História Econômica",
+"nivel": 4,
+"codigo_pai": "60301007",
+"folha": true
+},
+{
+"codigo": "60301058",
+"nome": "Sistemas Econômicos",
+"nivel": 4,
+"codigo_pai": "60301007",
+"folha": true
+},
+{
+"codigo": "60302003",
+"nome": "Métodos Quantitativos em Economia",
+"nivel": 3,
+"codigo_pai": "60300000",
+"folha": false
+},
+{
+"codigo": "60302011",
+"nome": "Métodos e Modelos Matemáticos, Econométricos e Estatísticos",
+"nivel": 4,
+"codigo_pai": "60302003",
+"folha": true
+},
+{
+"codigo": "60302020",
+"nome": "Estatística Sócio-Econômica",
+"nivel": 4,
+"codigo_pai": "60302003",
+"folha": true
+},
+{
+"codigo": "60302038",
+"nome": "Contabilidade Nacional",
+"nivel": 4,
+"codigo_pai": "60302003",
+"folha": true
+},
+{
+"codigo": "60302046",
+"nome": "Economia Matemática",
+"nivel": 4,
+"codigo_pai": "60302003",
+"folha": true
+},
+{
+"codigo": "60303000",
+"nome": "Economia Monetária e Fiscal",
+"nivel": 3,
+"codigo_pai": "60300000",
+"folha": false
+},
+{
+"codigo": "60303018",
+"nome": "Teoria Monetária e Financeira",
+"nivel": 4,
+"codigo_pai": "60303000",
+"folha": true
+},
+{
+"codigo": "60303026",
+"nome": "Instituições Monetárias e Financeiras do Brasil",
+"nivel": 4,
+"codigo_pai": "60303000",
+"folha": true
+},
+{
+"codigo": "60303034",
+"nome": "Finanças Públicas Internas",
+"nivel": 4,
+"codigo_pai": "60303000",
+"folha": true
+},
+{
+"codigo": "60303042",
+"nome": "Política Fiscal do Brasil",
+"nivel": 4,
+"codigo_pai": "60303000",
+"folha": true
+},
+{
+"codigo": "60304006",
+"nome": "Crescimento, Flutuações e Planejamento Econômico",
+"nivel": 3,
+"codigo_pai": "60300000",
+"folha": false
+},
+{
+"codigo": "60304014",
+"nome": "Crescimento e Desenvolvimento Econômico",
+"nivel": 4,
+"codigo_pai": "60304006",
+"folha": true
+},
+{
+"codigo": "60304022",
+"nome": "Teoria e Política de Planejamento Econômico",
+"nivel": 4,
+"codigo_pai": "60304006",
+"folha": true
+},
+{
+"codigo": "60304030",
+"nome": "Flutuações Cíclicas e Projeções Econômicas",
+"nivel": 4,
+"codigo_pai": "60304006",
+"folha": true
+},
+{
+"codigo": "60304049",
+"nome": "Inflação",
+"nivel": 4,
+"codigo_pai": "60304006",
+"folha": true
+},
+{
+"codigo": "60305002",
+"nome": "Economia Internacional",
+"nivel": 3,
+"codigo_pai": "60300000",
+"folha": false
+},
+{
+"codigo": "60305010",
+"nome": "Teoria do Comércio Internacional",
+"nivel": 4,
+"codigo_pai": "60305002",
+"folha": true
+},
+{
+"codigo": "60305029",
+"nome": "Relações do Comércio; Política Comercial; Integração Econômica",
+"nivel": 4,
+"codigo_pai": "60305002",
+"folha": true
+},
+{
+"codigo": "60305037",
+"nome": "Balanço de Pagamentos; Finanças Internacionais",
+"nivel": 4,
+"codigo_pai": "60305002",
+"folha": true
+},
+{
+"codigo": "60305045",
+"nome": "Investimentos Internacionais e Ajuda Externa",
+"nivel": 4,
+"codigo_pai": "60305002",
+"folha": true
+},
+{
+"codigo": "60306009",
+"nome": "Economia dos Recursos Humanos",
+"nivel": 3,
+"codigo_pai": "60300000",
+"folha": false
+},
+{
+"codigo": "60306017",
+"nome": "Treinamento e Alocação de Mão-de-Obra; Oferta de Mão-de-Obra e Força de Trabalho",
+"nivel": 4,
+"codigo_pai": "60306009",
+"folha": true
+},
+{
+"codigo": "60306025",
+"nome": "Mercado de Trabalho; Política do Governo",
+"nivel": 4,
+"codigo_pai": "60306009",
+"folha": true
+},
+{
+"codigo": "60306033",
+"nome": "Sindicatos, Dissídios Coletivos, Relações de Emprego (Empregador/Empregado)",
+"nivel": 4,
+"codigo_pai": "60306009",
+"folha": true
+},
+{
+"codigo": "60306041",
+"nome": "Capital Humano",
+"nivel": 4,
+"codigo_pai": "60306009",
+"folha": true
+},
+{
+"codigo": "60306050",
+"nome": "Demografia Econômica",
+"nivel": 4,
+"codigo_pai": "60306009",
+"folha": true
+},
+{
+"codigo": "60307005",
+"nome": "Economia Industrial",
+"nivel": 3,
+"codigo_pai": "60300000",
+"folha": false
+},
+{
+"codigo": "60307013",
+"nome": "Organização Industrial e Estudos Industriais",
+"nivel": 4,
+"codigo_pai": "60307005",
+"folha": true
+},
+{
+"codigo": "60307021",
+"nome": "Mudança Tecnológica",
+"nivel": 4,
+"codigo_pai": "60307005",
+"folha": true
+},
+{
+"codigo": "60308001",
+"nome": "Economia do Bem-Estar Social",
+"nivel": 3,
+"codigo_pai": "60300000",
+"folha": false
+},
+{
+"codigo": "60308010",
+"nome": "Economia dos Programas de Bem-Estar Social",
+"nivel": 4,
+"codigo_pai": "60308001",
+"folha": true
+},
+{
+"codigo": "60308028",
+"nome": "Economia do Consumidor",
+"nivel": 4,
+"codigo_pai": "60308001",
+"folha": true
+},
+{
+"codigo": "60309008",
+"nome": "Economia Regional e Urbana",
+"nivel": 3,
+"codigo_pai": "60300000",
+"folha": false
+},
+{
+"codigo": "60309016",
+"nome": "Economia Regional",
+"nivel": 4,
+"codigo_pai": "60309008",
+"folha": true
+},
+{
+"codigo": "60309024",
+"nome": "Economia Urbana",
+"nivel": 4,
+"codigo_pai": "60309008",
+"folha": true
+},
+{
+"codigo": "60309032",
+"nome": "Renda e Tributação",
+"nivel": 4,
+"codigo_pai": "60309008",
+"folha": true
+},
+{
+"codigo": "60310006",
+"nome": "Economias Agrária e dos Recursos Naturais",
+"nivel": 3,
+"codigo_pai": "60300000",
+"folha": false
+},
+{
+"codigo": "60310014",
+"nome": "Economia Agrária",
+"nivel": 4,
+"codigo_pai": "60310006",
+"folha": true
+},
+{
+"codigo": "60310022",
+"nome": "Economia dos Recursos Naturais",
+"nivel": 4,
+"codigo_pai": "60310006",
+"folha": true
+},
+{
+"codigo": "60400005",
+"nome": "Arquitetura e Urbanismo",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": false
+},
+{
+"codigo": "60401001",
+"nome": "Fundamentos de Arquitetura e Urbanismo",
+"nivel": 3,
+"codigo_pai": "60400005",
+"folha": false
+},
+{
+"codigo": "60401010",
+"nome": "História da Arquitetura e Urbanismo",
+"nivel": 4,
+"codigo_pai": "60401001",
+"folha": true
+},
+{
+"codigo": "60401028",
+"nome": "Teoria da Arquitetura",
+"nivel": 4,
+"codigo_pai": "60401001",
+"folha": true
+},
+{
+"codigo": "60401036",
+"nome": "História do Urbanismo",
+"nivel": 4,
+"codigo_pai": "60401001",
+"folha": true
+},
+{
+"codigo": "60401044",
+"nome": "Teoria do Urbanismo",
+"nivel": 4,
+"codigo_pai": "60401001",
+"folha": true
+},
+{
+"codigo": "60402008",
+"nome": "Projeto de Arquitetura e Urbanismo",
+"nivel": 3,
+"codigo_pai": "60400005",
+"folha": false
+},
+{
+"codigo": "60402016",
+"nome": "Planejamento e Projetos da Edificação",
+"nivel": 4,
+"codigo_pai": "60402008",
+"folha": true
+},
+{
+"codigo": "60402024",
+"nome": "Planejamento e Projeto do Espaço Urbano",
+"nivel": 4,
+"codigo_pai": "60402008",
+"folha": true
+},
+{
+"codigo": "60402032",
+"nome": "Planejamento e Projeto do Equipamento",
+"nivel": 4,
+"codigo_pai": "60402008",
+"folha": true
+},
+{
+"codigo": "60403004",
+"nome": "Tecnologia de Arquitetura e Urbanismo",
+"nivel": 3,
+"codigo_pai": "60400005",
+"folha": false
+},
+{
+"codigo": "60403012",
+"nome": "Adequação Ambiental",
+"nivel": 4,
+"codigo_pai": "60403004",
+"folha": true
+},
+{
+"codigo": "60404000",
+"nome": "Paisagismo",
+"nivel": 3,
+"codigo_pai": "60400005",
+"folha": false
+},
+{
+"codigo": "60404019",
+"nome": "Desenvolvimento Histórico do Paisagismo",
+"nivel": 4,
+"codigo_pai": "60404000",
+"folha": true
+},
+{
+"codigo": "60404027",
+"nome": "Conceituação de Paisagismo e Metodologia do Paisagismo",
+"nivel": 4,
+"codigo_pai": "60404000",
+"folha": true
+},
+{
+"codigo": "60404035",
+"nome": "Estudos de Organização do Espaço Exterior",
+"nivel": 4,
+"codigo_pai": "60404000",
+"folha": true
+},
+{
+"codigo": "60404043",
+"nome": "Projetos de Espaços Livres Urbanos",
+"nivel": 4,
+"codigo_pai": "60404000",
+"folha": true
+},
+{
+"codigo": "60500000",
+"nome": "Planejamento Urbano e Regional",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": false
+},
+{
+"codigo": "60501006",
+"nome": "Fundamentos do Planejamento Urbano e Regional",
+"nivel": 3,
+"codigo_pai": "60500000",
+"folha": false
+},
+{
+"codigo": "60501014",
+"nome": "Teoria do Planejamento Urbano e Regional",
+"nivel": 4,
+"codigo_pai": "60501006",
+"folha": true
+},
+{
+"codigo": "60501022",
+"nome": "Teoria da Urbanização",
+"nivel": 4,
+"codigo_pai": "60501006",
+"folha": true
+},
+{
+"codigo": "60501030",
+"nome": "Política Urbana",
+"nivel": 4,
+"codigo_pai": "60501006",
+"folha": true
+},
+{
+"codigo": "60501049",
+"nome": "História Urbana",
+"nivel": 4,
+"codigo_pai": "60501006",
+"folha": true
+},
+{
+"codigo": "60502002",
+"nome": "Métodos e Técnicas do Planejamento Urbano e Regional",
+"nivel": 3,
+"codigo_pai": "60500000",
+"folha": false
+},
+{
+"codigo": "60502010",
+"nome": "Informação, Cadastro e Mapeamento",
+"nivel": 4,
+"codigo_pai": "60502002",
+"folha": true
+},
+{
+"codigo": "60502029",
+"nome": "Técnica de Previsão Urbana e Regional",
+"nivel": 4,
+"codigo_pai": "60502002",
+"folha": true
+},
+{
+"codigo": "60502037",
+"nome": "Técnicas de Análise e Avaliação Urbana e Regional",
+"nivel": 4,
+"codigo_pai": "60502002",
+"folha": true
+},
+{
+"codigo": "60502045",
+"nome": "Técnicas de Planejamento e Projeto Urbanos e Regionais",
+"nivel": 4,
+"codigo_pai": "60502002",
+"folha": true
+},
+{
+"codigo": "60503009",
+"nome": "Serviços Urbanos e Regionais",
+"nivel": 3,
+"codigo_pai": "60500000",
+"folha": false
+},
+{
+"codigo": "60503017",
+"nome": "Administração Municipal e Urbana",
+"nivel": 4,
+"codigo_pai": "60503009",
+"folha": true
+},
+{
+"codigo": "60503025",
+"nome": "Estudos da Habitação",
+"nivel": 4,
+"codigo_pai": "60503009",
+"folha": true
+},
+{
+"codigo": "60503033",
+"nome": "Aspectos Sociais do Planejamento Urbano e Regional",
+"nivel": 4,
+"codigo_pai": "60503009",
+"folha": true
+},
+{
+"codigo": "60503041",
+"nome": "Aspectos Econômicos do Planejamento Urbano e Regional",
+"nivel": 4,
+"codigo_pai": "60503009",
+"folha": true
+},
+{
+"codigo": "60503050",
+"nome": "Aspectos Físico-Ambientais do Planejamento Urbano e Regional",
+"nivel": 4,
+"codigo_pai": "60503009",
+"folha": true
+},
+{
+"codigo": "60503068",
+"nome": "Serviços Comunitários",
+"nivel": 4,
+"codigo_pai": "60503009",
+"folha": true
+},
+{
+"codigo": "60503076",
+"nome": "Infra-Estruturas Urbanas e Regionais",
+"nivel": 4,
+"codigo_pai": "60503009",
+"folha": true
+},
+{
+"codigo": "60503084",
+"nome": "Transporte e Tráfego Urbano e Regional",
+"nivel": 4,
+"codigo_pai": "60503009",
+"folha": true
+},
+{
+"codigo": "60503092",
+"nome": "Legislação Urbana e Regional",
+"nivel": 4,
+"codigo_pai": "60503009",
+"folha": true
+},
+{
+"codigo": "60600004",
+"nome": "Demografia",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": false
+},
+{
+"codigo": "60601000",
+"nome": "Distribuição Espacial",
+"nivel": 3,
+"codigo_pai": "60600004",
+"folha": false
+},
+{
+"codigo": "60601019",
+"nome": "Distribuição Espacial Geral",
+"nivel": 4,
+"codigo_pai": "60601000",
+"folha": true
+},
+{
+"codigo": "60601027",
+"nome": "Distribuição Espacial Urbana",
+"nivel": 4,
+"codigo_pai": "60601000",
+"folha": true
+},
+{
+"codigo": "60601035",
+"nome": "Distribuição Espacial Rural",
+"nivel": 4,
+"codigo_pai": "60601000",
+"folha": true
+},
+{
+"codigo": "60602007",
+"nome": "Tendência Populacional",
+"nivel": 3,
+"codigo_pai": "60600004",
+"folha": false
+},
+{
+"codigo": "60602015",
+"nome": "Tendências Passadas",
+"nivel": 4,
+"codigo_pai": "60602007",
+"folha": true
+},
+{
+"codigo": "60602023",
+"nome": "Taxas e Estimativas Correntes",
+"nivel": 4,
+"codigo_pai": "60602007",
+"folha": true
+},
+{
+"codigo": "60602031",
+"nome": "Projeções",
+"nivel": 4,
+"codigo_pai": "60602007",
+"folha": true
+},
+{
+"codigo": "60603003",
+"nome": "Componentes da Dinâmica Demográfica",
+"nivel": 3,
+"codigo_pai": "60600004",
+"folha": false
+},
+{
+"codigo": "60603011",
+"nome": "Fecundidade",
+"nivel": 4,
+"codigo_pai": "60603003",
+"folha": true
+},
+{
+"codigo": "60603020",
+"nome": "Mortalidade",
+"nivel": 4,
+"codigo_pai": "60603003",
+"folha": true
+},
+{
+"codigo": "60603038",
+"nome": "Migração",
+"nivel": 4,
+"codigo_pai": "60603003",
+"folha": true
+},
+{
+"codigo": "60604000",
+"nome": "Nupcialidade e Família",
+"nivel": 3,
+"codigo_pai": "60600004",
+"folha": false
+},
+{
+"codigo": "60604018",
+"nome": "Casamento e Divórcio",
+"nivel": 4,
+"codigo_pai": "60604000",
+"folha": true
+},
+{
+"codigo": "60604026",
+"nome": "Família e Reprodução",
+"nivel": 4,
+"codigo_pai": "60604000",
+"folha": true
+},
+{
+"codigo": "60605006",
+"nome": "Demografia Histórica",
+"nivel": 3,
+"codigo_pai": "60600004",
+"folha": false
+},
+{
+"codigo": "60605014",
+"nome": "Distribuição Espacial",
+"nivel": 4,
+"codigo_pai": "60605006",
+"folha": true
+},
+{
+"codigo": "60605022",
+"nome": "Natalidade, Mortalidade, Migração",
+"nivel": 4,
+"codigo_pai": "60605006",
+"folha": true
+},
+{
+"codigo": "60605030",
+"nome": "Nupcialidade e Família",
+"nivel": 4,
+"codigo_pai": "60605006",
+"folha": true
+},
+{
+"codigo": "60605049",
+"nome": "Métodos e Técnicas de Demografia Histórica",
+"nivel": 4,
+"codigo_pai": "60605006",
+"folha": true
+},
+{
+"codigo": "60606002",
+"nome": "Política Pública e População",
+"nivel": 3,
+"codigo_pai": "60600004",
+"folha": false
+},
+{
+"codigo": "60606010",
+"nome": "Política Populacional",
+"nivel": 4,
+"codigo_pai": "60606002",
+"folha": true
+},
+{
+"codigo": "60606029",
+"nome": "Políticas de Redistribuição de População",
+"nivel": 4,
+"codigo_pai": "60606002",
+"folha": true
+},
+{
+"codigo": "60606037",
+"nome": "Políticas de Planejamento Familiar",
+"nivel": 4,
+"codigo_pai": "60606002",
+"folha": true
+},
+{
+"codigo": "60607009",
+"nome": "Fontes de Dados Demográficos",
+"nivel": 3,
+"codigo_pai": "60600004",
+"folha": true
+},
+{
+"codigo": "60700009",
+"nome": "Ciência da Informação",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": false
+},
+{
+"codigo": "60701005",
+"nome": "Teoria da Informação",
+"nivel": 3,
+"codigo_pai": "60700009",
+"folha": false
+},
+{
+"codigo": "60701013",
+"nome": "Teoria Geral da Informação",
+"nivel": 4,
+"codigo_pai": "60701005",
+"folha": true
+},
+{
+"codigo": "60701021",
+"nome": "Processos da Comunicação",
+"nivel": 4,
+"codigo_pai": "60701005",
+"folha": true
+},
+{
+"codigo": "60701030",
+"nome": "Representação da Informação",
+"nivel": 4,
+"codigo_pai": "60701005",
+"folha": true
+},
+{
+"codigo": "60702001",
+"nome": "Biblioteconomia",
+"nivel": 3,
+"codigo_pai": "60700009",
+"folha": false
+},
+{
+"codigo": "60702010",
+"nome": "Teoria da Classificação",
+"nivel": 4,
+"codigo_pai": "60702001",
+"folha": true
+},
+{
+"codigo": "60702028",
+"nome": "Métodos Quantitativos. Bibliometria",
+"nivel": 4,
+"codigo_pai": "60702001",
+"folha": true
+},
+{
+"codigo": "60702036",
+"nome": "Técnicas de Recuperação de Informação",
+"nivel": 4,
+"codigo_pai": "60702001",
+"folha": true
+},
+{
+"codigo": "60702044",
+"nome": "Processos de Disseminação da Informação",
+"nivel": 4,
+"codigo_pai": "60702001",
+"folha": true
+},
+{
+"codigo": "60703008",
+"nome": "Arquivologia",
+"nivel": 3,
+"codigo_pai": "60700009",
+"folha": false
+},
+{
+"codigo": "60703016",
+"nome": "Organização de Arquivos",
+"nivel": 4,
+"codigo_pai": "60703008",
+"folha": true
+},
+{
+"codigo": "60800003",
+"nome": "Museologia",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": true
+},
+{
+"codigo": "60900008",
+"nome": "Comunicação",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": false
+},
+{
+"codigo": "60901004",
+"nome": "Teoria da Comunicação",
+"nivel": 3,
+"codigo_pai": "60900008",
+"folha": true
+},
+{
+"codigo": "60902000",
+"nome": "Jornalismo e Editoração",
+"nivel": 3,
+"codigo_pai": "60900008",
+"folha": false
+},
+{
+"codigo": "60902019",
+"nome": "Teoria e Ética do Jornalismo",
+"nivel": 4,
+"codigo_pai": "60902000",
+"folha": true
+},
+{
+"codigo": "60902027",
+"nome": "Organização Editorial de Jornais",
+"nivel": 4,
+"codigo_pai": "60902000",
+"folha": true
+},
+{
+"codigo": "60902035",
+"nome": "Organização Comercial de Jornais",
+"nivel": 4,
+"codigo_pai": "60902000",
+"folha": true
+},
+{
+"codigo": "60902043",
+"nome": "Jornalismo Especializado (Comunitário, Rural, Empresarial, Científico)",
+"nivel": 4,
+"codigo_pai": "60902000",
+"folha": true
+},
+{
+"codigo": "60903007",
+"nome": "Rádio e Televisão",
+"nivel": 3,
+"codigo_pai": "60900008",
+"folha": false
+},
+{
+"codigo": "60903015",
+"nome": "Radiodifusão",
+"nivel": 4,
+"codigo_pai": "60903007",
+"folha": true
+},
+{
+"codigo": "60903023",
+"nome": "Videodifusão",
+"nivel": 4,
+"codigo_pai": "60903007",
+"folha": true
+},
+{
+"codigo": "60904003",
+"nome": "Relações Públicas e Propaganda",
+"nivel": 3,
+"codigo_pai": "60900008",
+"folha": true
+},
+{
+"codigo": "60905000",
+"nome": "Comunicação Visual e Cinema",
+"nivel": 3,
+"codigo_pai": "60900008",
+"folha": true
+},
+{
+"codigo": "61000000",
+"nome": "Serviço Social",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": false
+},
+{
+"codigo": "61001007",
+"nome": "Fundamentos do Serviço Social",
+"nivel": 3,
+"codigo_pai": "61000000",
+"folha": true
+},
+{
+"codigo": "61002003",
+"nome": "Serviço Social Aplicado",
+"nivel": 3,
+"codigo_pai": "61000000",
+"folha": false
+},
+{
+"codigo": "61002011",
+"nome": "Serviço Social do Trabalho",
+"nivel": 4,
+"codigo_pai": "61002003",
+"folha": true
+},
+{
+"codigo": "61002020",
+"nome": "Serviço Social da Educação",
+"nivel": 4,
+"codigo_pai": "61002003",
+"folha": true
+},
+{
+"codigo": "61002038",
+"nome": "Serviço Social do Menor",
+"nivel": 4,
+"codigo_pai": "61002003",
+"folha": true
+},
+{
+"codigo": "61002046",
+"nome": "Serviço Social da Saúde",
+"nivel": 4,
+"codigo_pai": "61002003",
+"folha": true
+},
+{
+"codigo": "61002054",
+"nome": "Serviço Social da Habitação",
+"nivel": 4,
+"codigo_pai": "61002003",
+"folha": true
+},
+{
+"codigo": "61100005",
+"nome": "Economia Doméstica",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": true
+},
+{
+"codigo": "61200000",
+"nome": "Desenho Industrial",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": false
+},
+{
+"codigo": "61201006",
+"nome": "Programação Visual",
+"nivel": 3,
+"codigo_pai": "61200000",
+"folha": true
+},
+{
+"codigo": "61202002",
+"nome": "Desenho de Produto",
+"nivel": 3,
+"codigo_pai": "61200000",
+"folha": true
+},
+{
+"codigo": "61300004",
+"nome": "Turismo",
+"nivel": 2,
+"codigo_pai": "60000007",
+"folha": true
+},
+{
+"codigo": "70000000",
+"nome": "Ciências Humanas",
+"nivel": 1,
+"codigo_pai": null,
+"folha": false
+},
+{
+"codigo": "70100004",
+"nome": "Filosofia",
+"nivel": 2,
+"codigo_pai": "70000000",
+"folha": false
+},
+{
+"codigo": "70101000",
+"nome": "História da Filosofia",
+"nivel": 3,
+"codigo_pai": "70100004",
+"folha": true
+},
+{
+"codigo": "70102007",
+"nome": "Metafísica",
+"nivel": 3,
+"codigo_pai": "70100004",
+"folha": true
+},
+{
+"codigo": "70103003",
+"nome": "Lógica",
+"nivel": 3,
+"codigo_pai": "70100004",
+"folha": true
+},
+{
+"codigo": "70104000",
+"nome": "Ética",
+"nivel": 3,
+"codigo_pai": "70100004",
+"folha": true
+},
+{
+"codigo": "70105006",
+"nome": "Epistemologia",
+"nivel": 3,
+"codigo_pai": "70100004",
+"folha": true
+},
+{
+"codigo": "70106002",
+"nome": "Filosofia Brasileira",
+"nivel": 3,
+"codigo_pai": "70100004",
+"folha": true
+},
+{
+"codigo": "70107009",
+"nome": "Estética e Filosofia da Arte",
+"nivel": 3,
+"codigo_pai": "70100004",
+"folha": true
+},
+{
+"codigo": "70200009",
+"nome": "Sociologia",
+"nivel": 2,
+"codigo_pai": "70000000",
+"folha": false
+},
+{
+"codigo": "70201005",
+"nome": "Fundamentos da Sociologia",
+"nivel": 3,
+"codigo_pai": "70200009",
+"folha": false
+},
+{
+"codigo": "70201013",
+"nome": "Teoria Sociológica",
+"nivel": 4,
+"codigo_pai": "70201005",
+"folha": true
+},
+{
+"codigo": "70201021",
+"nome": "História da Sociologia",
+"nivel": 4,
+"codigo_pai": "70201005",
+"folha": true
+},
+{
+"codigo": "70202001",
+"nome": "Sociologia do Conhecimento",
+"nivel": 3,
+"codigo_pai": "70200009",
+"folha": true
+},
+{
+"codigo": "70203008",
+"nome": "Sociologia do Desenvolvimento",
+"nivel": 3,
+"codigo_pai": "70200009",
+"folha": true
+},
+{
+"codigo": "70204004",
+"nome": "Sociologia Urbana",
+"nivel": 3,
+"codigo_pai": "70200009",
+"folha": true
+},
+{
+"codigo": "70205000",
+"nome": "Sociologia Rural",
+"nivel": 3,
+"codigo_pai": "70200009",
+"folha": true
+},
+{
+"codigo": "70206007",
+"nome": "Sociologia da Saúde",
+"nivel": 3,
+"codigo_pai": "70200009",
+"folha": true
+},
+{
+"codigo": "70207003",
+"nome": "Outras Sociologias Específicas",
+"nivel": 3,
+"codigo_pai": "70200009",
+"folha": true
+},
+{
+"codigo": "70300003",
+"nome": "Antropologia",
+"nivel": 2,
+"codigo_pai": "70000000",
+"folha": false
+},
+{
+"codigo": "70301000",
+"nome": "Teoria Antropológica",
+"nivel": 3,
+"codigo_pai": "70300003",
+"folha": true
+},
+{
+"codigo": "70302006",
+"nome": "Etnologia Indígena",
+"nivel": 3,
+"codigo_pai": "70300003",
+"folha": true
+},
+{
+"codigo": "70303002",
+"nome": "Antropologia Urbana",
+"nivel": 3,
+"codigo_pai": "70300003",
+"folha": true
+},
+{
+"codigo": "70304009",
+"nome": "Antropologia Rural",
+"nivel": 3,
+"codigo_pai": "70300003",
+"folha": true
+},
+{
+"codigo": "70305005",
+"nome": "Antropologia das Populações Afro-Brasileiras",
+"nivel": 3,
+"codigo_pai": "70300003",
+"folha": true
+},
+{
+"codigo": "70400008",
+"nome": "Arqueologia",
+"nivel": 2,
+"codigo_pai": "70000000",
+"folha": false
+},
+{
+"codigo": "70401004",
+"nome": "Teoria e Método em Arqueologia",
+"nivel": 3,
+"codigo_pai": "70400008",
+"folha": true
+},
+{
+"codigo": "70402000",
+"nome": "Arqueologia Pré-Histórica",
+"nivel": 3,
+"codigo_pai": "70400008",
+"folha": true
+},
+{
+"codigo": "70403007",
+"nome": "Arqueologia Histórica",
+"nivel": 3,
+"codigo_pai": "70400008",
+"folha": true
+},
+{
+"codigo": "70500002",
+"nome": "História",
+"nivel": 2,
+"codigo_pai": "70000000",
+"folha": false
+},
+{
+"codigo": "70501009",
+"nome": "Teoria e Filosofia da História",
+"nivel": 3,
+"codigo_pai": "70500002",
+"folha": true
+},
+{
+"codigo": "70502005",
+"nome": "História Antiga e Medieval",
+"nivel": 3,
+"codigo_pai": "70500002",
+"folha": true
+},
+{
+"codigo": "70503001",
+"nome": "História Moderna e Contemporânea",
+"nivel": 3,
+"codigo_pai": "70500002",
+"folha": true
+},
+{
+"codigo": "70504008",
+"nome": "História da América",
+"nivel": 3,
+"codigo_pai": "70500002",
+"folha": false
+},
+{
+"codigo": "70504016",
+"nome": "História dos Estados Unidos",
+"nivel": 4,
+"codigo_pai": "70504008",
+"folha": true
+},
+{
+"codigo": "70504024",
+"nome": "História Latino-Americana",
+"nivel": 4,
+"codigo_pai": "70504008",
+"folha": true
+},
+{
+"codigo": "70505004",
+"nome": "História do Brasil",
+"nivel": 3,
+"codigo_pai": "70500002",
+"folha": false
+},
+{
+"codigo": "70505012",
+"nome": "História do Brasil Colônia",
+"nivel": 4,
+"codigo_pai": "70505004",
+"folha": true
+},
+{
+"codigo": "70505020",
+"nome": "História do Brasil Império",
+"nivel": 4,
+"codigo_pai": "70505004",
+"folha": true
+},
+{
+"codigo": "70505039",
+"nome": "História do Brasil República",
+"nivel": 4,
+"codigo_pai": "70505004",
+"folha": true
+},
+{
+"codigo": "70505047",
+"nome": "História Regional do Brasil",
+"nivel": 4,
+"codigo_pai": "70505004",
+"folha": true
+},
+{
+"codigo": "70506000",
+"nome": "História das Ciências",
+"nivel": 3,
+"codigo_pai": "70500002",
+"folha": true
+},
+{
+"codigo": "70600007",
+"nome": "Geografia",
+"nivel": 2,
+"codigo_pai": "70000000",
+"folha": false
+},
+{
+"codigo": "70601003",
+"nome": "Geografia Humana",
+"nivel": 3,
+"codigo_pai": "70600007",
+"folha": false
+},
+{
+"codigo": "70601011",
+"nome": "Geografia da População",
+"nivel": 4,
+"codigo_pai": "70601003",
+"folha": true
+},
+{
+"codigo": "70601020",
+"nome": "Geografia Agrária",
+"nivel": 4,
+"codigo_pai": "70601003",
+"folha": true
+},
+{
+"codigo": "70601038",
+"nome": "Geografia Urbana",
+"nivel": 4,
+"codigo_pai": "70601003",
+"folha": true
+},
+{
+"codigo": "70601046",
+"nome": "Geografia Econômica",
+"nivel": 4,
+"codigo_pai": "70601003",
+"folha": true
+},
+{
+"codigo": "70601054",
+"nome": "Geografia Política",
+"nivel": 4,
+"codigo_pai": "70601003",
+"folha": true
+},
+{
+"codigo": "70602000",
+"nome": "Geografia Regional",
+"nivel": 3,
+"codigo_pai": "70600007",
+"folha": false
+},
+{
+"codigo": "70602018",
+"nome": "Teoria do Desenvolvimento Regional",
+"nivel": 4,
+"codigo_pai": "70602000",
+"folha": true
+},
+{
+"codigo": "70602026",
+"nome": "Regionalização",
+"nivel": 4,
+"codigo_pai": "70602000",
+"folha": true
+},
+{
+"codigo": "70602034",
+"nome": "Análise Regional",
+"nivel": 4,
+"codigo_pai": "70602000",
+"folha": true
+},
+{
+"codigo": "70700001",
+"nome": "Psicologia",
+"nivel": 2,
+"codigo_pai": "70000000",
+"folha": false
+},
+{
+"codigo": "70701008",
+"nome": "Fundamentos e Medidas da Psicologia",
+"nivel": 3,
+"codigo_pai": "70700001",
+"folha": false
+},
+{
+"codigo": "70701016",
+"nome": "História, Teorias e Sistemas em Psicologia",
+"nivel": 4,
+"codigo_pai": "70701008",
+"folha": true
+},
+{
+"codigo": "70701024",
+"nome": "Metodologia, Instrumentação e Equipamento em Psicologia",
+"nivel": 4,
+"codigo_pai": "70701008",
+"folha": true
+},
+{
+"codigo": "70701032",
+"nome": "Construção e Validade de Testes, Escalas e Outras Medidas Psicológicas",
+"nivel": 4,
+"codigo_pai": "70701008",
+"folha": true
+},
+{
+"codigo": "70701040",
+"nome": "Técnicas de Processamento Estatístico, Matemático e Computacional em Psicologia",
+"nivel": 4,
+"codigo_pai": "70701008",
+"folha": true
+},
+{
+"codigo": "70702004",
+"nome": "Psicologia Experimental",
+"nivel": 3,
+"codigo_pai": "70700001",
+"folha": false
+},
+{
+"codigo": "70702012",
+"nome": "Processos Perceptuais e Motores",
+"nivel": 4,
+"codigo_pai": "70702004",
+"folha": true
+},
+{
+"codigo": "70702020",
+"nome": "Processos de Aprendizagem, Memória e Motivação",
+"nivel": 4,
+"codigo_pai": "70702004",
+"folha": true
+},
+{
+"codigo": "70702039",
+"nome": "Processos Cognitivos e Atencionais",
+"nivel": 4,
+"codigo_pai": "70702004",
+"folha": true
+},
+{
+"codigo": "70702047",
+"nome": "Estados Subjetivos e Emoção",
+"nivel": 4,
+"codigo_pai": "70702004",
+"folha": true
+},
+{
+"codigo": "70703000",
+"nome": "Psicologia Fisiológica",
+"nivel": 3,
+"codigo_pai": "70700001",
+"folha": false
+},
+{
+"codigo": "70703019",
+"nome": "Neurologia, Eletrofisiologia e Comportamento",
+"nivel": 4,
+"codigo_pai": "70703000",
+"folha": true
+},
+{
+"codigo": "70703027",
+"nome": "Processos Psico-Fisiológicos",
+"nivel": 4,
+"codigo_pai": "70703000",
+"folha": true
+},
+{
+"codigo": "70703035",
+"nome": "Estimulação Elétrica e com Drogas; Comportamento",
+"nivel": 4,
+"codigo_pai": "70703000",
+"folha": true
+},
+{
+"codigo": "70703043",
+"nome": "Psicobiologia",
+"nivel": 4,
+"codigo_pai": "70703000",
+"folha": true
+},
+{
+"codigo": "70704007",
+"nome": "Psicologia Comparativa",
+"nivel": 3,
+"codigo_pai": "70700001",
+"folha": false
+},
+{
+"codigo": "70704015",
+"nome": "Estudos Naturalísticos do Comportamento Animal",
+"nivel": 4,
+"codigo_pai": "70704007",
+"folha": true
+},
+{
+"codigo": "70704023",
+"nome": "Mecanismos Instintivos e Processos Sociais em Animais",
+"nivel": 4,
+"codigo_pai": "70704007",
+"folha": true
+},
+{
+"codigo": "70705003",
+"nome": "Psicologia Social",
+"nivel": 3,
+"codigo_pai": "70700001",
+"folha": false
+},
+{
+"codigo": "70705011",
+"nome": "Relações Interpessoais",
+"nivel": 4,
+"codigo_pai": "70705003",
+"folha": true
+},
+{
+"codigo": "70705020",
+"nome": "Processos Grupais e de Comunicação",
+"nivel": 4,
+"codigo_pai": "70705003",
+"folha": true
+},
+{
+"codigo": "70705038",
+"nome": "Papeis e Estruturas Sociais; Indivíduo",
+"nivel": 4,
+"codigo_pai": "70705003",
+"folha": true
+},
+{
+"codigo": "70706000",
+"nome": "Psicologia Cognitiva",
+"nivel": 3,
+"codigo_pai": "70700001",
+"folha": true
+},
+{
+"codigo": "70707006",
+"nome": "Psicologia do Desenvolvimento Humano",
+"nivel": 3,
+"codigo_pai": "70700001",
+"folha": false
+},
+{
+"codigo": "70707014",
+"nome": "Processos Perceptuais e Cognitivos; Desenvolvimento",
+"nivel": 4,
+"codigo_pai": "70707006",
+"folha": true
+},
+{
+"codigo": "70707022",
+"nome": "Desenvolvimento Social e da Personalidade",
+"nivel": 4,
+"codigo_pai": "70707006",
+"folha": true
+},
+{
+"codigo": "70708002",
+"nome": "Psicologia do Ensino e da Aprendizagem",
+"nivel": 3,
+"codigo_pai": "70700001",
+"folha": false
+},
+{
+"codigo": "70708010",
+"nome": "Planejamento Institucional",
+"nivel": 4,
+"codigo_pai": "70708002",
+"folha": true
+},
+{
+"codigo": "70708029",
+"nome": "Programação de Condições de Ensino",
+"nivel": 4,
+"codigo_pai": "70708002",
+"folha": true
+},
+{
+"codigo": "70708037",
+"nome": "Treinamento de Pessoal",
+"nivel": 4,
+"codigo_pai": "70708002",
+"folha": true
+},
+{
+"codigo": "70708045",
+"nome": "Aprendizagem e Desempenho Acadêmicos",
+"nivel": 4,
+"codigo_pai": "70708002",
+"folha": true
+},
+{
+"codigo": "70708053",
+"nome": "Ensino e Aprendizagem na Sala de Aula",
+"nivel": 4,
+"codigo_pai": "70708002",
+"folha": true
+},
+{
+"codigo": "70709009",
+"nome": "Psicologia do Trabalho e Organizacional",
+"nivel": 3,
+"codigo_pai": "70700001",
+"folha": false
+},
+{
+"codigo": "70709017",
+"nome": "Análise Institucional",
+"nivel": 4,
+"codigo_pai": "70709009",
+"folha": true
+},
+{
+"codigo": "70709025",
+"nome": "Recrutamento e Seleção de Pessoal",
+"nivel": 4,
+"codigo_pai": "70709009",
+"folha": true
+},
+{
+"codigo": "70709033",
+"nome": "Treinamento e Avaliação",
+"nivel": 4,
+"codigo_pai": "70709009",
+"folha": true
+},
+{
+"codigo": "70709041",
+"nome": "Fatores Humanos no Trabalho",
+"nivel": 4,
+"codigo_pai": "70709009",
+"folha": true
+},
+{
+"codigo": "70709050",
+"nome": "Planejamento Ambiental e Comportamento Humano",
+"nivel": 4,
+"codigo_pai": "70709009",
+"folha": true
+},
+{
+"codigo": "70710007",
+"nome": "Tratamento e Prevenção Psicológica",
+"nivel": 3,
+"codigo_pai": "70700001",
+"folha": false
+},
+{
+"codigo": "70710015",
+"nome": "Intervenção Terapêutica",
+"nivel": 4,
+"codigo_pai": "70710007",
+"folha": true
+},
+{
+"codigo": "70710023",
+"nome": "Programas de Atendimento Comunitário",
+"nivel": 4,
+"codigo_pai": "70710007",
+"folha": true
+},
+{
+"codigo": "70710031",
+"nome": "Treinamento e Reabilitação",
+"nivel": 4,
+"codigo_pai": "70710007",
+"folha": true
+},
+{
+"codigo": "70710040",
+"nome": "Desvios da Conduta",
+"nivel": 4,
+"codigo_pai": "70710007",
+"folha": true
+},
+{
+"codigo": "70710058",
+"nome": "Distúrbios da Linguagem",
+"nivel": 4,
+"codigo_pai": "70710007",
+"folha": true
+},
+{
+"codigo": "70710066",
+"nome": "Distúrbios Psicossomáticos",
+"nivel": 4,
+"codigo_pai": "70710007",
+"folha": true
+},
+{
+"codigo": "70800006",
+"nome": "Educação",
+"nivel": 2,
+"codigo_pai": "70000000",
+"folha": false
+},
+{
+"codigo": "70801002",
+"nome": "Fundamentos da Educação",
+"nivel": 3,
+"codigo_pai": "70800006",
+"folha": false
+},
+{
+"codigo": "70801010",
+"nome": "Filosofia da Educação",
+"nivel": 4,
+"codigo_pai": "70801002",
+"folha": true
+},
+{
+"codigo": "70801029",
+"nome": "História da Educação",
+"nivel": 4,
+"codigo_pai": "70801002",
+"folha": true
+},
+{
+"codigo": "70801037",
+"nome": "Sociologia da Educação",
+"nivel": 4,
+"codigo_pai": "70801002",
+"folha": true
+},
+{
+"codigo": "70801045",
+"nome": "Antropologia Educacional",
+"nivel": 4,
+"codigo_pai": "70801002",
+"folha": true
+},
+{
+"codigo": "70801053",
+"nome": "Economia da Educação",
+"nivel": 4,
+"codigo_pai": "70801002",
+"folha": true
+},
+{
+"codigo": "70801061",
+"nome": "Psicologia Educacional",
+"nivel": 4,
+"codigo_pai": "70801002",
+"folha": true
+},
+{
+"codigo": "70802009",
+"nome": "Administração Educacional",
+"nivel": 3,
+"codigo_pai": "70800006",
+"folha": false
+},
+{
+"codigo": "70802017",
+"nome": "Administração de Sistemas Educacionais",
+"nivel": 4,
+"codigo_pai": "70802009",
+"folha": true
+},
+{
+"codigo": "70802025",
+"nome": "Administração de Unidades Educativas",
+"nivel": 4,
+"codigo_pai": "70802009",
+"folha": true
+},
+{
+"codigo": "70803005",
+"nome": "Política, Planejamento e Avaliação Educacional",
+"nivel": 3,
+"codigo_pai": "70800006",
+"folha": false
+},
+{
+"codigo": "70803013",
+"nome": "Política Educacional",
+"nivel": 4,
+"codigo_pai": "70803005",
+"folha": true
+},
+{
+"codigo": "70803021",
+"nome": "Planejamento Educacional",
+"nivel": 4,
+"codigo_pai": "70803005",
+"folha": true
+},
+{
+"codigo": "70803030",
+"nome": "Avaliação de Sistemas, Instituições, Planos e Programas Educacionais",
+"nivel": 4,
+"codigo_pai": "70803005",
+"folha": true
+},
+{
+"codigo": "70804001",
+"nome": "Ensino-Aprendizagem",
+"nivel": 3,
+"codigo_pai": "70800006",
+"folha": false
+},
+{
+"codigo": "70804010",
+"nome": "Teorias da Instrução",
+"nivel": 4,
+"codigo_pai": "70804001",
+"folha": true
+},
+{
+"codigo": "70804028",
+"nome": "Métodos e Técnicas de Ensino",
+"nivel": 4,
+"codigo_pai": "70804001",
+"folha": true
+},
+{
+"codigo": "70804036",
+"nome": "Tecnologia Educacional",
+"nivel": 4,
+"codigo_pai": "70804001",
+"folha": true
+},
+{
+"codigo": "70804044",
+"nome": "Avaliação da Aprendizagem",
+"nivel": 4,
+"codigo_pai": "70804001",
+"folha": true
+},
+{
+"codigo": "70805008",
+"nome": "Currículo",
+"nivel": 3,
+"codigo_pai": "70800006",
+"folha": false
+},
+{
+"codigo": "70805016",
+"nome": "Teoria Geral de Planejamento e Desenvolvimento Curricular",
+"nivel": 4,
+"codigo_pai": "70805008",
+"folha": true
+},
+{
+"codigo": "70805024",
+"nome": "Currículos Específicos para Níveis e Tipos de Educação",
+"nivel": 4,
+"codigo_pai": "70805008",
+"folha": true
+},
+{
+"codigo": "70806004",
+"nome": "Orientação e Aconselhamento",
+"nivel": 3,
+"codigo_pai": "70800006",
+"folha": false
+},
+{
+"codigo": "70806012",
+"nome": "Orientação Educacional",
+"nivel": 4,
+"codigo_pai": "70806004",
+"folha": true
+},
+{
+"codigo": "70806020",
+"nome": "Orientação Vocacional",
+"nivel": 4,
+"codigo_pai": "70806004",
+"folha": true
+},
+{
+"codigo": "70807000",
+"nome": "Tópicos Específicos de Educação",
+"nivel": 3,
+"codigo_pai": "70800006",
+"folha": false
+},
+{
+"codigo": "70807019",
+"nome": "Educação de Adultos",
+"nivel": 4,
+"codigo_pai": "70807000",
+"folha": true
+},
+{
+"codigo": "70807027",
+"nome": "Educação Permanente",
+"nivel": 4,
+"codigo_pai": "70807000",
+"folha": true
+},
+{
+"codigo": "70807035",
+"nome": "Educação Rural",
+"nivel": 4,
+"codigo_pai": "70807000",
+"folha": true
+},
+{
+"codigo": "70807043",
+"nome": "Educação em Periferias Urbanas",
+"nivel": 4,
+"codigo_pai": "70807000",
+"folha": true
+},
+{
+"codigo": "70807051",
+"nome": "Educação Especial",
+"nivel": 4,
+"codigo_pai": "70807000",
+"folha": true
+},
+{
+"codigo": "70807060",
+"nome": "Educação Pré-Escolar",
+"nivel": 4,
+"codigo_pai": "70807000",
+"folha": true
+},
+{
+"codigo": "70807078",
+"nome": "Ensino Profissionalizante",
+"nivel": 4,
+"codigo_pai": "70807000",
+"folha": true
+},
+{
+"codigo": "70808007",
+"nome": "Educação e Diversidade",
+"nivel": 3,
+"codigo_pai": "70800006",
+"folha": false
+},
+{
+"codigo": "70808015",
+"nome": "Educação e Relações Étnico-Raciais",
+"nivel": 4,
+"codigo_pai": "70808007",
+"folha": true
+},
+{
+"codigo": "70808023",
+"nome": "Educação, Gênero e Diversidade Sexual",
+"nivel": 4,
+"codigo_pai": "70808007",
+"folha": true
+},
+{
+"codigo": "70808031",
+"nome": "Educação Escolar Indígena",
+"nivel": 4,
+"codigo_pai": "70808007",
+"folha": true
+},
+{
+"codigo": "70808040",
+"nome": "Educação Inclusiva",
+"nivel": 4,
+"codigo_pai": "70808007",
+"folha": true
+},
+{
+"codigo": "70900000",
+"nome": "Ciência Política",
+"nivel": 2,
+"codigo_pai": "70000000",
+"folha": false
+},
+{
+"codigo": "70901007",
+"nome": "Teoria Política",
+"nivel": 3,
+"codigo_pai": "70900000",
+"folha": false
+},
+{
+"codigo": "70901015",
+"nome": "Teoria Política Clássica",
+"nivel": 4,
+"codigo_pai": "70901007",
+"folha": true
+},
+{
+"codigo": "70901023",
+"nome": "Teoria Política Medieval",
+"nivel": 4,
+"codigo_pai": "70901007",
+"folha": true
+},
+{
+"codigo": "70901031",
+"nome": "Teoria Política Moderna",
+"nivel": 4,
+"codigo_pai": "70901007",
+"folha": true
+},
+{
+"codigo": "70901040",
+"nome": "Teoria Política Contemporânea",
+"nivel": 4,
+"codigo_pai": "70901007",
+"folha": true
+},
+{
+"codigo": "70902003",
+"nome": "Estado e Governo",
+"nivel": 3,
+"codigo_pai": "70900000",
+"folha": false
+},
+{
+"codigo": "70902011",
+"nome": "Estrutura e Transformação do Estado",
+"nivel": 4,
+"codigo_pai": "70902003",
+"folha": true
+},
+{
+"codigo": "70902020",
+"nome": "Sistemas Governamentais Comparados",
+"nivel": 4,
+"codigo_pai": "70902003",
+"folha": true
+},
+{
+"codigo": "70902038",
+"nome": "Relações Intergovernamentais",
+"nivel": 4,
+"codigo_pai": "70902003",
+"folha": true
+},
+{
+"codigo": "70902046",
+"nome": "Estudos do Poder Local",
+"nivel": 4,
+"codigo_pai": "70902003",
+"folha": true
+},
+{
+"codigo": "70902054",
+"nome": "Instituições Governamentais Específicas",
+"nivel": 4,
+"codigo_pai": "70902003",
+"folha": true
+},
+{
+"codigo": "70903000",
+"nome": "Comportamento Político",
+"nivel": 3,
+"codigo_pai": "70900000",
+"folha": false
+},
+{
+"codigo": "70903018",
+"nome": "Estudos Eleitorais e Partidos Políticos",
+"nivel": 4,
+"codigo_pai": "70903000",
+"folha": true
+},
+{
+"codigo": "70903026",
+"nome": "Atitude e Ideologias Políticas",
+"nivel": 4,
+"codigo_pai": "70903000",
+"folha": true
+},
+{
+"codigo": "70903034",
+"nome": "Conflitos e Coalizões Políticas",
+"nivel": 4,
+"codigo_pai": "70903000",
+"folha": true
+},
+{
+"codigo": "70903042",
+"nome": "Comportamento Legislativo",
+"nivel": 4,
+"codigo_pai": "70903000",
+"folha": true
+},
+{
+"codigo": "70903050",
+"nome": "Classes Sociais e Grupos de Interesse",
+"nivel": 4,
+"codigo_pai": "70903000",
+"folha": true
+},
+{
+"codigo": "70904006",
+"nome": "Políticas Públicas",
+"nivel": 3,
+"codigo_pai": "70900000",
+"folha": false
+},
+{
+"codigo": "70904014",
+"nome": "Análise do Processo Decisório",
+"nivel": 4,
+"codigo_pai": "70904006",
+"folha": true
+},
+{
+"codigo": "70904022",
+"nome": "Análise Institucional",
+"nivel": 4,
+"codigo_pai": "70904006",
+"folha": true
+},
+{
+"codigo": "70904030",
+"nome": "Técnicas de Antecipação",
+"nivel": 4,
+"codigo_pai": "70904006",
+"folha": true
+},
+{
+"codigo": "70905002",
+"nome": "Política Internacional",
+"nivel": 3,
+"codigo_pai": "70900000",
+"folha": false
+},
+{
+"codigo": "70905010",
+"nome": "Política Externa do Brasil",
+"nivel": 4,
+"codigo_pai": "70905002",
+"folha": true
+},
+{
+"codigo": "70905029",
+"nome": "Organizações Internacionais",
+"nivel": 4,
+"codigo_pai": "70905002",
+"folha": true
+},
+{
+"codigo": "70905037",
+"nome": "Integração Internacional, Conflito, Guerra e Paz",
+"nivel": 4,
+"codigo_pai": "70905002",
+"folha": true
+},
+{
+"codigo": "70905045",
+"nome": "Relações Internacionais, Bilaterais e Multilaterais",
+"nivel": 4,
+"codigo_pai": "70905002",
+"folha": true
+},
+{
+"codigo": "71000003",
+"nome": "Teologia",
+"nivel": 2,
+"codigo_pai": "70000000",
+"folha": false
+},
+{
+"codigo": "71001000",
+"nome": "História das Teologias e Religiões",
+"nivel": 3,
+"codigo_pai": "71000003",
+"folha": true
+},
+{
+"codigo": "71004009",
+"nome": "Teologia Prática",
+"nivel": 3,
+"codigo_pai": "71000003",
+"folha": true
+},
+{
+"codigo": "71005005",
+"nome": "Teologia Fundamental Sistemática",
+"nivel": 3,
+"codigo_pai": "71000003",
+"folha": true
+},
+{
+"codigo": "71006001",
+"nome": "Ciências da Religião Aplicada",
+"nivel": 3,
+"codigo_pai": "71000003",
+"folha": true
+},
+{
+"codigo": "71007008",
+"nome": "Ciências da Linguagem Religiosa",
+"nivel": 3,
+"codigo_pai": "71000003",
+"folha": true
+},
+{
+"codigo": "71008004",
+"nome": "Ciências Empíricas da Religião",
+"nivel": 3,
+"codigo_pai": "71000003",
+"folha": true
+},
+{
+"codigo": "71009000",
+"nome": "Epistemologia das Ciências da Religião",
+"nivel": 3,
+"codigo_pai": "71000003",
+"folha": true
+},
+{
+"codigo": "71010009",
+"nome": "Tradições e Escrituras Sagradas",
+"nivel": 3,
+"codigo_pai": "71000003",
+"folha": true
+},
+{
+"codigo": "80000002",
+"nome": "Linguística, Letras e Artes",
+"nivel": 1,
+"codigo_pai": null,
+"folha": false
+},
+{
+"codigo": "80100007",
+"nome": "Linguística",
+"nivel": 2,
+"codigo_pai": "80000002",
+"folha": false
+},
+{
+"codigo": "80101003",
+"nome": "Teoria e Análise Linguística",
+"nivel": 3,
+"codigo_pai": "80100007",
+"folha": true
+},
+{
+"codigo": "80102000",
+"nome": "Filosofia da Linguagem",
+"nivel": 3,
+"codigo_pai": "80100007",
+"folha": true
+},
+{
+"codigo": "80103006",
+"nome": "Linguística Histórica",
+"nivel": 3,
+"codigo_pai": "80100007",
+"folha": true
+},
+{
+"codigo": "80104002",
+"nome": "Sociolinguística e Dialetologia",
+"nivel": 3,
+"codigo_pai": "80100007",
+"folha": true
+},
+{
+"codigo": "80105009",
+"nome": "Psicolinguística",
+"nivel": 3,
+"codigo_pai": "80100007",
+"folha": true
+},
+{
+"codigo": "80106005",
+"nome": "Linguística Aplicada",
+"nivel": 3,
+"codigo_pai": "80100007",
+"folha": true
+},
+{
+"codigo": "80200001",
+"nome": "Letras",
+"nivel": 2,
+"codigo_pai": "80000002",
+"folha": false
+},
+{
+"codigo": "80201008",
+"nome": "Língua Portuguesa",
+"nivel": 3,
+"codigo_pai": "80200001",
+"folha": true
+},
+{
+"codigo": "80202004",
+"nome": "Línguas Estrangeiras Modernas",
+"nivel": 3,
+"codigo_pai": "80200001",
+"folha": true
+},
+{
+"codigo": "80203000",
+"nome": "Línguas Clássicas",
+"nivel": 3,
+"codigo_pai": "80200001",
+"folha": true
+},
+{
+"codigo": "80204007",
+"nome": "Línguas Indígenas",
+"nivel": 3,
+"codigo_pai": "80200001",
+"folha": true
+},
+{
+"codigo": "80205003",
+"nome": "Teoria Literária",
+"nivel": 3,
+"codigo_pai": "80200001",
+"folha": true
+},
+{
+"codigo": "80206000",
+"nome": "Literatura Brasileira",
+"nivel": 3,
+"codigo_pai": "80200001",
+"folha": true
+},
+{
+"codigo": "80207006",
+"nome": "Outras Literaturas Vernáculas",
+"nivel": 3,
+"codigo_pai": "80200001",
+"folha": true
+},
+{
+"codigo": "80208002",
+"nome": "Literaturas Estrangeiras Modernas",
+"nivel": 3,
+"codigo_pai": "80200001",
+"folha": true
+},
+{
+"codigo": "80209009",
+"nome": "Literaturas Clássicas",
+"nivel": 3,
+"codigo_pai": "80200001",
+"folha": true
+},
+{
+"codigo": "80210007",
+"nome": "Literatura Comparada",
+"nivel": 3,
+"codigo_pai": "80200001",
+"folha": true
+},
+{
+"codigo": "80300006",
+"nome": "Artes",
+"nivel": 2,
+"codigo_pai": "80000002",
+"folha": false
+},
+{
+"codigo": "80301002",
+"nome": "Fundamentos e Crítica das Artes",
+"nivel": 3,
+"codigo_pai": "80300006",
+"folha": false
+},
+{
+"codigo": "80301010",
+"nome": "Teoria da Arte",
+"nivel": 4,
+"codigo_pai": "80301002",
+"folha": true
+},
+{
+"codigo": "80301029",
+"nome": "História da Arte",
+"nivel": 4,
+"codigo_pai": "80301002",
+"folha": true
+},
+{
+"codigo": "80301037",
+"nome": "Crítica da Arte",
+"nivel": 4,
+"codigo_pai": "80301002",
+"folha": true
+},
+{
+"codigo": "80302009",
+"nome": "Artes Plásticas",
+"nivel": 3,
+"codigo_pai": "80300006",
+"folha": false
+},
+{
+"codigo": "80302017",
+"nome": "Pintura",
+"nivel": 4,
+"codigo_pai": "80302009",
+"folha": true
+},
+{
+"codigo": "80302025",
+"nome": "Desenho",
+"nivel": 4,
+"codigo_pai": "80302009",
+"folha": true
+},
+{
+"codigo": "80302033",
+"nome": "Gravura",
+"nivel": 4,
+"codigo_pai": "80302009",
+"folha": true
+},
+{
+"codigo": "80302041",
+"nome": "Escultura",
+"nivel": 4,
+"codigo_pai": "80302009",
+"folha": true
+},
+{
+"codigo": "80302050",
+"nome": "Cerâmica",
+"nivel": 4,
+"codigo_pai": "80302009",
+"folha": true
+},
+{
+"codigo": "80302068",
+"nome": "Tecelagem",
+"nivel": 4,
+"codigo_pai": "80302009",
+"folha": true
+},
+{
+"codigo": "80303005",
+"nome": "Música",
+"nivel": 3,
+"codigo_pai": "80300006",
+"folha": false
+},
+{
+"codigo": "80303013",
+"nome": "Regência",
+"nivel": 4,
+"codigo_pai": "80303005",
+"folha": true
+},
+{
+"codigo": "80303021",
+"nome": "Instrumentação Musical",
+"nivel": 4,
+"codigo_pai": "80303005",
+"folha": true
+},
+{
+"codigo": "80303030",
+"nome": "Composição Musical",
+"nivel": 4,
+"codigo_pai": "80303005",
+"folha": true
+},
+{
+"codigo": "80303048",
+"nome": "Canto",
+"nivel": 4,
+"codigo_pai": "80303005",
+"folha": true
+},
+{
+"codigo": "80304001",
+"nome": "Dança",
+"nivel": 3,
+"codigo_pai": "80300006",
+"folha": false
+},
+{
+"codigo": "80304010",
+"nome": "Execução da Dança",
+"nivel": 4,
+"codigo_pai": "80304001",
+"folha": true
+},
+{
+"codigo": "80304028",
+"nome": "Coreografia",
+"nivel": 4,
+"codigo_pai": "80304001",
+"folha": true
+},
+{
+"codigo": "80305008",
+"nome": "Teatro",
+"nivel": 3,
+"codigo_pai": "80300006",
+"folha": false
+},
+{
+"codigo": "80305016",
+"nome": "Dramaturgia",
+"nivel": 4,
+"codigo_pai": "80305008",
+"folha": true
+},
+{
+"codigo": "80305024",
+"nome": "Direção Teatral",
+"nivel": 4,
+"codigo_pai": "80305008",
+"folha": true
+},
+{
+"codigo": "80305032",
+"nome": "Cenografia",
+"nivel": 4,
+"codigo_pai": "80305008",
+"folha": true
+},
+{
+"codigo": "80305040",
+"nome": "Interpretação Teatral",
+"nivel": 4,
+"codigo_pai": "80305008",
+"folha": true
+},
+{
+"codigo": "80306004",
+"nome": "Ópera",
+"nivel": 3,
+"codigo_pai": "80300006",
+"folha": true
+},
+{
+"codigo": "80307000",
+"nome": "Fotografia",
+"nivel": 3,
+"codigo_pai": "80300006",
+"folha": true
+},
+{
+"codigo": "80308007",
+"nome": "Cinema",
+"nivel": 3,
+"codigo_pai": "80300006",
+"folha": false
+},
+{
+"codigo": "80308015",
+"nome": "Administração e Produção de Filmes",
+"nivel": 4,
+"codigo_pai": "80308007",
+"folha": true
+},
+{
+"codigo": "80308023",
+"nome": "Roteiro e Direção Cinematográficos",
+"nivel": 4,
+"codigo_pai": "80308007",
+"folha": true
+},
+{
+"codigo": "80308031",
+"nome": "Técnicas de Registro e Processamento de Filmes",
+"nivel": 4,
+"codigo_pai": "80308007",
+"folha": true
+},
+{
+"codigo": "80308040",
+"nome": "Interpretação Cinematográfica",
+"nivel": 4,
+"codigo_pai": "80308007",
+"folha": true
+},
+{
+"codigo": "80309003",
+"nome": "Artes do Vídeo",
+"nivel": 3,
+"codigo_pai": "80300006",
+"folha": true
+},
+{
+"codigo": "80310001",
+"nome": "Educação Artística",
+"nivel": 3,
+"codigo_pai": "80300006",
+"folha": true
+},
+{
+"codigo": "90000005",
+"nome": "Outra",
+"nivel": 1,
+"codigo_pai": null,
+"folha": false
+},
+{
+"codigo": "99900009",
+"nome": "Multidisciplinar",
+"nivel": 2,
+"codigo_pai": "90000005",
+"folha": true
+},
+{
+"codigo": "90200000",
+"nome": "Ensino",
+"nivel": 2,
+"codigo_pai": "90000005",
+"folha": false
+},
+{
+"codigo": "90201000",
+"nome": "Ensino de Ciências e Matemática",
+"nivel": 3,
+"codigo_pai": "90200000",
+"folha": true
+},
+{
+"codigo": "92300006",
+"nome": "Secretariado Executivo",
+"nivel": 2,
+"codigo_pai": "90000005",
+"folha": true
+},
+{
+"codigo": "92400000",
+"nome": "Defesa",
+"nivel": 2,
+"codigo_pai": "90000005",
+"folha": true
+},
+{
+"codigo": "92600000",
+"nome": "Bioética",
+"nivel": 2,
+"codigo_pai": "90000005",
+"folha": true
+},
+{
+"codigo": "92700004",
+"nome": "Ciências Ambientais",
+"nivel": 2,
+"codigo_pai": "90000005",
+"folha": true
+},
+{
+"codigo": "92800009",
+"nome": "Divulgação Científica",
+"nivel": 2,
+"codigo_pai": "90000005",
+"folha": true
+},
+{
+"codigo": "93200005",
+"nome": "Robótica, Mecatrônica e Automação",
+"nivel": 2,
+"codigo_pai": "90000005",
+"folha": true
+},
+{
+"codigo": "93300000",
+"nome": "Microeletrônica",
+"nivel": 2,
+"codigo_pai": "90000005",
+"folha": false
+},
+{
+"codigo": "93301006",
+"nome": "Processos de Fabricação",
+"nivel": 3,
+"codigo_pai": "93300000",
+"folha": true
+},
+{
+"codigo": "93302002",
+"nome": "Dispositivos",
+"nivel": 3,
+"codigo_pai": "93300000",
+"folha": true
+},
+{
+"codigo": "93303009",
+"nome": "Teste e Tolerância a Falhas",
+"nivel": 3,
+"codigo_pai": "93300000",
+"folha": true
+},
+{
+"codigo": "93304005",
+"nome": "Projeto",
+"nivel": 3,
+"codigo_pai": "93300000",
+"folha": true
+},
+{
+"codigo": "93305001",
+"nome": "EDA",
+"nivel": 3,
+"codigo_pai": "93300000",
+"folha": true
+},
+{
+"codigo": "93400004",
+"nome": "Segurança Contra Incêndio",
+"nivel": 2,
+"codigo_pai": "90000005",
+"folha": true
+}
+]
+}

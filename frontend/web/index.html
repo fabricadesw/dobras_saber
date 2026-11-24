@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dobras do Saber — repositório institucional de produtos acadêmicos dos projetos de ensino, pesquisa e extensão do IFRS Campus Osório.">
+  <meta name="theme-color" content="#00662B">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Dobras do Saber">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Ícone da aba: hexágono do logo do projeto (R8) -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Dobras do Saber</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!--
+    Tela de carregamento (R8; visual inspirado no protótipo do Figma).
+    Aparece só enquanto o Flutter carrega e some quando o app desenha a primeira tela
+    (evento "flutter-first-frame"). Sem tempo de espera extra e sem porcentagem inventada:
+    a barra é indeterminada porque o Flutter não informa o progresso real (heurística H1).
+  -->
+  <style>
+    html, body { margin: 0; height: 100%; background: #EEF3F0; }
+    #carregando {
+      position: fixed; inset: 0; z-index: 9999;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 0 16px; background: #00662B; color: #fff;
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      transition: opacity .4s ease;
+    }
+    #carregando.saindo { opacity: 0; }
+    #carregando .selo {
+      width: 132px; height: 132px; margin-bottom: 28px; border-radius: 24px; background: #fff;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, .18); animation: sobe .6s ease both;
+    }
+    #carregando .selo img { width: 96px; height: auto; }
+    #carregando .inst {
+      margin: 0 0 8px; font-size: 12px; font-weight: 500; line-height: 1.7; letter-spacing: .18em;
+      text-transform: uppercase; text-align: center; color: rgba(255, 255, 255, .85);
+    }
+    #carregando h1 { margin: 0 0 40px; font-size: 22px; font-weight: 600; animation: sobe .6s .1s ease both; }
+    #carregando .trilho { width: 200px; height: 3px; border-radius: 2px; overflow: hidden; background: rgba(255, 255, 255, .25); }
+    #carregando .barra { width: 40%; height: 100%; border-radius: 2px; background: #fff; animation: vai 1.2s ease-in-out infinite; }
+    #carregando .msg { margin: 12px 0 0; font-size: 12px; color: rgba(255, 255, 255, .85); }
+    @keyframes sobe { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes vai { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+    /* Acessibilidade: sem animação para quem pediu "reduzir movimento" no sistema */
+    @media (prefers-reduced-motion: reduce) {
+      #carregando, #carregando * { animation: none !important; transition: none !important; }
+      #carregando .barra { width: 100%; opacity: .6; }
+    }
+  </style>
+</head>
+<body>
+  <div id="carregando" role="status" aria-live="polite">
+    <div class="selo"><img src="carregando/logo.png" alt=""></div>
+    <p class="inst">Instituto Federal do Rio Grande do Sul<br>Campus Osório</p>
+    <h1>Dobras do Saber</h1>
+    <div class="trilho" aria-hidden="true"><div class="barra"></div></div>
+    <p class="msg">Carregando…</p>
+  </div>
+  <noscript>
+    <p style="color:#fff;text-align:center;font-family:sans-serif">Ative o JavaScript para usar o Dobras do Saber.</p>
+  </noscript>
+
+  <script>
+    // Tira a tela de carregamento assim que o Flutter desenha a primeira tela
+    window.addEventListener('flutter-first-frame', function () {
+      var tela = document.getElementById('carregando');
+      if (!tela) return;
+      tela.classList.add('saindo');
+      setTimeout(function () { tela.remove(); }, 400);
+    });
+  </script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
